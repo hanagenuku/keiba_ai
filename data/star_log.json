@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-28T18:45:29.671225+09:00",
+ "updated_at": "2026-11-29T09:02:13.147842+09:00",
  "entries": [
   {
    "date": "2026-11-14",
@@ -1661,6 +1661,74 @@
     "attached_at": "2026-11-28T18:45:29.671225+09:00",
     "source": "history.db+keiba.db"
    }
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "num": 12,
+   "name": "エコロガルディア",
+   "prob": 0.2836,
+   "tau": 0.291545,
+   "pop": 5,
+   "odds": 11.4,
+   "rl_rank": 5,
+   "solo_rank": 1,
+   "p1_num": 8,
+   "snapshot": "2026-11-29T08:52:00.985647+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "num": 14,
+   "name": "ヴァルフォース",
+   "prob": 0.4667,
+   "tau": 0.291545,
+   "pop": 4,
+   "odds": 7.7,
+   "rl_rank": 3,
+   "solo_rank": 4,
+   "p1_num": 9,
+   "snapshot": "2026-11-29T08:52:00.985647+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "num": 6,
+   "name": "マスカレードボール",
+   "prob": 1.0,
+   "tau": 0.291545,
+   "pop": 5,
+   "odds": 5.9,
+   "rl_rank": 5,
+   "solo_rank": 1,
+   "p1_num": 8,
+   "snapshot": "2026-11-29T08:52:00.985647+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "num": 13,
+   "name": "ララディアーブル",
+   "prob": 0.39,
+   "tau": 0.291545,
+   "pop": 7,
+   "odds": 14.0,
+   "rl_rank": 7,
+   "solo_rank": 4,
+   "p1_num": 11,
+   "snapshot": "2026-11-29T08:52:00.985647+09:00",
+   "result": null
   }
  ]
 }
