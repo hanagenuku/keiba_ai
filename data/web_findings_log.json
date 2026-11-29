@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-11-28T18:45:29.765459+09:00",
+ "updated_at": "2026-11-29T12:46:06.239427+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -47885,6 +47885,4752 @@
     "fukusho_payout": null,
     "fukusho_sold": true
    }
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良（晴れ予報で回復見込み）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨で土曜夜時点はやや重。日曜は晴れ予報で想定馬場状態は良。時計は−1.3〜−0.7秒位と想定。枠はフラット〜外、直線の伸びはフラット、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "horse",
+   "key": "13",
+   "said": {
+    "note": "最終追い切り美浦坂路★★★（5つ星中）",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "15",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_01",
+   "venue": "東京",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25816/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良（日曜は晴れ予報）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨。土曜夜時点は良で、日曜は晴れ予報。開催9週目でB→Cコース替わり2週目、コース全体の内ラチ沿いに少しダメージが出て、3〜4コーナーから直線にかけての内ラチ沿いが少しデコボコしてきたが馬場は全体的には悪くない。時計は−2.5〜−2.0秒位と想定。枠は内〜外、直線の伸びはフラット〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "horse",
+   "key": "8",
+   "said": {
+    "note": "最終追い切り美浦坂路★★（5つ星中）",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "14",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "15",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_02",
+   "venue": "東京",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25817/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良（晴れ予報で回復見込み）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨で土曜夜時点はやや重。日曜は晴れ予報で想定馬場状態は良。時計は−1.3〜−0.7秒位と想定。枠はフラット〜外、直線の伸びはフラット、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "12",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_03",
+   "venue": "東京",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25818/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良（日曜は晴れ予報）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨。土曜夜時点は良で、日曜は晴れ予報。開催9週目でB→Cコース替わり2週目、コース全体の内ラチ沿いに少しダメージが出て、3〜4コーナーから直線にかけての内ラチ沿いが少しデコボコしてきたが馬場は全体的には悪くない。時計は−2.5〜−2.0秒位と想定。枠は内〜外、直線の伸びはフラット〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "13",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "14",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "16",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "17@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "17",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_04",
+   "venue": "東京",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25819/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_05",
+   "venue": "東京",
+   "race_num": 5,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良（晴れ予報で回復見込み）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨で土曜夜時点はやや重。日曜は晴れ予報で想定馬場状態は良。時計は−1.3〜−0.7秒位と想定。枠はフラット〜外、直線の伸びはフラット、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_05",
+   "venue": "東京",
+   "race_num": 5,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_05",
+   "venue": "東京",
+   "race_num": 5,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_05",
+   "venue": "東京",
+   "race_num": 5,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_05",
+   "venue": "東京",
+   "race_num": 5,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_05",
+   "venue": "東京",
+   "race_num": 5,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25820/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_06",
+   "venue": "東京",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良（日曜は晴れ予報）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨。土曜夜時点は良で、日曜は晴れ予報。開催9週目でB→Cコース替わり2週目、コース全体の内ラチ沿いに少しダメージが出て、3〜4コーナーから直線にかけての内ラチ沿いが少しデコボコしてきたが馬場は全体的には悪くない。時計は−2.5〜−2.0秒位と想定。枠は内〜外、直線の伸びはフラット〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_06",
+   "venue": "東京",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_06",
+   "venue": "東京",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_06",
+   "venue": "東京",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_06",
+   "venue": "東京",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_06",
+   "venue": "東京",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25821/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良（晴れ予報で回復見込み）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨で土曜夜時点はやや重。日曜は晴れ予報で想定馬場状態は良。時計は−1.3〜−0.7秒位と想定。枠はフラット〜外、直線の伸びはフラット、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "horse",
+   "key": "2",
+   "said": {
+    "note": "11/19美浦W＆11/25美浦坂路★★★（5つ星中）",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "15",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "16",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_07",
+   "venue": "東京",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25822/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良（日曜は晴れ予報）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨。土曜夜時点は良で、日曜は晴れ予報。開催9週目でB→Cコース替わり2週目、コース全体の内ラチ沿いに少しダメージが出て、3〜4コーナーから直線にかけての内ラチ沿いが少しデコボコしてきたが馬場は全体的には悪くない。時計は−2.5〜−2.0秒位と想定。枠は内〜外、直線の伸びはフラット〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "13",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_08",
+   "venue": "東京",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25823/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良（晴れ予報で回復見込み）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨で土曜夜時点はやや重。日曜は晴れ予報で想定馬場状態は良。時計は−1.3〜−0.7秒位と想定。枠はフラット〜外、直線の伸びはフラット、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "13",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "16",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_09",
+   "venue": "東京",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25824/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良（晴れ予報で回復見込み）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨で土曜夜時点はやや重。日曜は晴れ予報で想定馬場状態は良。時計は−1.3〜−0.7秒位と想定。枠はフラット〜外、直線の伸びはフラット、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "horse",
+   "key": "8",
+   "said": {
+    "note": "11/18美浦坂路＆11/26美浦坂路★★（5つ星中）",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "13",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "15",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_10",
+   "venue": "東京",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25825/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良（日曜は晴れ予報）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨。土曜夜時点は良で、日曜は晴れ予報。開催9週目でB→Cコース替わり2週目、コース全体の内ラチ沿いに少しダメージが出て、3〜4コーナーから直線にかけての内ラチ沿いが少しデコボコしてきたが馬場は全体的には悪くない。時計は−2.5〜−2.0秒位と想定。枠は内〜外、直線の伸びはフラット〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "horse",
+   "key": "10",
+   "said": {
+    "note": "最終追い切り美浦坂路★★（5つ星中）",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "12",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_11",
+   "venue": "東京",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25826/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良（日曜は晴れ予報）",
+    "expected_state": "良",
+    "summary": "火曜に1mm・土曜に数ミリの雨。土曜夜時点は良で、日曜は晴れ予報。開催9週目でB→Cコース替わり2週目、コース全体の内ラチ沿いに少しダメージが出て、3〜4コーナーから直線にかけての内ラチ沿いが少しデコボコしてきたが馬場は全体的には悪くない。時計は−2.5〜−2.0秒位と想定。枠は内〜外、直線の伸びはフラット〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "horse",
+   "key": "13",
+   "said": {
+    "note": "7〜8枠を引くことが条件としつつ、東京2400mでの大外一気に期待する穴馬として挙げられている。",
+    "direction": null,
+    "grade": null
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/jc-2026"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "horse",
+   "key": "5",
+   "said": {
+    "note": "最終追い切り栗東CW★★（5つ星中）",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "horse",
+   "key": "9",
+   "said": {
+    "note": "普通の良馬場なら上ではないかと評価されている。前走の英チャンピオンSは稍重でテン乗りだった点から挽回可能と見られている。",
+    "direction": null,
+    "grade": null
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/jc-2026"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "12",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "16",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "17@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "17",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "18@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "18",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_05_12",
+   "venue": "東京",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/tokyo-2026-11-29",
+    "https://www.yosounohone.com/entry/jc-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25827/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_01",
+   "venue": "京都",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨で土曜夜時点はやや重。想定馬場状態は良〜重。時計は雨が降らなければ−1.2〜−0.5秒位、降った場合は雨量次第で−2.8〜−0.5秒位と想定。枠は内〜外、直線の伸びはフラット、前後は前〜展開次第と予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_01",
+   "venue": "京都",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "12",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_01",
+   "venue": "京都",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_01",
+   "venue": "京都",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_01",
+   "venue": "京都",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_01",
+   "venue": "京都",
+   "race_num": 1,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25828/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨。土曜夜時点は良だが、日曜は晴れ時々曇り予報で降水確率が高めのため雨の可能性があり、想定雨量0〜10mm・想定馬場状態は良〜重。開催9週目でB→Cコース替わり2週目、内ラチ沿いに少しダメージ。時計は雨が降らなければ−2.5〜−1.9秒位、降った場合は雨量次第で−2.4〜+1.5秒位と想定。枠は内〜外、直線の伸びはやや内〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_02",
+   "venue": "京都",
+   "race_num": 2,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25829/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_03",
+   "venue": "京都",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨。土曜夜時点は良だが、日曜は晴れ時々曇り予報で降水確率が高めのため雨の可能性があり、想定雨量0〜10mm・想定馬場状態は良〜重。開催9週目でB→Cコース替わり2週目、内ラチ沿いに少しダメージ。時計は雨が降らなければ−2.5〜−1.9秒位、降った場合は雨量次第で−2.4〜+1.5秒位と想定。枠は内〜外、直線の伸びはやや内〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_03",
+   "venue": "京都",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_03",
+   "venue": "京都",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "12",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_03",
+   "venue": "京都",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_03",
+   "venue": "京都",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_03",
+   "venue": "京都",
+   "race_num": 3,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25830/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨で土曜夜時点はやや重。想定馬場状態は良〜重。時計は雨が降らなければ−1.2〜−0.5秒位、降った場合は雨量次第で−2.8〜−0.5秒位と想定。枠は内〜外、直線の伸びはフラット、前後は前〜展開次第と予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_04",
+   "venue": "京都",
+   "race_num": 4,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25831/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_06",
+   "venue": "京都",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨。土曜夜時点は良だが、日曜は晴れ時々曇り予報で降水確率が高めのため雨の可能性があり、想定雨量0〜10mm・想定馬場状態は良〜重。開催9週目でB→Cコース替わり2週目、内ラチ沿いに少しダメージ。時計は雨が降らなければ−2.5〜−1.9秒位、降った場合は雨量次第で−2.4〜+1.5秒位と想定。枠は内〜外、直線の伸びはやや内〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_06",
+   "venue": "京都",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_06",
+   "venue": "京都",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_06",
+   "venue": "京都",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_06",
+   "venue": "京都",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_06",
+   "venue": "京都",
+   "race_num": 6,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25833/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨で土曜夜時点はやや重。想定馬場状態は良〜重。時計は雨が降らなければ−1.2〜−0.5秒位、降った場合は雨量次第で−2.8〜−0.5秒位と想定。枠は内〜外、直線の伸びはフラット、前後は前〜展開次第と予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_07",
+   "venue": "京都",
+   "race_num": 7,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "8",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25834/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨。土曜夜時点は良だが、日曜は晴れ時々曇り予報で降水確率が高めのため雨の可能性があり、想定雨量0〜10mm・想定馬場状態は良〜重。開催9週目でB→Cコース替わり2週目、内ラチ沿いに少しダメージ。時計は雨が降らなければ−2.5〜−1.9秒位、降った場合は雨量次第で−2.4〜+1.5秒位と想定。枠は内〜外、直線の伸びはやや内〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "12",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "13",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_08",
+   "venue": "京都",
+   "race_num": 8,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "9",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25835/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨。土曜夜時点は良だが、日曜は晴れ時々曇り予報で降水確率が高めのため雨の可能性があり、想定雨量0〜10mm・想定馬場状態は良〜重。開催9週目でB→Cコース替わり2週目、内ラチ沿いに少しダメージ。時計は雨が降らなければ−2.5〜−1.9秒位、降った場合は雨量次第で−2.4〜+1.5秒位と想定。枠は内〜外、直線の伸びはやや内〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_09",
+   "venue": "京都",
+   "race_num": 9,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25836/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_10",
+   "venue": "京都",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨で土曜夜時点はやや重。想定馬場状態は良〜重。時計は雨が降らなければ−1.2〜−0.5秒位、降った場合は雨量次第で−2.8〜−0.5秒位と想定。枠は内〜外、直線の伸びはフラット、前後は前〜展開次第と予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_10",
+   "venue": "京都",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_10",
+   "venue": "京都",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_10",
+   "venue": "京都",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "2",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_10",
+   "venue": "京都",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "6",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_10",
+   "venue": "京都",
+   "race_num": 10,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25837/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨で土曜夜時点はやや重。想定馬場状態は良〜重。時計は雨が降らなければ−1.2〜−0.5秒位、降った場合は雨量次第で−2.8〜−0.5秒位と想定。枠は内〜外、直線の伸びはフラット、前後は前〜展開次第と予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "10",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "11",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "1",
+   "said": {
+    "mark": "☆",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "3",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_11",
+   "venue": "京都",
+   "race_num": 11,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25838/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "良",
+    "expected": "良〜重（想定雨量0〜10mm）",
+    "expected_state": "重",
+    "summary": "火曜に26.5mm・金〜土曜に3mmの雨。土曜夜時点は良だが、日曜は晴れ時々曇り予報で降水確率が高めのため雨の可能性があり、想定雨量0〜10mm・想定馬場状態は良〜重。開催9週目でB→Cコース替わり2週目、内ラチ沿いに少しダメージ。時計は雨が降らなければ−2.5〜−1.9秒位、降った場合は雨量次第で−2.4〜+1.5秒位と想定。枠は内〜外、直線の伸びはやや内〜やや外、前後は展開次第〜差しと予想されている。"
+   },
+   "sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "hosts": [
+    "bloodline-trackbias.work",
+    "yosounohone.com",
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "horse",
+   "key": "11",
+   "said": {
+    "note": "最終追い切り美浦坂路★★（5つ星中）",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "horse",
+   "key": "3",
+   "said": {
+    "note": "11/11栗東坂路＆11/19栗東CW＆11/25栗東坂路★★★（5つ星中）",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "horse",
+   "key": "5",
+   "said": {
+    "note": "内で位置を取れて荒れ馬場が得意なタイプとして狙う予定と評価されている。前走から佐々木騎手への乗り替わりも前進材料に挙げられている。",
+    "direction": null,
+    "grade": null
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/keihanhai-2026"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "15",
+   "said": {
+    "mark": "○",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "pick",
+   "key": "18@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "18",
+   "said": {
+    "mark": "△",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "5",
+   "said": {
+    "mark": "▲",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "race_id": "20261129_08_12",
+   "venue": "京都",
+   "race_num": 12,
+   "collected_at": "2026-11-29T09:02:36+09:00",
+   "race_sources": [
+    "https://www.bloodline-trackbias.work/entry/2026/11/28/200000",
+    "https://www.yosounohone.com/entry/kyoto-2026-11-29",
+    "https://www.yosounohone.com/entry/keihanhai-2026",
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/無料競馬AI",
+   "num": "7",
+   "said": {
+    "mark": "◎",
+    "tipster": "無料競馬AI"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/11/26/25839/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
   }
  ]
 }
