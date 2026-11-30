@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-11-30T13:06:53.016800+09:00",
+ "updated_at": "2026-11-30T18:45:34.659039+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -54297,7 +54297,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54322,7 +54331,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 4,
+    "top3": false,
+    "popularity": 6,
+    "horse_name": "サザンヴィターレ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54347,7 +54365,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 2,
+    "horse_name": "ミーアキース",
+    "fukusho_payout": 120,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54372,7 +54399,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 13,
+    "top3": false,
+    "popularity": 15,
+    "horse_name": "ワイプユアアイズ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54397,7 +54433,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 3,
+    "horse_name": "クールランナー",
+    "fukusho_payout": 120,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54422,7 +54467,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 10,
+    "top3": false,
+    "popularity": 4,
+    "horse_name": "ジェラシックパーク",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54447,7 +54501,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 14,
+    "top3": false,
+    "popularity": 16,
+    "horse_name": "ウカテンセイ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54472,7 +54535,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 3,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "エコロブラン",
+    "fukusho_payout": 110,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54501,7 +54573,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "芝",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54526,7 +54607,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 6,
+    "top3": false,
+    "popularity": 6,
+    "horse_name": "ドナズエクリプス",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54551,7 +54641,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 16,
+    "top3": false,
+    "popularity": 16,
+    "horse_name": "クラウンフラッグ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54576,7 +54675,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 11,
+    "top3": false,
+    "popularity": 2,
+    "horse_name": "ポルターガイスト",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54601,7 +54709,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 5,
+    "horse_name": "オルトゥス",
+    "fukusho_payout": 260,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54626,7 +54743,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 3,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "ウィクフォード",
+    "fukusho_payout": 160,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54651,7 +54777,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 5,
+    "top3": false,
+    "popularity": 3,
+    "horse_name": "テンポアニマート",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54680,7 +54815,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54705,7 +54849,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 2,
+    "horse_name": "ポッドコーディア",
+    "fukusho_payout": 150,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54730,7 +54883,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 8,
+    "top3": false,
+    "popularity": 15,
+    "horse_name": "オウケンマックス",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54755,7 +54917,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 11,
+    "top3": false,
+    "popularity": 7,
+    "horse_name": "タイセイアドーレ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54780,7 +54951,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 15,
+    "top3": false,
+    "popularity": 5,
+    "horse_name": "アオイノリプー",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54805,7 +54985,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 6,
+    "top3": false,
+    "popularity": 4,
+    "horse_name": "シャインフォード",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54830,7 +55019,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "サトノフルーク",
+    "fukusho_payout": 110,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54859,7 +55057,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "芝",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54884,7 +55091,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 6,
+    "top3": false,
+    "popularity": 2,
+    "horse_name": "ブルーコメット",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54909,7 +55125,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 9,
+    "top3": false,
+    "popularity": 10,
+    "horse_name": "アリソウミ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54934,7 +55159,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 4,
+    "horse_name": "ブルーマーブル",
+    "fukusho_payout": 370,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54959,7 +55193,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 4,
+    "top3": false,
+    "popularity": 6,
+    "horse_name": "リテラルヴァース",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -54984,7 +55227,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 5,
+    "top3": false,
+    "popularity": 1,
+    "horse_name": "アルコデラルーナ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55013,7 +55265,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55038,7 +55299,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 3,
+    "top3": true,
+    "popularity": 2,
+    "horse_name": "ブリガディア",
+    "fukusho_payout": 130,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55063,7 +55333,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 6,
+    "horse_name": "ホウオウテンノージ",
+    "fukusho_payout": 220,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55088,7 +55367,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 7,
+    "top3": false,
+    "popularity": 3,
+    "horse_name": "キャンディデイト",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55113,7 +55401,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 9,
+    "top3": false,
+    "popularity": 4,
+    "horse_name": "ノエルドネージュ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55138,7 +55435,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 11,
+    "top3": false,
+    "popularity": 5,
+    "horse_name": "アルキラ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55167,7 +55473,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55192,7 +55507,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 12,
+    "top3": false,
+    "popularity": 2,
+    "horse_name": "スターエンブレム",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55217,7 +55541,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "ステラデルークス",
+    "fukusho_payout": 210,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55242,7 +55575,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 6,
+    "top3": false,
+    "popularity": 11,
+    "horse_name": "インディヴァイン",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55267,7 +55609,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 11,
+    "top3": false,
+    "popularity": 6,
+    "horse_name": "ヘインズポイント",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55292,7 +55643,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 8,
+    "top3": false,
+    "popularity": 5,
+    "horse_name": "ピースサイン",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55321,7 +55681,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55346,7 +55715,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 4,
+    "horse_name": "フルミネブル",
+    "fukusho_payout": 320,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55371,7 +55749,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 3,
+    "top3": true,
+    "popularity": 5,
+    "horse_name": "スーパーガール",
+    "fukusho_payout": 270,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55396,7 +55783,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 15,
+    "top3": false,
+    "popularity": 9,
+    "horse_name": "リドルトリガー",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55421,7 +55817,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "モノポリオ",
+    "fukusho_payout": 110,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55446,7 +55851,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 6,
+    "top3": false,
+    "popularity": 8,
+    "horse_name": "ノボリフジ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55471,7 +55885,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 10,
+    "top3": false,
+    "popularity": 7,
+    "horse_name": "タイセイモノリス",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55496,7 +55919,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 16,
+    "top3": false,
+    "popularity": 2,
+    "horse_name": "ペロ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55525,7 +55957,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "芝",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55550,7 +55991,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 3,
+    "horse_name": "トルタパスカリーナ",
+    "fukusho_payout": 180,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55575,7 +56025,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 9,
+    "top3": false,
+    "popularity": 6,
+    "horse_name": "ヴァンクライ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55600,7 +56059,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 3,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "ベルウッドディープ",
+    "fukusho_payout": 130,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55625,7 +56093,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 11,
+    "top3": false,
+    "popularity": 13,
+    "horse_name": "モーモーゼロ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55650,7 +56127,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 7,
+    "horse_name": "ブレイクソロ",
+    "fukusho_payout": 290,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55675,7 +56161,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 10,
+    "top3": false,
+    "popularity": 2,
+    "horse_name": "エクラドリオン",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55704,7 +56199,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55729,7 +56233,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 2,
+    "horse_name": "ハクシンブライアン",
+    "fukusho_payout": 170,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55754,7 +56267,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 8,
+    "top3": false,
+    "popularity": 4,
+    "horse_name": "タケルハーロック",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55779,7 +56301,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 12,
+    "top3": false,
+    "popularity": 1,
+    "horse_name": "サマーマッドネス",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55804,7 +56335,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 4,
+    "top3": false,
+    "popularity": 6,
+    "horse_name": "テイクオンミー",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55829,7 +56369,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 11,
+    "top3": false,
+    "popularity": 15,
+    "horse_name": "フィーチャリング",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55854,7 +56403,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 3,
+    "horse_name": "パイシャオピン",
+    "fukusho_payout": 200,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55883,7 +56441,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "ダート",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55908,7 +56475,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 13,
+    "top3": false,
+    "popularity": 5,
+    "horse_name": "スマートスピア",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55933,7 +56509,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 16,
+    "top3": false,
+    "popularity": 15,
+    "horse_name": "タイセイレスポンス",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55958,7 +56543,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 3,
+    "top3": true,
+    "popularity": 3,
+    "horse_name": "ヴァンドーム",
+    "fukusho_payout": 200,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -55983,7 +56577,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "オンザムービー",
+    "fukusho_payout": 140,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56008,7 +56611,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 4,
+    "top3": false,
+    "popularity": 2,
+    "horse_name": "ザーフィル",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56033,7 +56645,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 5,
+    "top3": false,
+    "popularity": 4,
+    "horse_name": "ヘリオトロープ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56062,7 +56683,16 @@
     "bloodline-trackbias.work",
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "actual_track_condition": "良",
+    "actual_surface": "芝",
+    "said_state_at_collection": "良",
+    "collection_state_matches_actual": true,
+    "said_expected_state": "良",
+    "expected_state_matches_actual": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56087,7 +56717,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 17,
+    "top3": false,
+    "popularity": 18,
+    "horse_name": "カップッチョ",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56112,7 +56751,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 6,
+    "top3": false,
+    "popularity": 4,
+    "horse_name": "ピエドゥラパン",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56137,7 +56785,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 5,
+    "top3": false,
+    "popularity": 3,
+    "horse_name": "ヤマニンアレシス",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56162,7 +56819,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 1,
+    "top3": true,
+    "popularity": 2,
+    "horse_name": "ワディアルリヤハ",
+    "fukusho_payout": 150,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56187,7 +56853,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 2,
+    "top3": true,
+    "popularity": 1,
+    "horse_name": "ペールノエル",
+    "fukusho_payout": 170,
+    "fukusho_sold": true
+   }
   },
   {
    "date": "2026-11-30",
@@ -56212,7 +56887,16 @@
    "hosts": [
     "muryou-keiba-ai.jp"
    ],
-   "result": null
+   "result": {
+    "checked_at": "2026-11-30T18:45:34.659039+09:00",
+    "source": "history.db:race_history.track_condition（確定馬場） / history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）",
+    "place": 8,
+    "top3": false,
+    "popularity": 12,
+    "horse_name": "カフェラバー",
+    "fukusho_payout": null,
+    "fukusho_sold": true
+   }
   }
  ]
 }
