@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-05T09:04:48.606901+09:00",
+ "updated_at": "2026-12-05T13:22:36.877779+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -3383,6 +3383,27 @@
   },
   {
    "date": "2026-12-05",
+   "race_id": "20261205_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "race_name": "3歳以上2勝クラス",
+   "num": 4,
+   "name": "リヴァイ",
+   "pop": 1,
+   "solo_rank": 6,
+   "rl_rank": 1,
+   "odds": 3.6,
+   "conf": 53,
+   "verdict": "skip",
+   "in_scope": false,
+   "scope_reason": "平場でレース信頼度53（66未満）",
+   "snapshot": "2026-12-05T13:07:54.518446+09:00",
+   "odds_coverage": 0.941,
+   "recorded_at": "2026-12-05T13:22:36.877571+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
    "race_id": "20261205_07_03",
    "venue": "中京",
    "race_num": 3,
@@ -3442,6 +3463,27 @@
    "snapshot": "2026-12-05T08:51:53.637230+09:00",
    "odds_coverage": 0.899,
    "recorded_at": "2026-12-05T09:04:48.606661+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "race_id": "20261205_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "race_name": "3歳以上1勝クラス",
+   "num": 3,
+   "name": "フルールジェンヌ",
+   "pop": 1,
+   "solo_rank": 12,
+   "rl_rank": 1,
+   "odds": 3.5,
+   "conf": 45,
+   "verdict": "skip",
+   "in_scope": false,
+   "scope_reason": "平場でレース信頼度45（66未満）",
+   "snapshot": "2026-12-05T13:07:54.518446+09:00",
+   "odds_coverage": 0.941,
+   "recorded_at": "2026-12-05T13:22:36.877571+09:00",
    "result": null
   }
  ]
