@@ -101116,70 +101116,70 @@
   {
     "date": "2026-12-05",
     "divergence": {
-      "total_horses": 18907,
-      "total_races": 1428,
+      "total_horses": 19359,
+      "total_races": 1463,
       "bucket_stats": [
         {
           "bucket": "AI<<市場(<0.5x)",
-          "count": 870,
-          "win_rate": 17.2,
+          "count": 874,
+          "win_rate": 17.3,
           "top3_rate": 37.9,
-          "tansho_roi": 51.6,
-          "avg_ai_prob": 0.0644,
-          "avg_mkt_prob": 0.1946
+          "tansho_roi": 51.5,
+          "avg_ai_prob": 0.0648,
+          "avg_mkt_prob": 0.1951
         },
         {
           "bucket": "AI<市場(0.5-0.8x)",
-          "count": 2765,
+          "count": 2831,
           "win_rate": 14.0,
           "top3_rate": 33.9,
-          "tansho_roi": 70.1,
-          "avg_ai_prob": 0.0911,
-          "avg_mkt_prob": 0.1361
+          "tansho_roi": 70.4,
+          "avg_ai_prob": 0.0914,
+          "avg_mkt_prob": 0.1365
         },
         {
           "bucket": "一致(0.8-1.2x)",
-          "count": 6352,
+          "count": 6522,
           "win_rate": 9.1,
-          "top3_rate": 28.4,
-          "tansho_roi": 72.2,
-          "avg_ai_prob": 0.0879,
-          "avg_mkt_prob": 0.0903
+          "top3_rate": 28.5,
+          "tansho_roi": 72.6,
+          "avg_ai_prob": 0.0882,
+          "avg_mkt_prob": 0.0905
         },
         {
           "bucket": "AI>市場(1.2-2.0x)",
-          "count": 5290,
+          "count": 5419,
           "win_rate": 4.7,
-          "top3_rate": 17.2,
-          "tansho_roi": 65.8,
-          "avg_ai_prob": 0.0678,
-          "avg_mkt_prob": 0.0467
+          "top3_rate": 17.1,
+          "tansho_roi": 65.4,
+          "avg_ai_prob": 0.0677,
+          "avg_mkt_prob": 0.0466
         },
         {
           "bucket": "AI>>市場(2.0-3.0x)",
-          "count": 2028,
-          "win_rate": 2.1,
+          "count": 2081,
+          "win_rate": 2.0,
           "top3_rate": 9.6,
-          "tansho_roi": 61.3,
-          "avg_ai_prob": 0.0483,
-          "avg_mkt_prob": 0.0203
+          "tansho_roi": 59.8,
+          "avg_ai_prob": 0.0482,
+          "avg_mkt_prob": 0.0202
         },
         {
           "bucket": "AI>>>市場(3.0x+)",
-          "count": 1602,
-          "win_rate": 1.6,
-          "top3_rate": 6.9,
-          "tansho_roi": 48.3,
-          "avg_ai_prob": 0.0591,
-          "avg_mkt_prob": 0.013
+          "count": 1632,
+          "win_rate": 1.5,
+          "top3_rate": 6.8,
+          "tansho_roi": 47.4,
+          "avg_ai_prob": 0.0585,
+          "avg_mkt_prob": 0.0128
         }
       ],
       "rank_matrix": [
         {
           "pop_band": "1",
           "rl_band": "1",
-          "count": 1271,
-          "win_rate": 34.0,
+          "count": 1306,
+          "win_rate": 33.9,
           "top3_rate": 64.1,
           "tansho_roi": 90.6
         },
@@ -101226,26 +101226,26 @@
         {
           "pop_band": "2-3",
           "rl_band": "2-3",
-          "count": 2291,
+          "count": 2355,
           "win_rate": 15.2,
-          "top3_rate": 45.6,
-          "tansho_roi": 84.5
+          "top3_rate": 45.5,
+          "tansho_roi": 84.2
         },
         {
           "pop_band": "2-3",
           "rl_band": "4-5",
-          "count": 312,
-          "win_rate": 16.0,
-          "top3_rate": 37.2,
-          "tansho_roi": 98.7
+          "count": 317,
+          "win_rate": 16.4,
+          "top3_rate": 37.9,
+          "tansho_roi": 100.2
         },
         {
           "pop_band": "2-3",
           "rl_band": "6-9",
-          "count": 114,
+          "count": 115,
           "win_rate": 7.0,
-          "top3_rate": 30.7,
-          "tansho_roi": 46.8
+          "top3_rate": 30.4,
+          "tansho_roi": 46.3
         },
         {
           "pop_band": "2-3",
@@ -101266,26 +101266,26 @@
         {
           "pop_band": "4-5",
           "rl_band": "2-3",
-          "count": 332,
-          "win_rate": 10.2,
-          "top3_rate": 36.1,
-          "tansho_roi": 91.1
+          "count": 338,
+          "win_rate": 10.4,
+          "top3_rate": 35.8,
+          "tansho_roi": 92.0
         },
         {
           "pop_band": "4-5",
           "rl_band": "4-5",
-          "count": 1862,
-          "win_rate": 8.3,
-          "top3_rate": 30.1,
-          "tansho_roi": 77.5
+          "count": 1919,
+          "win_rate": 8.4,
+          "top3_rate": 30.2,
+          "tansho_roi": 77.8
         },
         {
           "pop_band": "4-5",
           "rl_band": "6-9",
-          "count": 565,
-          "win_rate": 5.7,
-          "top3_rate": 24.1,
-          "tansho_roi": 61.8
+          "count": 571,
+          "win_rate": 5.6,
+          "top3_rate": 24.0,
+          "tansho_roi": 61.1
         },
         {
           "pop_band": "4-5",
@@ -101314,15 +101314,15 @@
         {
           "pop_band": "6-9",
           "rl_band": "4-5",
-          "count": 589,
+          "count": 596,
           "win_rate": 5.9,
-          "top3_rate": 23.8,
-          "tansho_roi": 81.6
+          "top3_rate": 24.0,
+          "tansho_roi": 80.6
         },
         {
           "pop_band": "6-9",
           "rl_band": "6-9",
-          "count": 3873,
+          "count": 3979,
           "win_rate": 3.5,
           "top3_rate": 16.9,
           "tansho_roi": 62.7
@@ -101330,10 +101330,10 @@
         {
           "pop_band": "6-9",
           "rl_band": "10+",
-          "count": 903,
+          "count": 924,
           "win_rate": 2.8,
-          "top3_rate": 10.9,
-          "tansho_roi": 53.9
+          "top3_rate": 10.8,
+          "tansho_roi": 54.5
         },
         {
           "pop_band": "10+",
@@ -101362,23 +101362,23 @@
         {
           "pop_band": "10+",
           "rl_band": "6-9",
-          "count": 896,
+          "count": 916,
           "win_rate": 2.9,
-          "top3_rate": 10.8,
+          "top3_rate": 10.9,
           "tansho_roi": 88.7
         },
         {
           "pop_band": "10+",
           "rl_band": "10+",
-          "count": 5318,
-          "win_rate": 1.1,
+          "count": 5442,
+          "win_rate": 1.0,
           "top3_rate": 4.9,
-          "tansho_roi": 42.7
+          "tansho_roi": 42.2
         }
       ],
       "ai_fav_win_rate": 32.1,
       "mkt_fav_win_rate": 33.5,
-      "agree_count": 1271,
+      "agree_count": 1306,
       "disagree_count": 153,
       "disagree_ai_wins": 25,
       "disagree_mkt_wins": 46,
@@ -102036,60 +102036,69 @@
           "agree": 11,
           "disagree_ai": 0,
           "disagree_mkt": 0
+        },
+        {
+          "date": "2026-12-05",
+          "n": 452,
+          "ai_wins": 11,
+          "mkt_wins": 0,
+          "agree": 35,
+          "disagree_ai": 0,
+          "disagree_mkt": 0
         }
       ]
     },
     "odds_movement": {
-      "total_horses": 10272,
+      "total_horses": 10490,
       "bucket_stats": [
         {
           "bucket": "急騰(↓30%+)",
-          "count": 807,
+          "count": 811,
           "win_rate": 7.2,
-          "top3_rate": 25.8,
-          "avg_change_pct": -48.4
+          "top3_rate": 25.9,
+          "avg_change_pct": -48.3
         },
         {
           "bucket": "急騰相当(バッジ対象外)",
-          "count": 258,
-          "win_rate": 30.6,
-          "top3_rate": 62.8,
-          "avg_change_pct": -37.6
+          "count": 267,
+          "win_rate": 30.3,
+          "top3_rate": 62.2,
+          "avg_change_pct": -37.4
         },
         {
           "bucket": "上昇(↓15-30%)",
-          "count": 409,
-          "win_rate": 4.2,
+          "count": 414,
+          "win_rate": 4.3,
           "top3_rate": 23.2,
           "avg_change_pct": -25.2
         },
         {
           "bucket": "上昇相当(バッジ対象外)",
-          "count": 694,
+          "count": 706,
           "win_rate": 17.4,
-          "top3_rate": 44.7,
+          "top3_rate": 44.8,
           "avg_change_pct": -20.4
         },
         {
           "bucket": "横ばい(±15%)",
-          "count": 2971,
-          "win_rate": 11.1,
+          "count": 3044,
+          "win_rate": 11.2,
           "top3_rate": 30.2,
           "avg_change_pct": -0.2
         },
         {
           "bucket": "下降(↑15-30%)",
-          "count": 1055,
-          "win_rate": 6.1,
-          "top3_rate": 21.7,
+          "count": 1075,
+          "win_rate": 6.0,
+          "top3_rate": 21.6,
           "avg_change_pct": 22.3
         },
         {
           "bucket": "急落(↑30%+)",
-          "count": 4078,
+          "count": 4173,
           "win_rate": 2.7,
           "top3_rate": 10.7,
-          "avg_change_pct": 195.0
+          "avg_change_pct": 192.8
         }
       ],
       "big_risers": [
@@ -102297,12 +102306,12 @@
         }
       ],
       "ai_agrees_rising": {
-        "count": 280,
-        "top3_rate": 45.7
+        "count": 284,
+        "top3_rate": 45.4
       },
       "ai_ignores_rising": {
-        "count": 749,
-        "top3_rate": 17.0
+        "count": 752,
+        "top3_rate": 16.9
       }
     }
   }
