@@ -12,13 +12,19 @@
 そうでなければ**自分でワークフローを起動する**:
 
 ```
-mcp__github__actions_run_trigger
-  method: run_workflow / owner: hanagenuku / repo: keiba_ai
-  workflow_id: weekend.yml / ref: main / inputs: {"mode": "refresh"}
+gh api -X POST repos/hanagenuku/keiba_ai/actions/workflows/weekend.yml/dispatches \
+  -f ref=main -f 'inputs[mode]=refresh'
 ```
 
-`mcp__github__actions_list`（method `list_workflow_runs`・resource_id `weekend.yml`）で
-完了まで待つ。実測で13〜14分かかる。foreground の `sleep` は使えないので `Monitor` を使う。
+🔴 **GitHub の MCP ツールは 2026-12-05 に廃止された。`gh api`（REST）を使う。**
+`gh pr` などの porcelain と GraphQL は拒否される。
+
+完了待ちは `Monitor` で latest.json を見るのが一番確実（ワークフローの状態より、
+欲しいものが出たかで判定する）:
+```
+until git fetch -q origin main && git show origin/main:data/latest.json | grep -q '"'"$TODAY"'_'; do sleep 20; done
+```
+実測で13〜14分かかる。foreground の `sleep` は使えないので `Monitor` を使う。
 🔑 **待っている13〜14分を空けない。この間に 3 の web 収集を始める**（2026-11-10 変更）。
 **09:30 JST を過ぎたら待つのをやめ**、その時点の latest.json で先に進む（1R目は概ね 09:50）。
 
@@ -93,8 +99,22 @@ mcp__github__actions_run_trigger
 記事に載らない（`src/product/web_block.py` が落として「出典が確認できなかった記述N件」と出す）。
 
 ローカルに書いたら `python3 scripts/build_product_article.py` が読む。
-あわせて `mcp__github__create_or_update_file` で **このファイルだけ** main に直接置く
-（`data/` 配下のデータコミットは North Star #2 の例外）。
+あわせて **main にも置く**。🔴 やり方は 2026-12-06 に変わった:
+
+```
+python3 -c "import json;d=json.load(open('data/claude_web_findings.json'));print(json.dumps(d,ensure_ascii=False,separators=(',',':')))" > /tmp/f.json
+gh api -X POST repos/hanagenuku/keiba_ai/actions/workflows/put-findings.yml/dispatches \
+  -f ref=main -f "inputs[date]=$TODAY" --field "inputs[findings]=@/tmp/f.json"
+```
+
+`put-findings.yml` が JSON と `date` と `sources` を検証し、本番の `load_findings` で
+読めることを確かめてから **bot として** main にコミットし、台帳（`web_findings_log.json`）
+にも記録する。失敗したらワークフローのログを読んで報告する（自分で main に push しない）。
+
+🔴 **なぜこの形か**: GitHub の MCP ツール（`create_or_update_file`）は 2026-12-05 に廃止され、
+`gh api -X PUT .../contents/...` はプロキシが 403 で拒否する（CLAUDE.md §5）。
+セッションから main へ直接 push するのは North Star #2 で禁止なので、
+**bot にコミットさせる**のがルールに沿う唯一の形。
 ⚠ ローカルの作業ブランチを main に push しない。`git add -A` を使わない。コードは1行も触らない。
 ⚠ アプリ（index.html）側がこの見解を表示するのは **11:30 の refresh 以降**。
    朝の記事には即座に入る（記事が本命の成果物なので、2回目の refresh は待たない）。
