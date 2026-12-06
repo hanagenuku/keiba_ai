@@ -2,7 +2,7 @@
 
 ```
 card: bet_strategy_lab/CRITERIA_BET_04_axis_partners.md
-status: registered
+status: measured（2026-12-06・3券種とも不合格。RESULTS_BET_04_axis_partners.md）
 registered_at: 2026-12-06（測定前）
 依頼: ユーザー「回収率を上げるための調査をしてください。何度もやっているが、やってください。
       買い目の候補（軸の精度と紐の範囲など）の最適な範囲も調べて」（2026-12-06）
