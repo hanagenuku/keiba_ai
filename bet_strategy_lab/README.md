@@ -56,12 +56,16 @@
 - `CRITERIA_BET_01.md` は**雛形**（`status: template`）で、測定していない。
 - `EXPLORE_conf_band_bets.md` は**記述統計**（判定ではない。確認期が存在しないため）。
 
-## 🔴 この2件が同じ壁に当たっている: 本番の `conf` が保存されていない
+## 🔴 `conf` の正しい取り出し方（BET_02 と BET_03 が測定不能になった原因）
 
-`race_predictions` に `conf` 列が無く、本番は `win_prob` から Harville で
-その場で計算して捨てている。そのため「本番と同じ conf」を名乗る再現は式の選択が入り、
-2026-11-25 の再現と 2026-12-06 の再現は**同じ窓・同じ1,432レースでも最大21本ずれた**
-（`RESULTS_BET_03_grade.md` §2-3）。
+**`conf` は `race_predictions.fuku_prob`（`rl_rank=1` の行）に保存されている。**
+`scripts/generate_stats.py::_axis_conf_map` が `int(round(fuku_prob*100))` で復元し、
+2026-10-18 の34レースで `latest.json` と **34/34 完全一致**した突合済みの経路。
 
-→ **`conf` を予想時点で保存するまで、`conf` の帯を切る検証はどれも測れない。**
-新しいカードを書く前にここを直す。
+🔴 **`win_prob` から Harville で組み直さない。** 2026-11-25（BET_02）は複勝モデルの
+生確率を使い、2026-12-06（BET_03）は `win_prob`→Harville を使って、**どちらも
+中止条件が発火して測定不能になった**。`fuku_prob` 経路で数え直すと参照と
+8ビンすべて差0で一致する（`RESULTS_BET_03_grade.md` §3・2026-12-06 訂正）。
+
+⚠ 得られるのは**その日の最後の refresh 時点**の conf。朝の記事の値とは
+11:30/14:00 の追い更新で数ポイントずれることがある。

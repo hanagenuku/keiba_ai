@@ -3,9 +3,12 @@
 
 🔴 カード §3 のとおり、これは**重賞ではない**。OP特別・リステッドを含む
    上位条件戦の集合で、真の重賞はその部分集合。結果を「重賞は〜」と読み替えない。
-🔴 本番の conf は残差モデルの出力から再現できない（CLAUDE.md §3）。
-   ここでは `race_predictions.win_prob`（本番の softmax 後の値そのもの）から
-   Harville で top3 を組んで再現する。生確率や margin 順で代用しない。
+🔴🔴 **2026-12-06 訂正: 下の conf 再現（win_prob → Harville）は誤り。**
+   conf は `race_predictions.fuku_prob`（`rl_rank=1` の行）に保存されている
+   （`scripts/generate_stats.py::_axis_conf_map`。latest.json と 34/34 一致）。
+   この誤りで中止条件4が発火し、測定は不能に終わった（RESULTS_BET_03_grade.md §3）。
+   **このファイルは eval_grade.log と対応させるため当時のまま残している。**
+   新しい測定で流用しないこと。正しい経路は eval_axis_partners.py を見る。
 🔴 本番の data/ には1バイトも書かない。読むのは keiba.db と history.db だけ。
 
 使い方: python3 bet_strategy_lab/eval_grade.py

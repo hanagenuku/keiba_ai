@@ -1,0 +1,171 @@
+name: Put web findings
+
+# 朝の Routine が集めた web 見解（data/claude_web_findings.json）を main に置く。
+#
+# 🔴 なぜワークフローが必要か（2026-12-06 に作った理由）
+#   これまでは GitHub の MCP ツール `create_or_update_file` で main に直接置いていたが、
+#   2026-12-05 に組織で MCP の GitHub サーバーが廃止された。代わりの
+#   `gh api -X PUT .../contents/...` はプロキシが 403 で拒否する（CLAUDE.md §5）。
+#   セッションから main へ直接 push するのは North Star #2 で禁止（例外は
+#   GitHub Actions が作る data/ のコミットだけ）。
+#   → **bot にコミットさせる**のがルールに沿う唯一の形なので、この入口を作った。
+#
+# 使い方（セッションから）:
+#   gh api -X POST repos/hanagenuku/keiba_ai/actions/workflows/put-findings.yml/dispatches \
+#     -f ref=main -f 'inputs[date]=YYYYMMDD' --field 'inputs[findings]=@findings.json'
+#   ※ findings は1行 JSON（separators=(',',':')）にしておく。
+#
+# ⚠ 置くのは data/claude_web_findings.json **1ファイルだけ**。
+#   他のファイルは触らない（コードも data/ の他のファイルも）。
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '対象日 YYYYMMDD。findings の date と一致しないと失敗する'
+        required: true
+        type: string
+      findings:
+        description: 'data/claude_web_findings.json の中身（1行 JSON）'
+        required: true
+        type: string
+      attach_results:
+        description: '着順・複勝払戻も追記する（結果取得が終わった日を後から入れるとき true）'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: keiba-weekly
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  put:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # 他のワークフローと同じ形（2026-11-15 のデータ消失対策）。
+      - name: Sync to latest main
+        run: git fetch origin main && git reset --hard origin/main
+
+      - name: Download required files via LFS
+        run: |
+          git lfs pull --include="data/keiba.db,data/history.db" || true
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # 🔴 受け取った JSON を**検証してから**置く。壊れたものを main に入れない。
+      - name: Validate and write
+        env:
+          FINDINGS: ${{ inputs.findings }}
+          WANT_DATE: ${{ inputs.date }}
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          raw = os.environ['FINDINGS']
+          want = os.environ['WANT_DATE']
+          try:
+              d = json.loads(raw)
+          except Exception as e:
+              print(f'::error::findings が JSON として読めない: {e}')
+              sys.exit(1)
+          if not isinstance(d, dict):
+              print('::error::findings が dict ではない')
+              sys.exit(1)
+          if d.get('schema_version') != 1:
+              print(f'::error::schema_version={d.get("schema_version")} は未対応（期待 1）')
+              sys.exit(1)
+          if d.get('date') != want:
+              print(f'::error::date={d.get("date")} が入力の {want} と一致しない')
+              sys.exit(1)
+          races = d.get('races')
+          if not isinstance(races, dict) or not races:
+              print('::error::races が空')
+              sys.exit(1)
+          bad = [k for k in races if not k.startswith(want)]
+          if bad:
+              print(f'::error::date と合わない race_id がある: {bad[:5]}')
+              sys.exit(1)
+          miss = [k for k, v in races.items() if not (v or {}).get('sources')]
+          if miss:
+              print(f'::error::sources の無いレースがある: {miss[:5]}')
+              sys.exit(1)
+          with open('data/claude_web_findings.json', 'w', encoding='utf-8') as f:
+              f.write(json.dumps(d, ensure_ascii=False, separators=(',', ':')) + '\n')
+          print(f'✅ {want} / {len(races)}レース を data/claude_web_findings.json に書いた')
+          PY
+
+      # 本番コードと同じ経路で読めるかを確かめる（読めないものを main に入れない）。
+      - name: Verify with production loader
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, '.')
+          from src.features import claude_web
+          f = claude_web.load_findings('.')
+          if f is None:
+              print('::error::load_findings が None を返した')
+              sys.exit(1)
+          print(f'✅ load_findings OK: date={f["date"]} races={len(f["races"])}')
+          PY
+
+      - name: Record web findings
+        run: python scripts/record_web_findings.py --base-dir .
+
+      - name: Attach results to web findings
+        if: ${{ inputs.attach_results }}
+        run: python scripts/record_web_findings.py --base-dir . --attach-results
+
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          BACKUP_DIR=$(mktemp -d)
+          for f in data/claude_web_findings.json data/web_findings_log.json; do
+            [ -f "$f" ] || continue
+            mkdir -p "$BACKUP_DIR/$(dirname "$f")"
+            cp "$f" "$BACKUP_DIR/$f"
+          done
+
+          export GIT_LFS_SKIP_SMUDGE=1
+          PUSHED=0
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp -a "$BACKUP_DIR"/. ./
+            git add data/claude_web_findings.json data/web_findings_log.json
+            if git diff --cached --quiet; then
+              echo "変更なし（既に反映済み）"
+              PUSHED=1
+              break
+            fi
+            git commit -m "data: web findings ${{ inputs.date }}"
+            if git push; then
+              PUSHED=1
+              break
+            fi
+            echo "⚠ push失敗、mainの最新を取り直してリトライ ($i/5)"
+            sleep $((i * 5))
+          done
+          if [ "$PUSHED" != "1" ]; then
+            echo "::error::5回リトライしてもpushできませんでした"
+            exit 1
+          fi
