@@ -2,7 +2,7 @@
 
 ```
 card: venue/CRITERIA_VENUE.md
-status: registered（測定前）
+status: measured（2026-12-06・測定不能。中止条件3つ発火。RESULTS_VENUE.md）
 registered_at: 2026-12-06
 依頼: ユーザー「競馬場ごとの予想と結果の乖離を見つけて、その差を埋める策を考えて」（2026-12-06）
 ```
