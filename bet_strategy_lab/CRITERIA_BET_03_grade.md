@@ -2,7 +2,7 @@
 
 ```
 card: bet_strategy_lab/CRITERIA_BET_03_grade.md
-status: registered
+status: measured（2026-12-06・測定不能。RESULTS_BET_03_grade.md）
 registered_at: 2026-12-06（測定前）
 依頼: ユーザー「重賞だけを別扱いにする案を事前登録カードを書いて測る」（2026-12-06）
 ```
