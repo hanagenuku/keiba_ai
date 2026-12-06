@@ -374,5 +374,45 @@
     "ai_logloss": 0.223,
     "mkt_logloss": 0.2157,
     "delta": 0.0073
+  },
+  {
+    "date": "2026-11-28",
+    "races": 23,
+    "horses": 329,
+    "ai_logloss": 0.2061,
+    "mkt_logloss": 0.1916,
+    "delta": 0.0145
+  },
+  {
+    "date": "2026-11-29",
+    "races": 23,
+    "horses": 316,
+    "ai_logloss": 0.204,
+    "mkt_logloss": 0.1953,
+    "delta": 0.0086
+  },
+  {
+    "date": "2026-11-30",
+    "races": 11,
+    "horses": 168,
+    "ai_logloss": 0.1954,
+    "mkt_logloss": 0.192,
+    "delta": 0.0034
+  },
+  {
+    "date": "2026-12-05",
+    "races": 35,
+    "horses": 452,
+    "ai_logloss": 0.2314,
+    "mkt_logloss": 0.2239,
+    "delta": 0.0075
+  },
+  {
+    "date": "2026-12-06",
+    "races": 35,
+    "horses": 455,
+    "ai_logloss": 0.2341,
+    "mkt_logloss": 0.2225,
+    "delta": 0.0116
   }
 ]
