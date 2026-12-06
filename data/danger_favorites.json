@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-06T13:02:49.401552+09:00",
+ "updated_at": "2026-12-06T18:47:21.337117+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -3575,7 +3575,17 @@
    "snapshot": "2026-12-06T12:43:55.068748+09:00",
    "odds_coverage": 1.0,
    "recorded_at": "2026-12-06T13:02:49.401329+09:00",
-   "result": null
+   "result": {
+    "place": 15,
+    "top3": false,
+    "n_finishers": 16,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "post_time": "13:20",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.337117+09:00",
+    "source": "history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）"
+   }
   },
   {
    "date": "2026-12-06",
@@ -3596,7 +3606,17 @@
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
    "odds_coverage": 0.939,
    "recorded_at": "2026-12-06T09:03:10.673888+09:00",
-   "result": null
+   "result": {
+    "place": 7,
+    "top3": false,
+    "n_finishers": 16,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "post_time": "13:20",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.337117+09:00",
+    "source": "history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）"
+   }
   },
   {
    "date": "2026-12-06",
@@ -3617,7 +3637,17 @@
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
    "odds_coverage": 0.939,
    "recorded_at": "2026-12-06T09:03:10.673888+09:00",
-   "result": null
+   "result": {
+    "place": 1,
+    "top3": true,
+    "n_finishers": 16,
+    "fukusho_payout": 120,
+    "fukusho_sold": true,
+    "post_time": "15:40",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.337117+09:00",
+    "source": "history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）"
+   }
   },
   {
    "date": "2026-12-06",
@@ -3638,7 +3668,17 @@
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
    "odds_coverage": 0.939,
    "recorded_at": "2026-12-06T09:03:10.673888+09:00",
-   "result": null
+   "result": {
+    "place": 2,
+    "top3": true,
+    "n_finishers": 16,
+    "fukusho_payout": 150,
+    "fukusho_sold": true,
+    "post_time": "16:25",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.337117+09:00",
+    "source": "history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）"
+   }
   },
   {
    "date": "2026-12-06",
@@ -3659,7 +3699,17 @@
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
    "odds_coverage": 0.939,
    "recorded_at": "2026-12-06T09:03:10.673888+09:00",
-   "result": null
+   "result": {
+    "place": 2,
+    "top3": true,
+    "n_finishers": 16,
+    "fukusho_payout": 160,
+    "fukusho_sold": true,
+    "post_time": "15:11",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.337117+09:00",
+    "source": "history.db:horse_history.place（着順） / keiba.db:race_dividends（複勝払戻） / keiba.db:race_schedule（発走時刻）"
+   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-06T13:02:49.514785+09:00",
+ "updated_at": "2026-12-06T18:47:21.383662+09:00",
  "entries": [
   {
    "date": "2026-11-14",
@@ -2576,7 +2576,21 @@
    "solo_rank": 3,
    "p1_num": 10,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 12,
+    "top3": false,
+    "n_finishers": 16,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 16,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": true,
+    "post_time": "09:50",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2593,7 +2607,21 @@
    "solo_rank": 3,
    "p1_num": 2,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 12,
+    "top3": false,
+    "n_finishers": 14,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 3,
+    "p1_top3": true,
+    "p1_fukusho_payout": 110,
+    "beat_p1": false,
+    "post_time": "10:50",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2610,7 +2638,21 @@
    "solo_rank": 4,
    "p1_num": 13,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 2,
+    "top3": true,
+    "n_finishers": 16,
+    "fukusho_payout": 200,
+    "fukusho_sold": true,
+    "p1_place": 8,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": true,
+    "post_time": "13:40",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2627,7 +2669,21 @@
    "solo_rank": 2,
    "p1_num": 4,
    "snapshot": "2026-12-06T12:43:55.068748+09:00",
-   "result": null
+   "result": {
+    "place": 13,
+    "top3": false,
+    "n_finishers": 16,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 4,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": false,
+    "post_time": "15:20",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2644,7 +2700,21 @@
    "solo_rank": 5,
    "p1_num": 4,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 3,
+    "top3": true,
+    "n_finishers": 11,
+    "fukusho_payout": 480,
+    "fukusho_sold": true,
+    "p1_place": 5,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": true,
+    "post_time": "10:00",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2661,7 +2731,21 @@
    "solo_rank": 4,
    "p1_num": 7,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 7,
+    "top3": false,
+    "n_finishers": 11,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 10,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": true,
+    "post_time": "11:00",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2678,7 +2762,21 @@
    "solo_rank": 8,
    "p1_num": 6,
    "snapshot": "2026-12-06T12:43:55.068748+09:00",
-   "result": null
+   "result": {
+    "place": 14,
+    "top3": false,
+    "n_finishers": 18,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 9,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": false,
+    "post_time": "14:20",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2695,7 +2793,21 @@
    "solo_rank": 2,
    "p1_num": 6,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 18,
+    "top3": false,
+    "n_finishers": 18,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 9,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": false,
+    "post_time": "14:20",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2712,7 +2824,21 @@
    "solo_rank": 7,
    "p1_num": 9,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 2,
+    "top3": true,
+    "n_finishers": 12,
+    "fukusho_payout": 390,
+    "fukusho_sold": true,
+    "p1_place": 3,
+    "p1_top3": true,
+    "p1_fukusho_payout": 230,
+    "beat_p1": true,
+    "post_time": "15:01",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2729,7 +2855,21 @@
    "solo_rank": 5,
    "p1_num": 11,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 3,
+    "top3": true,
+    "n_finishers": 16,
+    "fukusho_payout": 410,
+    "fukusho_sold": true,
+    "p1_place": 1,
+    "p1_top3": true,
+    "p1_fukusho_payout": 120,
+    "beat_p1": false,
+    "post_time": "15:40",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2746,7 +2886,21 @@
    "solo_rank": 3,
    "p1_num": 6,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 9,
+    "top3": false,
+    "n_finishers": 11,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 1,
+    "p1_top3": true,
+    "p1_fukusho_payout": 170,
+    "beat_p1": false,
+    "post_time": "11:10",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2763,7 +2917,21 @@
    "solo_rank": 2,
    "p1_num": 10,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 7,
+    "top3": false,
+    "n_finishers": 12,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 1,
+    "p1_top3": true,
+    "p1_fukusho_payout": 150,
+    "beat_p1": false,
+    "post_time": "12:30",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   },
   {
    "date": "2026-12-06",
@@ -2780,7 +2948,21 @@
    "solo_rank": 3,
    "p1_num": 2,
    "snapshot": "2026-12-06T08:51:52.550840+09:00",
-   "result": null
+   "result": {
+    "place": 5,
+    "top3": false,
+    "n_finishers": 17,
+    "fukusho_payout": null,
+    "fukusho_sold": true,
+    "p1_place": 16,
+    "p1_top3": false,
+    "p1_fukusho_payout": null,
+    "beat_p1": true,
+    "post_time": "16:01",
+    "before_post": true,
+    "attached_at": "2026-12-06T18:47:21.383662+09:00",
+    "source": "history.db+keiba.db"
+   }
   }
  ]
 }
