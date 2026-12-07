@@ -83,7 +83,7 @@
       "label": "bloodline-trackbias（トラックバイアス予想）",
       "url": "https://www.bloodline-trackbias.work",
       "access": "allowed",
-      "access_note": "robots は /api/ /draft/ /preview のみ Disallow・Claude の名指しなし。⚠ apex は Connection reset、**www が正**（はてなブログの独自ドメイン）。sitemap_index から月別89本・2019-05 まで遡れる（history.db 全期間をカバー）",
+      "access_note": "robots は /api/ /draft/ /preview のみ Disallow・Claude の名指しなし。⚠ apex は Connection reset、**www が正**（はてなブログの独自ドメイン）。sitemap_index から月別89本・2019-05 まで遡れる（history.db 全期間をカバー）。🟢 2026-12-07 に F1〜F4（`websig/RESULTS_RELIABILITY.md`）を実施。型4（going）の G2（採点できた件数 >= 300）は**2026-12-07 時点で 255 件**（20開催日で ≒13件/日）＝ あと45件・約3〜4開催日。🔴 `summarize()` が `expected_match` を同時に返すため 2026-12-07 に一致数を見てしまった。将来のカードはこの窓を未読として扱えない（判定は300件到達後に追加された分を含む窓で行う）。⚠ G1 のベースラインは**採点できた同じ母集団**で「常に良」の的中率を計算する（カード §5 括弧内の 71.8% は全レースの文脈値で定義ではない）",
       "data_scope": "private",
       "collector": null,
       "status": "closed_unmeasured",
@@ -225,7 +225,7 @@
       "label": "うましる（コース情報）",
       "url": "https://umasiru.com",
       "access": "allowed",
-      "access_note": "✅ 2026-09-25 に新規: Full で到達可・robots は /wp-admin/ のみ。2026-08-04 は egress で403だった",
+      "access_note": "✅ 2026-09-25 に新規: Full で到達可・robots は /wp-admin/ のみ。2026-08-04 は egress で403だった。🟢 2026-12-07 に F1〜F4（`websig/RESULTS_RELIABILITY.md`）を実施で**全通過**した唯一の情報源。F1: 月別 sitemap 72本・2019-02〜（2023年以降48か月）。F1b（**2026-12-07 に新設**。過去記事がレース後に書き換わっていないか）: 台帳の13レースすべて `lastmod` が**レース日の前日**で、書き換えは無い（⚠ N=13 なので確定ではない）。F2: 序列 86.2%。F3: 言及/R 16.0 ÷ 13.9 = 1.15 → **型2**。構造は1頭1表で `馬名 日付 評価Ｘ`（全角）＋**追い切りタイム 6F/5F/4F/3F が機械可読**。⚠ 母集団は**重賞・特別の全頭診断が中心**（13レース/11日）。量は月32記事×16頭 ≒ 512言及/月で、基準2（N>=1,000）に約2か月分で届く",
       "data_scope": "private",
       "collector": null,
       "status": "untested",
@@ -234,7 +234,7 @@
       "measured": null,
       "feature_cols": [],
       "prior": "low",
-      "prior_note": "中身はコースデータ。コースDBは既に127組・実レースの98.8%で完成しており、外挿は2026-09-16に否定済み"
+      "prior_note": "中身はコースデータ。コースDBは既に127組・実レースの98.8%で完成しており、外挿は2026-09-16に否定済み。🔴 事前見積り（per-source カードに先に書く）: `oikiri`（yosounohone の追い切り★）は基準1〜5をすべて通ったが基準6（複勝回収 85.02%）で落ちた。同じ次元（追い切りの評価）なので「3着内率は動くが市場の上では足さない」を既定の見込みにする。また母集団が重賞中心なので 2026-08-18 の「OPだけAIの上乗せが −0.0039」が当たる"
     },
     {
       "source": "yosounohone",
@@ -300,16 +300,19 @@
       "label": "競馬の魅力（重賞の追い切り・陣営コメント）",
       "url": "https://www.keibanomiryoku.com",
       "access": "allowed",
-      "access_note": "docs/claude_web_findings.md の4層表で「5. 使える」と判定（2026-09-28）。⚠ 台帳への登録が漏れていたので 2026-10-22 に追加した",
+      "access_note": "docs/claude_web_findings.md の4層表で「5. 使える」と判定（2026-09-28）。⚠ 台帳への登録が漏れていたので 2026-10-22 に追加した。🟢 2026-12-07 に F1〜F4（`websig/RESULTS_RELIABILITY.md`）を実施。F3 は言及/R 16.5 ÷ 13.9 = 1.19 で型2/3",
       "data_scope": "public_quote",
       "collector": null,
-      "status": "untested",
+      "status": "closed_unmeasured",
       "card": null,
       "results": null,
       "measured": null,
       "feature_cols": [],
       "prior": "low",
-      "prior_note": "重賞中心なので母集団が週1〜2レースに限られる。2026-08-18 実測で **OPだけAIの上乗せがマイナス（−0.0039）** ＝ 情報がある母集団が「磨いても取れない」と測られた母集団と一致する（jugem の外厩情報と同じ形）。⚠ いま src/features/claude_web.py 経路で**出典つきの引用として**記事に載せており、特徴量にはしていない"
+      "prior_note": "重賞中心なので母集団が週1〜2レースに限られる。2026-08-18 実測で **OPだけAIの上乗せがマイナス（−0.0039）** ＝ 情報がある母集団が「磨いても取れない」と測られた母集団と一致する（jugem の外厩情報と同じ形）。⚠ いま src/features/claude_web.py 経路で**出典つきの引用として**記事に載せており、特徴量にはしていない",
+      "closed_reason": "F2 未達。台帳143件（10レース）で序列が 52.4% / 方向が 42.7% しか付かず、カード §3 の線（どちらかが 80% 以上）に届かない。🔴 効かないと分かったのではない。測れる形になっていない（カード §8 の文）",
+      "closed_at": "2026-12-07",
+      "recon": "websig/RESULTS_RELIABILITY.md"
     },
     {
       "source": "muryou-keiba-ai",
