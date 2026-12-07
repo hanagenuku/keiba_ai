@@ -2,7 +2,7 @@
 
 ```
 card: conf/CRITERIA_ROLLING.md
-status: registered（測定前）
+status: measured（2026-12-07・不合格。ローリングでも追えない。RESULTS_ROLLING.md）
 registered_at: 2026-12-07
 依頼: ユーザー「他の候補もすすめて」（2026-12-07）。
 前提: conf/RESULTS_CONF_SCALE.md §7-2 の案①（固定的な較正で否定された後に残った唯一の案）
