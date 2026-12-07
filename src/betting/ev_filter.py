@@ -144,10 +144,20 @@ def detect_value_horses(horses, market_odds_map):
 
 
 def is_maiden_race(race):
-    """新馬戦かどうか判定する（race_class / race_name の両方をチェック）。"""
-    rc = race.get('race_class', race.get('class', '')) or ''
-    rn = race.get('race_name', '') or ''
-    return '新馬' in rc or '新馬' in rn
+    """新馬戦かどうか判定する。
+
+    🔴 **レースの形が2つある**（CLAUDE.md §3「学習と本番の推論でキーが違う」）:
+       - スクレイパー側: `race_class`（`parser._extract_class`）/ `race_name`
+       - `latest.json` 側: **`name`**（例 '2歳新馬'）。`race_class` も `race_name` も無い
+
+       2026-12-07 まで `name` を見ていなかったため、`latest.json` の形で呼ぶと
+       **常に False** を返した（商品側＝記事がこの形）。片方だけ静かに既定値へ
+       落ちる型なので、キーを足して**1つの実装**で両方に効くようにした。
+    """
+    for key in ('race_class', 'class', 'race_name', 'name'):
+        if '新馬' in (race.get(key) or ''):
+            return True
+    return False
 
 
 def calc_market_probs(horses):

@@ -117,6 +117,7 @@ def init_db(base_dir=None, db_path=None):
             popularity INTEGER,
             tansho_odds REAL,
             rl_rank INTEGER,
+            solo_rank INTEGER,
             win_prob REAL,
             cal_prob REAL,
             fuku_prob REAL,
@@ -241,6 +242,9 @@ def init_db(base_dir=None, db_path=None):
     # 既存DB向けマイグレーション（重複カラムエラーは無視）
     for sql in [
         "ALTER TABLE race_predictions ADD COLUMN bracket INTEGER",
+        # 市場ゼロAI順位（アプリの「AI単」列）。2026-12-07 追加。
+        # 予想には一切使わない。市場との乖離を本番の値で測れるようにするための記録。
+        "ALTER TABLE race_predictions ADD COLUMN solo_rank INTEGER",
         # save_bets_db が書き込む拡張列（新規DBでは CREATE TABLE に無いため追加）
         "ALTER TABLE bets ADD COLUMN racecourse TEXT",
         "ALTER TABLE bets ADD COLUMN distance INTEGER",
@@ -1379,6 +1383,34 @@ def backfill_bet_simulation(base_dir=None, db_path=None, hist_db_path=None):
     return out
 
 
+def _solo_rank_map(scored_horses):
+    """市場ゼロAI順位（アプリの「AI単」列）を {num: rank} で返す。取れなければ {}。
+
+    🔴 式をここに書き写さない。`app_json._build_solo_ranks` が唯一の実装で、
+       それを遅延 import して流用する（2実装が食い違う事故を作らないため。
+       本番の `conf` を別式で再現しようとして測定不能にした 11-25 / 12-06 と同じ型）。
+    ⚠ `_build_solo_ranks` は `h['num']` を必須にするが、このテーブルの書き込み側は
+       `horse_num` も受ける（CLAUDE.md §3「学習と本番の推論でキーが違う」）。
+       1頭でも `num` が無ければ **{} を返して NULL のまま通す**（黙って別の値を書かない）。
+
+    保存の目的は記録だけ。予想・買い目・表示は1つも読み替えない
+    （`hitrate/EXPLORE_gap_followup.md` §3: `solo_rank` が保存されていないため
+     市場との乖離を本番の値で測れなかった）。
+    """
+    if not scored_horses:
+        return {}
+    if any(h.get('num') is None for h in scored_horses):
+        return {}
+    try:
+        from src.betting.app_json import _build_solo_ranks
+    except Exception:
+        return {}
+    try:
+        return _build_solo_ranks(scored_horses) or {}
+    except Exception:
+        return {}
+
+
 def save_race_predictions(race, scored_horses, base_dir=None, db_path=None,
                           snapshot='initial'):
     """全レース・全馬の予測スナップショットを保存する。
@@ -1398,6 +1430,7 @@ def save_race_predictions(race, scored_horses, base_dir=None, db_path=None,
     """
     path = db_path or get_db_path(base_dir)
     conn = _connect(path)
+    _solo = _solo_rank_map(scored_horses)
     for h in scored_horses:
         _race_id = race.get('id') or race.get('race_id', '')
         _fuku = (h.get('top3_prob') if h.get('top3_prob') is not None
@@ -1412,14 +1445,15 @@ def save_race_predictions(race, scored_horses, base_dir=None, db_path=None,
         conn.execute("""
             INSERT OR REPLACE INTO race_predictions
             (date, race_id, racecourse, race_num, horse_num, bracket, horse_name,
-             popularity, tansho_odds, rl_rank, win_prob, cal_prob, fuku_prob)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             popularity, tansho_odds, rl_rank, solo_rank, win_prob, cal_prob, fuku_prob)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """, (
             race.get('date', ''), _race_id,
             race.get('racecourse', ''), race.get('race_num', 0),
             h.get('horse_num', h.get('num', 0)), h.get('bracket'), h.get('name', ''),
             h.get('popularity', 99), h.get('win_odds') or h.get('odds'),
-            h.get('rl_rank', 99), h.get('win_prob', 0), h.get('cal_prob', 0), _fuku,
+            h.get('rl_rank', 99), _solo.get(h.get('num')),
+            h.get('win_prob', 0), h.get('cal_prob', 0), _fuku,
         ))
         # 時点別の履歴。同一 snapshot の再実行（--force/リトライ）は上書きし、
         # 異なる snapshot は別行として併存させる
