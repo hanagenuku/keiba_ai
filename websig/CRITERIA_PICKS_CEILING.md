@@ -2,7 +2,7 @@
 
 ```
 card: websig/CRITERIA_PICKS_CEILING.md
-status: registered（測定前）
+status: measured（2026-12-07・天井が足りない。RESULTS_PICKS_CEILING.md）
 registered_at: 2026-12-07
 依頼: ユーザー「他の候補もすすめて」（2026-12-07）
 前提: websig/RECON_muryou_2026-12-07.md（過去記事の一括取得は**閉じた**。
