@@ -1780,10 +1780,25 @@ class TestAxisAndDangerBasis:
         assert commentary.find_forbidden(text) is None
 
     def test_axis_basis_does_not_sell_conf_as_a_true_probability(self):
-        """conf は RL1 だけ ECE 0.1018 で過信。確率として売らない。"""
+        """conf を「当たる確率」として売らないこと。
+
+        🔴 2026-12-07 にこのテストを書き換えた。それまでは
+           「過信」と「実測0.566」が本文に**あること**を要求していたが、
+           `conf/RESULTS_CONF_SCALE.md` §2 の測定で**ずれの向きは期間で逆転する**
+           と分かった（`conf>=70` は学習期 +23.3pt の過信 / 検証期 −7.6pt の過小）。
+           2026-08-20 の 0.758/0.566 は夏の窓の数字なので、断定を禁じる側に変えた。
+        """
         text = commentary.axis_basis(80)
-        assert '過信' in text
-        assert '実測0.566' in text
+        # ① ずれることは必ず書く
+        assert 'ずれ' in text
+        # ② 向きは断定しない（12-07 の測定で期間依存だと分かった）
+        assert '時期によって変わります' in text
+        for banned in ('実測0.566', '0.758', '過信'):
+            assert banned not in text, (
+                f'「{banned}」は夏の窓の数字で、向きを断定する表現。'
+                'conf/RESULTS_CONF_SCALE.md §2 を見てから書き戻すこと')
+        # ③ 確率として売らない
+        assert '回収率が100%を超える根拠はありません' in text
 
     # --- この印（旧「危険な人気馬」）の根拠 ---------------------------------
     def test_danger_basis_says_half_still_come_in(self):
