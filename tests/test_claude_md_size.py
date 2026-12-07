@@ -13,6 +13,10 @@ CLAUDE_MD = os.path.join(ROOT, 'CLAUDE.md')
 HISTORY_DIR = os.path.join(ROOT, 'docs', 'history')
 
 MAX_BYTES = 40 * 1024
+# §4（撤回表）は 2026-12-07 に docs/RETRACTED.md へ出した。CLAUDE.md 側は
+# 「どこを見るか」だけを置く節に留める（表を戻すと再び上限に当たる）。
+SECTION4_MAX_BYTES = 2 * 1024
+RETRACTED_MD = os.path.join(ROOT, 'docs', 'RETRACTED.md')
 # 2026-11-09 に分割した旧 CLAUDE.md の sha256（docs/history/README.md に記載）
 OLD_CLAUDE_MD_SHA256_PREFIX = 'c4963323b6f73ca2'
 
@@ -48,3 +52,40 @@ def test_claude_md_links_exist():
         if not os.path.exists(os.path.join(ROOT, path)):
             missing.append(path)
     assert not missing, f'CLAUDE.md が存在しないパスを指している: {sorted(set(missing))}'
+
+
+def test_section4_is_a_pointer_not_the_table():
+    """§4 は `docs/RETRACTED.md` への案内だけに保つ。
+
+    2026-12-07: CLAUDE.md が 40,952/40,960 バイトに達し、1行足すために
+    7回圧縮する状態になった。§4 は性質上 append-only のログなので
+    docs/RETRACTED.md へ出し、ここには表を戻さないことを検査で固定する。
+    """
+    text = open(CLAUDE_MD, encoding='utf-8').read()
+    m4 = re.search(r'(?m)^## 4\. ', text)
+    m5 = re.search(r'(?m)^## 5\. ', text)
+    assert m4 and m5 and m4.start() < m5.start(), 'CLAUDE.md の §4 / §5 が見つからない'
+    size = len(text[m4.start():m5.start()].encode('utf-8'))
+    assert size <= SECTION4_MAX_BYTES, (
+        f'CLAUDE.md §4 が {size:,} bytes で上限 {SECTION4_MAX_BYTES:,} を超えた。'
+        '撤回表の行は docs/RETRACTED.md に足す（CLAUDE.md §4 は案内だけ）。'
+    )
+
+
+def test_retracted_md_exists_and_is_referenced():
+    """撤回表の本体が存在し、CLAUDE.md から辿れること。"""
+    assert os.path.exists(RETRACTED_MD), (
+        'docs/RETRACTED.md が無い。撤回表の本体はここに置く（CLAUDE.md §4 は案内だけ）。'
+    )
+    body = open(RETRACTED_MD, encoding='utf-8').read()
+    rows = [ln for ln in body.splitlines() if ln.startswith('- ')]
+    assert len(rows) >= 50, f'docs/RETRACTED.md の行が {len(rows)} 行しかない（移す前は62行）'
+    for name in ('市場・オッズ', '買い目・券種・資金', '特徴量・モデル',
+                 '展開・コース・馬場', 'web・外部データ', '商品', '不人気馬'):
+        assert f'**{name}**' in body, f'docs/RETRACTED.md にカテゴリ「{name}」が無い'
+
+    text = open(CLAUDE_MD, encoding='utf-8').read()
+    assert 'docs/RETRACTED.md' in text, (
+        'CLAUDE.md が docs/RETRACTED.md を参照していない。'
+        '提案前に grep させるための案内なので、消さない。'
+    )
