@@ -16,6 +16,7 @@
   `build_article(paid=False)` が変えるのは**見出しとリード文だけ**。
 """
 
+from src.betting import ev_filter as _ev   # 新馬戦の判定だけ（1実装を流用）
 from . import commentary as _cm
 from . import marks as _marks
 from . import tickets as _tk
@@ -144,6 +145,16 @@ def _course_md(course, *, examples=False):
 SKIP_NOTE = ('**このレースは印だけです。買い目は出しません。**'
              '（レース信頼度が買い目を出す基準に届いていないため）')
 
+#: 新馬戦の1行（2026-12-07 ユーザー決定）。アプリ（`app_json` の
+#: 「⚠ 新馬戦：データ不足のため参考値」）にはあったが記事には無かった。
+#: 🔴 根拠は `conf/EXPLORE_CLASS.md`: 新馬戦は出走馬全頭に過去走が無く
+#:    （`engine` が `f_is_debut=1` を立て過去走系は全部デフォルト、`facts` も空）、
+#:    レース内の並びは実質**市場＋騎手/厩舎**で決まる。◎は市場1番人気と 91.3% 一致。
+#: 🔴 当たりやすさ・回収率には触れない（59本しか無く North Star #7。CLAUDE.md §1）。
+MAIDEN_NOTE = ('⚠ **新馬戦です。** 出走馬は全頭が初出走で過去のレースがありません。'
+               'そのためこのレースの並びは、市場の評価・騎手・厩舎・枠順などから'
+               '組んでいます（走りを見て評価したものではありません）。')
+
 
 def _bets_md(tickets):
     """1レースぶんの買い目。
@@ -251,6 +262,10 @@ def build_race_section(race, horses, facts_by_num, *, paid=True,
     else:
         parts.append(f"**AI評価　{_stars(tickets.get('stars'))}**"
                      f"（レース信頼度 {race.get('conf')}）")
+    # 🔴 新馬戦はここで必ず断る（印より前に読ませる）。アプリと同じ扱いにした。
+    if _ev.is_maiden_race(race):
+        parts.append('')
+        parts.append(MAIDEN_NOTE)
     parts.append('')
     parts.append('### 印')
     parts.append('')
