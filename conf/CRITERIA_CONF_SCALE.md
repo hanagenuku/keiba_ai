@@ -2,7 +2,7 @@
 
 ```
 card: conf/CRITERIA_CONF_SCALE.md
-status: registered（測定前）
+status: measured（2026-12-07・不合格。全体較正では直せない。RESULTS_CONF_SCALE.md）
 registered_at: 2026-12-07
 依頼: ユーザー「1. conf の尺度を直す（別カード・今すぐ測れる）から進めて」（2026-12-07）
 前提: venue/RESULTS_VENUE.md §7-2（会場の重なりを必要としないので測れる）
