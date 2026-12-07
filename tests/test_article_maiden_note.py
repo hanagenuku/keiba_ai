@@ -110,3 +110,46 @@ def test_note_does_not_touch_forbidden_topics():
     """🔴 調教・パドック・陣営コメントに触れないこと（取得経路が無い）。"""
     for word in ('調教', '追い切り', 'パドック', '陣営', 'コメント', '気配'):
         assert word not in article.MAIDEN_NOTE, f'MAIDEN_NOTE に「{word}」が入っている'
+
+
+# --- conf の読み方の文面（2026-12-07 に断定を外した）------------------------
+
+def test_no_module_asserts_a_fixed_direction_for_conf_bias():
+    """🔴 `conf` のずれの向きを断定する文面が復活しないこと。
+
+    `conf/RESULTS_CONF_SCALE.md` §2: ずれの符号は期間で逆転する
+    （`conf>=70` は学習期 +23.3pt の過信 / 検証期 −7.6pt の過小・差 30.9pt ≒ 4.5σ）。
+    2026-08-20 の「予測0.758 対 実測0.566」は**夏の窓の数字**なので、
+    ユーザーに出る文字列の中では使わない。
+
+    ⚠ コメント・docstring では経緯として引用してよい（測定の出所なので）。
+    ここが見るのは **ユーザーに出る定数と出力**だけ。
+    """
+    from src.product import article as _a
+    from src.product import commentary as _c
+    from src.product import tickets as _t
+
+    shown = [
+        ('commentary.AXIS_BASIS_CONF', _c.AXIS_BASIS_CONF),
+        ('article.MAIDEN_NOTE', _a.MAIDEN_NOTE),
+        ('article.SKIP_NOTE', _a.SKIP_NOTE),
+        ('tickets.COURSE_NOTE_SHORT', getattr(_t, 'COURSE_NOTE_SHORT', '')),
+    ]
+    for name, text in shown:
+        for banned in ('0.758', '0.566'):
+            assert banned not in (text or ''), (
+                f'{name} に「{banned}」がある。夏の窓の数字で向きを断定している')
+
+
+def test_grade_index_text_does_not_assert_a_direction():
+    """有料記事の先頭の S/A 一覧の注記も、向きを断定しないこと。"""
+    from src.product import article as _a
+
+    secs = [{'grade': 'S', 'conf': 74, 'heading': '中山11R　テスト'},
+            {'grade': 'A', 'conf': 68, 'heading': '阪神11R　テスト'}]
+    out = '\n'.join(_a.grade_index(secs))
+    assert 'ずれ' in out
+    assert '時期によって変わります' in out
+    assert 'S だから回収率が100%を超えるという根拠はありません' in out
+    for banned in ('0.758', '0.566', '過信'):
+        assert banned not in out, f'「{banned}」が S/A の注記に残っている'
