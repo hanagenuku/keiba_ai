@@ -153,7 +153,7 @@ web・外部データ ／ 商品 ／ 不人気馬
 - `horse_features.csv` は128MB で非 LFS の上限を超える。**コミットしない。** 再学習自体はこの環境で回る（`build_training_data()` 約15分 → `train_xgb(residual=True)` 約15秒/シード）。
 - `gh api -X PUT .../contents/...` はプロキシが拒否する（403）。main にファイルを置くときは GitHub の MCP ツール（`create_or_update_file`・`sha` 必須）を使う。
 - Drive: `create_file` は Google ネイティブ形式だと `fileSize: 1` を返す（空ではない）。作成直後は全文検索に入らないので `get_file_metadata` で確かめる。`read_file_content` は 🌐 を `ð` と表示するが文書は壊れていない。
-- `history.db` のカラム定義と充足率は `docs/history_db_schema.md`。**カラムがあることと値が入っていることは別**（例: `bracket` は0%）。
+- `history.db` のカラム定義と充足率は `docs/history_db_schema.md`。**カラムがあることと値が入っていることは別**（例: `bracket` は0%）。🔴 **センチネル値に注意**: `popularity` は**未取得時 99**（スキーマ文書 L93）。NULL は気づくが99 は有効な値に見える。2026年は **5.23%**・2026-01〜09 は **6.47%** が 99 で、12-08 にこれで測定を1回壊した（`websig/RESULTS_UMASIRU.md` §2）。**列を使う前にスキーマ文書のその行を読み、センチネルと NULL の割合を数える。**
 - GitHub に**無い**ファイル（例: Drive だけにある `KEIBA_過去データ一括取得_v4.ipynb`）はユーザーに確認してから扱う。
 
 ---
