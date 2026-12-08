@@ -2,7 +2,7 @@
 
 ```
 card: bet_strategy_lab/CRITERIA_BET_06_race_select.md
-status: registered（測定前）
+status: measured（2026-12-08・3軸すべて不合格。RESULTS_BET_06_race_select.md）
 registered_at: 2026-12-08
 依頼: ユーザー「レースを絞る（conf帯・ゲート増設）→ 逆効果、がよくわからない。
       そもそも絞り方が悪いのでは？競馬で勝っている人の多くはレースを絞り勝ち切っている」
