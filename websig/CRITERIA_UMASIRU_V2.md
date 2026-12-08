@@ -2,7 +2,7 @@
 
 ```
 card: websig/CRITERIA_UMASIRU_V2.md
-status: registered（測定前）
+status: measured（2026-12-08・基準1〜5 通過・市場比較ゲートで落ちた。RESULTS_UMASIRU_V2.md）
 registered_at: 2026-12-08
 前身: websig/CRITERIA_UMASIRU.md → RESULTS_UMASIRU.md（**測定不能**）
 理由: `popularity=99`（未取得のセンチネル）を実値として使い、基準4と市場比較ゲートが読めなかった
