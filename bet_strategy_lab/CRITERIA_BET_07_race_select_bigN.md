@@ -3,7 +3,7 @@
 ```
 card: bet_strategy_lab/CRITERIA_BET_07_race_select_bigN.md
 registered: 2026-12-08（測定前）
-status: registered（測定前）
+status: measured（2026-12-08・3軸すべて不合格 0/3。RESULTS_BET_07_race_select_bigN.md）
 follows: bet_strategy_lab/RESULTS_BET_06_race_select.md
 ```
 
