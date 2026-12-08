@@ -19,8 +19,11 @@ import subprocess
 import sys
 import time
 
-MONTHS = ('202601', '202602', '202603', '202604',
-          '202605', '202606', '202607', '202608', '202609')
+#: 既定は V1 の窓（2026-01〜09）。環境変数 UMASIRU_MONTHS で差し替える
+#: （V2 は 2024-01〜11。V1 のログと対応を崩さないため既定は変えない）。
+MONTHS = tuple(os.environ.get('UMASIRU_MONTHS', '').split(',')) if os.environ.get(
+    'UMASIRU_MONTHS') else ('202601', '202602', '202603', '202604',
+                            '202605', '202606', '202607', '202608', '202609')
 BUDGET_DEFAULT = 300
 SLEEP = 1.0
 TIMEOUT = 40
