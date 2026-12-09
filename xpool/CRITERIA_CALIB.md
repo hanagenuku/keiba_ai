@@ -3,7 +3,7 @@
 ```
 card: xpool/CRITERIA_CALIB.md
 registered: 2026-12-09（測定前）
-status: registered（測定前）
+status: measured（2026-12-09・1/2 arm 合格 → 不採用。RESULTS_CALIB.md）
 指示書: 券種間の価格差（単勝プール → 他券種の公正価格）・2026-12-09 Step 2
 計算器: src/betting/fair_price.py（Step 1・#415 でマージ）
 棚卸し: xpool/INVENTORY.md
