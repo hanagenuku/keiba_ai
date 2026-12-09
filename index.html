@@ -1174,7 +1174,9 @@ const AX_QUINELLA_MIN_SYN_ODDS = 3.0, AX_UNIT = 100;
 // 1.0 を直書きし、tests/test_axis_bets_exact.py が「本当に1.0のままか」を
 // 固定する（誰かが温度を設定したらそのテストが落ちてここを直す合図になる）。
 const AX_GUMBEL_T = 1.0;
-const AX_TAKEOUT = { quinella: 0.225, wide: 0.225, trio: 0.225 };
+// 🔴 pl_exact.TAKEOUT の写し。trio は 2026-12-09 に 0.225→0.250 に直した
+//    （JRA の三連複の払戻率は 75.00%）。tests/test_axis_bets_exact.py が固定。
+const AX_TAKEOUT = { quinella: 0.225, wide: 0.225, trio: 0.250 };
 
 // Python の round() は「ちょうど半分」を偶数側へ丸める。JS の Math.round は
 // 上へ丸めるので、1.25 のような2進で厳密な半分でだけ食い違う。確率から出る
