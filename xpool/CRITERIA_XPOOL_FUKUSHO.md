@@ -3,7 +3,7 @@
 ```
 card: xpool/CRITERIA_XPOOL_FUKUSHO.md
 registered: 2026-12-09（測定前・データは既に全部ある）
-status: registered（測定前）
+status: measured（2026-12-09・測定不能。カードに設計欠陥2件。RESULTS_XPOOL_FUKUSHO.md → V2 へ）
 指示書: 券種間の価格差（単勝プール → 他券種の公正価格）・2026-12-09 Step 4
 計算器: src/betting/fair_price.py（#415）
 較正:   xpool/RESULTS_CALIB.md → 素の Harville（β=λ2=λ3=1）で進む
