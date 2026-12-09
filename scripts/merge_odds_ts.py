@@ -22,7 +22,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src.utils.db import init_db, save_odds_snapshots, save_race_schedule  # noqa: E402
+from src.utils.db import (init_db, save_odds_snapshots,  # noqa: E402
+                          save_pool_snapshots, save_race_schedule)
 
 TS_DIR = 'odds_ts'
 
@@ -32,11 +33,11 @@ def merge_odds_ts(base_dir='.', keep=False):
     files = sorted(glob.glob(os.path.join(d, '*.jsonl')))
     if not files:
         print('📥 取り込む JSONL はありません')
-        return {'files': 0, 'odds': 0, 'schedule': 0}
+        return {'files': 0, 'odds': 0, 'schedule': 0, 'pool': 0}
     init_db(base_dir)
-    tot = {'files': 0, 'odds': 0, 'schedule': 0}
+    tot = {'files': 0, 'odds': 0, 'schedule': 0, 'pool': 0}
     for path in files:
-        odds, sched, bad = [], [], 0
+        odds, sched, pool, bad = [], [], [], 0
         with open(path, encoding='utf-8') as f:
             for line in f:
                 line = line.strip()
@@ -53,19 +54,26 @@ def merge_odds_ts(base_dir='.', keep=False):
                     odds.append(r)
                 elif kind == 'schedule':
                     sched.append(r)
+                elif kind == 'pool':
+                    pool.append(r)
                 else:
                     bad += 1
         n_s = save_race_schedule(sched, base_dir=base_dir) if sched else 0
         n_o = save_odds_snapshots(odds, base_dir=base_dir) if odds else 0
+        n_p = save_pool_snapshots(pool, base_dir=base_dir) if pool else 0
         tot['files'] += 1
         tot['odds'] += n_o
         tot['schedule'] += n_s
+        tot['pool'] += n_p
         print(f'  {os.path.basename(path)}: オッズ {len(odds)}行→新規{n_o} / '
-              f'発走時刻 {len(sched)}行→新規{n_s}' + (f' / 壊れた行 {bad}' if bad else ''))
+              f'発走時刻 {len(sched)}行→新規{n_s}'
+              + (f' / 他券種 {len(pool)}行→新規{n_p}' if pool else '')
+              + (f' / 壊れた行 {bad}' if bad else ''))
         if not keep:
             os.remove(path)
     print(f'📥 取り込み完了: {tot["files"]}ファイル / '
-          f'オッズ新規 {tot["odds"]} / 発走時刻新規 {tot["schedule"]}')
+          f'オッズ新規 {tot["odds"]} / 発走時刻新規 {tot["schedule"]}'
+          f' / 他券種新規 {tot["pool"]}')
     return tot
 
 
