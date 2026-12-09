@@ -97,8 +97,17 @@ def win_prob(w, total, i):
 # だけを作る（'place' / 'exacta' / 'trifecta' は一度も読まれない）。
 
 # JRA の券種別控除率（payout_estimator._TAKEOUT と同じ値。
-# ⚠ 2箇所に分かれるので、変えるときは必ず両方直す）
-TAKEOUT = {'quinella': 0.225, 'wide': 0.225, 'trio': 0.225}
+# ⚠ 同じ値が4箇所に分かれる。変えるときは必ず全部直す:
+#      src/betting/payout_estimator.py  _TAKEOUT
+#      src/betting/pl_exact.py          TAKEOUT          ← ここ
+#      index.html                       AX_TAKEOUT       （JS 側）
+#      src/betting/fair_price.py        TAKEOUT          （JRA 公式の正）
+#    `tests/test_axis_bets_exact.py` が4箇所の一致と JRA 公式値を固定する。
+# 🔴 2026-12-09 に trio を 0.225 → 0.250 に直した。JRA の三連複の払戻率は
+#    75.00%（控除率 25.0%）で、0.225 は誤りだった。この誤りのあいだ、
+#    軸1頭ベース買い目の**三連複の推定配当が 3.2% 高く表示されていた**
+#    （0.775 / 0.750 = 1.0333）。出典と経緯は xpool/INVENTORY.md §7。
+TAKEOUT = {'quinella': 0.225, 'wide': 0.225, 'trio': 0.250}
 
 
 def _ticket_probs(w, horse_nums):

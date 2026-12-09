@@ -178,6 +178,61 @@ class TestJsConstantsMirrorPython:
         for k, v in TAKEOUT.items():
             assert _TAKEOUT[k] == v, k
 
+    # 券種名の対応（英語キー ↔ `fair_price` のローマ字キー）
+    JRA_NAMES = {
+        'win': 'tansho', 'place': 'fukusho', 'quinella': 'umaren',
+        'wide': 'wide', 'exacta': 'umatan', 'trio': 'sanrenpuku',
+        'trifecta': 'sanrentan',
+    }
+
+    def test_every_takeout_equals_the_jra_official_rate(self):
+        """🔴 4箇所すべてが JRA 公式の控除率と一致すること。
+
+        2026-12-09 まで `trio` が 0.225（正 0.250）・`exacta` が 0.225
+        （正 0.250）だった。**3箇所が互いに一致していたので突合テストは
+        通り続け、全部そろって間違っていた。** だから「写しであること」
+        だけでなく「公式値であること」も固定する。
+
+        出典: JRA「券種別の払戻率」
+        https://www.jra.go.jp/kouza/baken/index.html （2026年6月7日以降）
+        控除率 = 100% − 設定払戻率。`fair_price.TAKEOUT` がその写し。
+        """
+        from src.betting.fair_price import TAKEOUT as JRA
+        from src.betting.payout_estimator import _TAKEOUT
+
+        # fair_price 自身が公式値を持っていること（ここが唯一の正）
+        assert JRA == {
+            'tansho': 0.200, 'fukusho': 0.200, 'umaren': 0.225,
+            'wide': 0.225, 'umatan': 0.250, 'sanrenpuku': 0.250,
+            'sanrentan': 0.275,
+        }
+
+        html = open(INDEX).read()
+        m = re.search(r'const AX_TAKEOUT = \{([^}]*)\}', html)
+        assert m, 'index.html に AX_TAKEOUT が無い'
+        js = {k: float(v) for k, v in re.findall(r'(\w+):\s*([0-9.]+)',
+                                                 m.group(1))}
+
+        for en, jp in self.JRA_NAMES.items():
+            want = JRA[jp]
+            assert _TAKEOUT[en] == want, (
+                f'payout_estimator._TAKEOUT[{en!r}] = {_TAKEOUT[en]} / '
+                f'JRA {want}')
+            if en in TAKEOUT:
+                assert TAKEOUT[en] == want, (
+                    f'pl_exact.TAKEOUT[{en!r}] = {TAKEOUT[en]} / JRA {want}')
+            if en in js:
+                assert js[en] == want, (
+                    f'index.html AX_TAKEOUT.{en} = {js[en]} / JRA {want}')
+
+    def test_trio_takeout_is_not_the_quinella_rate(self):
+        """三連複を馬連と同じ 0.225 に戻したら落ちる（再発防止）。"""
+        from src.betting.payout_estimator import _TAKEOUT
+        assert TAKEOUT['trio'] == 0.250
+        assert _TAKEOUT['trio'] == 0.250
+        assert _TAKEOUT['exacta'] == 0.250
+        assert TAKEOUT['trio'] != TAKEOUT['quinella']
+
 
 class TestCrosscheckFixtureIsGenerated:
     """フィクスチャが生成スクリプトの出力と一致する（手書き改変の検出）。"""
