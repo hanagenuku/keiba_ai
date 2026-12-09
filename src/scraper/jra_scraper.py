@@ -421,6 +421,103 @@ def find_r01_odds(odds_base, date_str, sess):
     return None
 
 
+def _post_jradb(sess, endpoint, cname, timeout=15):
+    """JRADB に CNAME を POST して本文を返す。取れなければ None。
+
+    `fetch_odds_for_race` と同じ作法（cname / CNAME の両方を送る・shift_jis）。
+    「パラメータエラー」は本文が返っても中身が無いので None にする。
+    """
+    try:
+        resp = sess.post(f'{JRA_BASE}/JRADB/{endpoint}',
+                         data={'cname': cname, 'CNAME': cname},
+                         headers=HEADERS, timeout=timeout)
+        resp.encoding = 'shift_jis'
+    except Exception:
+        return None
+    if not resp.text or 'パラメータエラー' in resp.text:
+        return None
+    return resp.text
+
+
+def discover_pool_links(sess, odds_base, race_num, date_str, sx):
+    """単複ページを1回取って、券種ごとの (endpoint, cname) を返す。
+
+    🔴 suffix は券種ごとに違うので文字列置換では作れない。必ずここで取る
+    （`dprime/RESULTS.md` Step 0・`src/scraper/pool_odds` の docstring）。
+    ⚠ CNAME はレース・日付・券種で決まるので、**1レースにつき1回**呼んで
+       呼び出し側でキャッシュすること（無駄なリクエストを増やさない）。
+
+    Returns: (found, stats) — `pool_odds.extract_pool_links` の戻り値そのまま。
+             取得そのものに失敗したら ({}, {'links': 0, ...}) を返す。
+    """
+    from src.scraper import pool_odds as _po
+    cn = f'{odds_base}{race_num:02d}{date_str}Z/{sx}'
+    html = _post_jradb(sess, 'accessO.html', cn)
+    if html is None:
+        return {}, {'links': 0, 'with_cname': 0, 'unknown_prefix': set(),
+                    'fetch_failed': True}
+    return _po.extract_pool_links(html)
+
+
+def fetch_pool_board(sess, endpoint, cname, bet_type, n_horses=None,
+                     raw_dir=None, raw_tag=''):
+    """1券種の盤を取って組ごとのオッズを返す。
+
+    `raw_dir` を渡すと**生 HTML を保存**する。
+    🔴 盤は発売中（金夜〜日）しか存在せず、過去に遡れない。
+       まだ構造が分かっていない券種（3連複・3連単）は、ここで実物を
+       保存しておかないと永久にテストの fixture が作れない。
+
+    Returns: (rows, info)
+      rows : [{'bet_type', 'combo', 'odds_min', 'odds_max'}, ...]（解析できた分）
+      info : check_book の戻り値 + {'axis_header', 'axis_inferred',
+             'fetched', 'parsed', 'raw_path'}
+    """
+    import os
+    from src.scraper import pool_odds as _po
+
+    html = _post_jradb(sess, endpoint, cname)
+    info = {'bet_type': bet_type, 'fetched': html is not None,
+            'parsed': False, 'raw_path': None, 'ok': False,
+            'axis_header': None, 'axis_inferred': None}
+    if html is None:
+        return [], info
+
+    if raw_dir:
+        try:
+            os.makedirs(raw_dir, exist_ok=True)
+            path = os.path.join(raw_dir, f'{bet_type}{raw_tag}.html')
+            if not os.path.exists(path):
+                with open(path, 'w', encoding='utf-8') as f:
+                    f.write(html)
+                info['raw_path'] = path
+        except OSError:
+            pass
+
+    if bet_type not in _po.SUPPORTED:
+        # 構造の記録が無い券種は**読まない**（推測で値を入れない）。
+        # 🔴 生 HTML は公開リポジトリに置かない。構造だけを info に入れて
+        #    ワークフローのログへ出し、それを見てから parser を書く。
+        try:
+            info['structure'] = _po.describe_structure(html)
+        except Exception as e:                           # noqa: BLE001
+            info['structure'] = f'(構造の取得に失敗: {e})'
+        return [], info
+
+    try:
+        combos, src = _po.parse_pool_board(html, bet_type)
+    except NotImplementedError:
+        return [], info
+    chk = _po.check_book(combos, bet_type, n_horses=n_horses)
+    info.update(chk)
+    info.update({'parsed': True, 'axis_header': src['header'],
+                 'axis_inferred': src['inferred']})
+    rows = [{'bet_type': bet_type, 'combo': _po.combo_key(k),
+             'odds_min': v[0], 'odds_max': v[1]}
+            for k, v in sorted(combos.items())]
+    return rows, info
+
+
 def fetch_odds_for_race(sess, odds_base, race_num, date_str, sx):
     """指定レースの単勝・複勝オッズを取得する。
 

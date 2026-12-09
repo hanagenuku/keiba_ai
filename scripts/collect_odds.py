@@ -34,7 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts._session import create_session                    # noqa: E402
 from src.scraper.jra_scraper import (                          # noqa: E402
     get_kaisai_on_date, fetch_odds_for_race, fetch_races_on_date,
-    _to_odds_base, calc_suffix,
+    _to_odds_base, calc_suffix, discover_pool_links, fetch_pool_board,
 )
 JST = timezone(timedelta(hours=9))
 
@@ -52,6 +52,21 @@ TS_DIR = 'odds_ts'
 
 # North Star #4: 新しいリクエスト元には必ず件数上限を設ける。
 MAX_REQUESTS_DEFAULT = 4000
+
+# ── 他券種の盤（馬連・ワイド・馬単・3連複）────────────────────────────
+# 🔴 North Star #4: 新しい取得元には必ず件数上限を付ける。
+#
+# 単複は「発走前しか存在しない最終オッズ」なので細かく取る（1レース約29回）。
+# 他券種は Step 4 の測定に「締切前の1つの盤」があれば足りるので、
+# **1レースにつき2回だけ**にする。負荷を5倍にしない。
+#
+#   2回 × 4券種 × 19レース ≒ 152 リクエスト/日（単複の 280〜561 に対して）
+#
+# 取る時点は mtp がこの値を**初めて下回った**とき（周回は120秒なので
+# 実際の mtp はこれより少し小さい値になる）。
+POOL_TARGETS_MIN = (15.0, 3.0)
+POOL_BET_TYPES = ('umaren', 'wide', 'umatan', 'sanrenpuku')
+POOL_MAX_REQUESTS = 600
 # 発走の何分前から poll を始めるか / 何分前で打ち切るか（締切は発走1〜2分前）
 WINDOW_START_MIN = 75.0
 WINDOW_END_MIN = 0.0
@@ -143,7 +158,8 @@ def build_schedule(sess, date_str, base_dir, out_dir=None):
 
 def collect(base_dir, date_str=None, max_minutes=330,
             interval_sec=INTERVAL_SEC_DEFAULT,
-            max_requests=MAX_REQUESTS_DEFAULT, dry_run=False, out_dir=None):
+            max_requests=MAX_REQUESTS_DEFAULT, dry_run=False, out_dir=None,
+            pools=True, pool_max_requests=POOL_MAX_REQUESTS, raw_dir=None):
     sess = create_session()
     now = datetime.now(JST)
     date_str = date_str or now.strftime('%Y%m%d')
@@ -165,6 +181,12 @@ def collect(base_dir, date_str=None, max_minutes=330,
     rounds = 0
     seen_horses = {}          # race_id -> これまでに一度でも見た馬番の集合
     unmapped = set()          # 収集できなかったレース（1回だけ警告する）
+    pool_links = {}           # race_id -> {bet_type: (endpoint, cname)}（1回だけ引く）
+    pool_done = {}            # race_id -> 取り終えた POOL_TARGETS_MIN の集合
+    pool_req = 0
+    pool_saved = 0
+    pool_bad = 0
+    pool_structured = set()   # 構造をログに出し終えた券種（1券種1回だけ）
 
     while datetime.now(JST) < deadline and req < max_requests:
         rounds += 1
@@ -239,12 +261,76 @@ def collect(base_dir, date_str=None, max_minutes=330,
             else:
                 total_saved += _append(_ts_path(base_dir, date_str, out_dir), 'odds', rows)
 
+            # ── 他券種の盤（1レース2回だけ・予算つき）────────────────
+            if pools and not dry_run and pool_req < pool_max_requests:
+                hit = next((t for t in POOL_TARGETS_MIN
+                            if mtp <= t and t not in pool_done.get(rid, ())), None)
+                if hit is not None:
+                    pool_done.setdefault(rid, set()).add(hit)
+                    if rid not in pool_links:
+                        links, lstat = discover_pool_links(
+                            sess, _to_odds_base(cn['base']), rn,
+                            cn['date_str'], calc_suffix(cn['odds_r01'], rn))
+                        pool_req += 1
+                        pool_links[rid] = links
+                        if not links:
+                            # 🔴 「券種リンクが無い」と「CNAME を拾えていない」は
+                            #    別物。件数を必ず出す（2026-08-16 の教訓）。
+                            print(f'  ⚠ {rid} 券種リンクなし '
+                                  f'(リンク{lstat.get("links", 0)}件 / '
+                                  f'CNAME{lstat.get("with_cname", 0)}件 / '
+                                  f'未知の接頭辞 {sorted(lstat.get("unknown_prefix", ()))})')
+                    for bt in POOL_BET_TYPES:
+                        if pool_req >= pool_max_requests:
+                            print(f'  ⚠ 他券種のリクエスト上限 {pool_max_requests} に到達')
+                            break
+                        link = pool_links.get(rid, {}).get(bt)
+                        if not link:
+                            continue
+                        prows, pinfo = fetch_pool_board(
+                            sess, link[0], link[1], bt,
+                            n_horses=(expected or None),
+                            raw_dir=raw_dir)
+                        pool_req += 1
+                        if not prows:
+                            # 🔴 まだ読めない券種は、構造だけをログに出す
+                            #    （盤は発売中しか存在しないので取れるときに残す）。
+                            st = pinfo.get('structure')
+                            if st and bt not in pool_structured:
+                                pool_structured.add(bt)
+                                print(f'  ■ {bt} の盤の構造（{rid}・まだ読んでいない）\n'
+                                      + '\n'.join('    ' + x for x in st.splitlines()))
+                            continue
+                        for pr_ in prows:
+                            pr_.update({
+                                'race_id': rid, 'captured_at': captured_at,
+                                'minutes_to_post': round(mtp, 2),
+                                'source': 'auto', 'n_horses': expected,
+                                'n_combos': pinfo.get('n_combos'),
+                                'book_sum': pinfo.get('book'),
+                                'book_ok': pinfo.get('ok'),
+                                'axis_header': pinfo.get('axis_header'),
+                                'axis_inferred': pinfo.get('axis_inferred'),
+                            })
+                        pool_saved += _append(
+                            _ts_path(base_dir, date_str, out_dir), 'pool', prows)
+                        if not pinfo.get('ok'):
+                            pool_bad += 1
+                            print(f'  ⚠ {rid} {bt} の盤が健全性チェックに落ちた '
+                                  f'(Σ {pinfo.get("book")} / 理論 {pinfo.get("expected")} / '
+                                  f'組 {pinfo.get("n_combos")}/{pinfo.get("n_expected_combos")} / '
+                                  f'範囲外 {pinfo.get("out_of_range")}) '
+                                  f'→ book_ok=0 で保存した')
+
         print(f'  [{tick.strftime("%H:%M:%S")}] 周回{rounds} '
               f'対象{len(due)}R 保存累計{total_saved} リクエスト{req}')
         time.sleep(interval_sec)
 
     print(f'\n■ 収集終了  周回{rounds} / スナップショット{total_saved}行 / '
           f'リクエスト{req}件')
+    if pools:
+        print(f'■ 他券種の盤  {pool_saved}行 / リクエスト{pool_req}件 '
+              f'/ 健全性に落ちた盤 {pool_bad}件 / 対象レース {len(pool_done)}')
     if unmapped:
         print(f'⚠ 収集できなかったレース {len(unmapped)}件: {sorted(unmapped)[:5]}')
     if total_saved == 0:
@@ -260,12 +346,19 @@ def main():
     ap.add_argument('--max-minutes', type=int, default=330)
     ap.add_argument('--interval-sec', type=int, default=INTERVAL_SEC_DEFAULT)
     ap.add_argument('--max-requests', type=int, default=MAX_REQUESTS_DEFAULT)
+    ap.add_argument('--no-pools', action='store_true',
+                    help='他券種（馬連・ワイド・馬単・3連複）の盤を取らない')
+    ap.add_argument('--pool-max-requests', type=int, default=POOL_MAX_REQUESTS)
+    ap.add_argument('--raw-dir', default=None,
+                    help='盤の生HTMLを保存する先（構造がまだ分からない券種のため）')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--out-dir', default=None,
                     help='JSONLの出力先。CIでは作業ツリーの外を指すこと')
     a = ap.parse_args()
     collect(a.base_dir, a.date, a.max_minutes, a.interval_sec,
-            a.max_requests, a.dry_run, a.out_dir)
+            a.max_requests, a.dry_run, a.out_dir,
+            pools=not a.no_pools, pool_max_requests=a.pool_max_requests,
+            raw_dir=a.raw_dir)
 
 
 if __name__ == '__main__':

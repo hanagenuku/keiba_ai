@@ -177,7 +177,33 @@ def init_db(base_dir=None, db_path=None):
             n_horses   INTEGER,
             created_at TEXT DEFAULT CURRENT_TIMESTAMP
         );
+        -- 他券種（馬連・ワイド・馬単・3連複）のオッズ盤。
+        -- 🔴 単複と同じ captured_at で対にできるようにする（同じボタン押下 /
+        --    同じ収集周回の単勝で公正価格を作るため・指示書 Step 3）。
+        -- 🔴 健全性チェックに落ちた盤も保存し、book_ok=0 の印を付けるだけに留める
+        --    （落ちた盤を捨てると「取れなかった」と「おかしかった」が区別できない）。
+        CREATE TABLE IF NOT EXISTS pool_snapshots (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            race_id         TEXT,
+            bet_type        TEXT,      -- umaren / wide / umatan / sanrenpuku
+            combo           TEXT,      -- '4-6'（順不同は昇順・馬単は順序つき）
+            odds_min        REAL,      -- 範囲表記の下側
+            odds_max        REAL,      -- 範囲表記の上側（単値なら min と同じ）
+            captured_at     TEXT,
+            source          TEXT DEFAULT 'chokuzen',
+            minutes_to_post REAL,
+            n_horses        INTEGER,
+            n_combos        INTEGER,   -- その盤で読めた組の数
+            book_sum        REAL,      -- Σ(1/オッズ)（min 側）
+            book_ok         INTEGER,   -- 健全性チェックを通ったか
+            axis_header     INTEGER,   -- 軸馬を caption から読めた表の数
+            axis_inferred   INTEGER,   -- 推測で補った表の数（0 であってほしい）
+            created_at      TEXT DEFAULT CURRENT_TIMESTAMP,
+            UNIQUE(race_id, bet_type, combo, captured_at)
+        );
         CREATE INDEX IF NOT EXISTS idx_os_race ON odds_snapshots(race_id);
+        CREATE INDEX IF NOT EXISTS idx_ps_race ON pool_snapshots(race_id);
+        CREATE INDEX IF NOT EXISTS idx_ps_cap ON pool_snapshots(race_id, captured_at);
         -- 全券種の実配当。parse_dividends は8券種すべてを取得しているのに、
         -- 保存していたのは単勝・複勝だけ（results テーブル）で、
         -- ワイド・馬連・馬単・三連複などの組み合わせ配当は
@@ -1679,6 +1705,46 @@ def save_odds_snapshots(rows, base_dir=None, db_path=None):
              r.get('fukusho_min'), r.get('fukusho_max'), r.get('minutes_to_post'),
              r.get('n_captured'), r.get('n_expected'),
              int(bool(r.get('is_scratched', False)))),
+        )
+        n += cur.rowcount
+    conn.commit()
+    conn.close()
+    return n
+
+
+def save_pool_snapshots(rows, base_dir=None, db_path=None):
+    """他券種のオッズ盤を pool_snapshots に保存する。
+
+    rows: [{race_id, bet_type, combo, odds_min, odds_max, captured_at, ...}, ...]
+    (race_id, bet_type, combo, captured_at) の一意制約で重複取込は無視する。
+
+    🔴 `book_ok=0`（健全性チェックに落ちた盤）も保存する。捨てると
+       「取れなかった」と「おかしかった」が区別できなくなる（指示書 §6-2）。
+
+    Returns: 新規保存した行数
+    """
+    path = db_path or get_db_path(base_dir)
+    conn = _connect(path)
+    n = 0
+    for r in rows:
+        race_id = str(r.get('race_id', ''))
+        bet_type = str(r.get('bet_type', ''))
+        combo = str(r.get('combo', ''))
+        captured_at = str(r.get('captured_at', ''))
+        if not race_id or not bet_type or not combo or not captured_at:
+            continue
+        cur = conn.execute(
+            "INSERT OR IGNORE INTO pool_snapshots "
+            "(race_id, bet_type, combo, odds_min, odds_max, captured_at,"
+            " source, minutes_to_post, n_horses, n_combos, book_sum, book_ok,"
+            " axis_header, axis_inferred) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (race_id, bet_type, combo, r.get('odds_min'), r.get('odds_max'),
+             captured_at, r.get('source', 'chokuzen'),
+             r.get('minutes_to_post'), r.get('n_horses'), r.get('n_combos'),
+             r.get('book_sum'),
+             None if r.get('book_ok') is None else int(bool(r.get('book_ok'))),
+             r.get('axis_header'), r.get('axis_inferred')),
         )
         n += cur.rowcount
     conn.commit()
