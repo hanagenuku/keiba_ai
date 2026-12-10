@@ -3,7 +3,7 @@
 ```
 card: xpool/CRITERIA_XPOOL_FUKUSHO_V2.md
 registered: 2026-12-09（測定前）
-status: registered（測定前）
+status: measured（2026-12-09・0/2 arm → 不採用。RESULTS_XPOOL_FUKUSHO_V2.md）
 V1: xpool/RESULTS_XPOOL_FUKUSHO.md（測定不能・カードに設計欠陥2件）
 計算器: src/betting/fair_price.py（素の Harville・xpool/RESULTS_CALIB.md の判定どおり）
 ```
