@@ -1,0 +1,25 @@
+name: Probe HK odds (JRA独立プール×現地HKJCのオッズの取り方・手動・調査用)
+
+on:
+  workflow_dispatch:
+    inputs:
+      date: {description: 'YYYY-MM-DD（現地の開催日）', default: '2026-12-13', type: string}
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - env:
+          D: ${{ inputs.date }}
+        run: python3 scripts/probe_hk_odds.py "$D"
