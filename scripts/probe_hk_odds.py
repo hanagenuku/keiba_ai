@@ -88,6 +88,22 @@ def jra():
                 print(f'   CNAME {m.group(1)}  …{ctx[-160:]}')
 
 
+def dump_pages():
+    """JRA の海外競馬ページ（出馬表＝JRA単勝オッズ／海外参考オッズ＝現地オッズ）を丸ごと保存する。"""
+    import os
+    os.makedirs('probe_out', exist_ok=True)
+    base = 'https://www.jra.go.jp/keiba/overseas/race/'
+    for slug in ('2025arc', '2026hkir/sprint', '2026hkir/mile', '2026hkir/cup'):
+        for page in ('syutsuba.html', 'morning.html'):
+            r = _req('GET', base + slug + '/' + page, headers=JRA_HEADERS)
+            if r is None or r.status_code != 200:
+                continue
+            fn = 'probe_out/' + slug.replace('/', '_') + '_' + page
+            open(fn, 'wb').write(r.content)
+            print(f'   saved {fn}')
+
+
+# 2026-12-12: HKJC GraphQL は WHITELIST_ERROR。公開ページ用の非公開クエリを真似て通すことはしない。
 def hkjc(date='2026-12-13', venue='ST'):
     print('\n===== HKJC GraphQL =====')
     h = {'User-Agent': UA, 'Content-Type': 'application/json',
@@ -121,6 +137,5 @@ def hkjc(date='2026-12-13', venue='ST'):
 if __name__ == '__main__':
     date = sys.argv[1] if len(sys.argv) > 1 else '2026-12-13'
     robots()
-    jra()
-    hkjc(date)
+    dump_pages()
     print(f'\nrequests used: {_n}/{MAX_REQUESTS}')
