@@ -120,3 +120,53 @@ def test_the_failure_log_uses_the_same_header_source():
     window = src[max(0, i - 1200):i]
     assert '_race_header_text(soup, tables)' in window, (
         '診断ログが _parse_shutuba と違う経路で見出しを取っている')
+
+
+# ── 5. 結果ページも同じ欠陥だった（2026-12-12 夜）─────────────────────
+
+# 実機（2026-12-12 中山1R・結果ページ）の `.race_header`。
+# 出馬表の見出しに **天候と馬場状態**（曇 / ダート 重）が足されている。
+REAL_RESULT_HEADER = (
+    '2026年12月12日（土曜） 5回中山3日 発走時刻： 9時55分 天候 曇 ダート 重 '
+    '2歳未勝利 2歳 未勝利 牝［指定］ 馬齢 コース： 1,200 メートル （ダート・右） '
+    '本賞金 （万円） 1着 590 2着 240 3着 150 4着 89 5着 59 更新 出馬表 オッズ '
+    '印刷用ページ レース結果の見方'
+)
+# 同じページの `tables[0]`（＝着順表）。見出しではない。
+REAL_RESULT_TABLE = (
+    'レース結果 1レース 着順 枠 馬 番 馬名 性齢 負担 重量 騎手名 タイム 着差 '
+    'コーナー 通過順位 推定上り 馬体重 （増減） 調教師名 単勝 人気'
+)
+
+
+def test_result_header_is_taken_from_race_header_div():
+    soup = _page(f'<div class="race_header">{REAL_RESULT_HEADER}</div>',
+                 REAL_RESULT_TABLE)
+    assert _race_header_text(soup, soup.find_all('table')) == REAL_RESULT_HEADER
+
+
+def test_the_real_result_header_gives_surface_and_track_condition():
+    """🔴 `parse_result_soup` は surface が取れないと None を返す。"""
+    info = parse_header(REAL_RESULT_HEADER)
+    assert info['surface'] == 'ダート'
+    assert info['distance'] == 1200
+    assert info['date'] == '2026-12-12'
+    assert info['racecourse'] == '中山'
+    import re
+    assert re.search(r'(良|稍重|重|不良)', REAL_RESULT_HEADER).group(1) == '重'
+    assert '天候 曇' in REAL_RESULT_HEADER
+
+
+def test_the_result_table_alone_has_no_surface():
+    """事故の再現。着順表だけでは surface が決まらず全36レースが落ちた。"""
+    info = parse_header(REAL_RESULT_TABLE)
+    assert info['surface'] == '不明'
+
+
+def test_parse_result_soup_uses_the_shared_header_source():
+    """🔴 結果側も `_race_header_text` を通ること（2026-12-12 夜に直した）。"""
+    import inspect
+    from src.scraper import jra_scraper
+    src = inspect.getsource(jra_scraper.parse_result_soup)
+    assert '_race_header_text(soup, tables)' in src
+    assert "tables[0].get_text(' ', strip=True)" not in src

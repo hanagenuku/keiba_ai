@@ -1528,7 +1528,11 @@ def parse_corner_passage(text):
 def parse_result_soup(soup, racecourse, race_num, date, place_code):
     try:
         tables = soup.find_all('table')
-        header = tables[0].get_text(' ', strip=True)
+        # 🔴 2026-12-12: 出馬表と同じく、結果ページもレース見出しが
+        #    テーブルの外（div.race_header）に移った。tables[0] は着順表なので
+        #    surface が判定できず全36レースが None になり、その日の結果が
+        #    history.db にも race_dividends にも残らなかった。
+        header = _race_header_text(soup, tables)
         date_norm = f'{date[:4]}-{date[4:6]}-{date[6:8]}' if len(date) == 8 else date
         info = {
             'racecourse': racecourse,
