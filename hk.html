@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="海外馬">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b5e49'/><text y='60' x='50' font-size='52' text-anchor='middle'>🏇</text><text y='90' x='50' font-size='18' font-weight='bold' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'>海外馬</text></svg>">
+<title>海外馬 オッズ差チェッカー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1714);--ink:light-dark(#111a17,#e9f1ee);--mut:light-dark(#5b6b66,#9fb2ab);--grn:#0b5e49;--red:#d7262e;--line:light-dark(#dde5e2,#23342f);--card:light-dark(#f3f7f5,#13221e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+input,button{font:inherit;color:inherit}
+button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 14px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.note{font-size:14px;color:var(--mut)}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--grn);color:#fff;padding:calc(20px + env(safe-area-inset-top)) 16px 18px}
+header div{max-width:860px;margin:auto}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.1;margin:0 0 6px;font-weight:900}
+header p{margin:0;opacity:.9;font-size:15px}
+nav{display:flex;gap:8px;max-width:860px;margin:14px auto 0;flex-wrap:wrap}
+nav button{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff;flex:1 1 0}
+nav button[aria-pressed=true]{background:#fff;color:var(--grn);font-weight:700}
+nav small{display:block;font-size:12px;line-height:1.2}
+</style>
+<header><div>
+<h1>香港国際競走<br>オッズ差チェッカー</h1>
+<p>JRAの単勝オッズ × 現地オッズから推定した勝率 ＝ 期待値。現地の大きな市場を「正解」とみなし、JRAの独立プールで割安な馬を探します。</p>
+<nav id="tabs"></nav>
+</div></header>
+
+<style>
+main{max-width:860px;margin:auto;padding:16px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.bar label{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mut)}
+.bar input{width:80px;min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--bg)}
+#sum{font-size:14px;color:var(--mut);margin:0 0 10px}
+table{width:100%;border-collapse:collapse}
+th{font-size:12px;color:var(--mut);text-align:start;font-weight:400;padding:4px 4px}
+td{padding:4px;border-top:1px solid var(--line);vertical-align:middle}
+td input{width:100%;min-height:42px;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--bg)}
+td.n{font-weight:700;width:2.2em;text-align:center}
+td.nm input{min-width:6em}
+td.o{width:5.2em}
+td.r{width:5.4em;text-align:end;font-variant-numeric:tabular-nums;font-size:14px}
+tr.buy td{background:color-mix(in srgb,var(--red) 12%,transparent)}
+tr.buy td.ev{color:var(--red);font-weight:900}
+.tag{display:inline-block;background:var(--red);color:#fff;font-size:11px;border-radius:4px;padding:0 5px;margin-inline-start:4px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#msg{font-size:14px;color:var(--grn);min-height:1.4em}
+@media(max-width:560px){td.r{width:4.3em;font-size:13px}th{font-size:11px}}
+</style>
+<main>
+<div class="bar">
+<label>買いの目安 期待値 ≥ <input id="th" type="number" step="0.05" min="1" value="1.15" inputmode="decimal"></label>
+<label>穴馬補正 β <input id="beta" type="number" step="0.05" min="0.8" max="1.5" value="1.00" inputmode="decimal"></label>
+</div>
+<div class="acts" style="margin-top:0"><button id="fetch" style="background:var(--grn);color:#fff;border-color:var(--grn);font-weight:700;flex:1 1 100%">🔄 JRAオッズ・海外参考オッズを取得</button></div>
+<p id="note" class="note" style="margin:0 0 8px"></p>
+<p id="sum"></p>
+<div class="scroll">
+<table>
+<thead><tr><th>馬番</th><th>馬名</th><th>JRA単勝</th><th>現地単勝</th><th>推定勝率</th><th>期待値</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+<div class="acts">
+<button id="add">＋ 行を足す</button>
+<button id="copy">記録をコピー（CSV）</button>
+<button id="clr">このレースを消す</button>
+</div>
+<p id="msg" role="status"></p>
+</main>
+
+<style>
+section.how{background:var(--card);border-top:4px solid var(--grn)}
+section.how div{max-width:860px;margin:auto;padding:18px 16px 28px}
+h2{font-size:20px;margin:0 0 8px}
+ol,ul{padding-inline-start:1.3em;margin:0 0 12px}
+li{margin:4px 0}
+
+</style>
+<section class="how"><div>
+<h2>当日の手順</h2>
+<ol>
+<li><b>発走10〜5分前</b>に「取得」を押す。JRAの単勝オッズと、JRAが載せている海外参考オッズ（現地オッズ・前日時点）が入る。</li><li>現地の直前オッズ（香港ジョッキークラブ公式サイトの WIN）を見られるときは「現地単勝」を上書きする。前日の値のままだと精度が落ちる。</li>
+<li>期待値が目安を超えた馬（赤）だけ、単勝を<b>少額・同額</b>で買う。</li>
+<li>ネット投票の締切は<b>発走予定時刻の2分前</b>。間に合わない場合は見送る。</li>
+<li>レース後に「記録をコピー」して保存する。勝ち負けに関係なく全レース記録する（あとで検証に使う）。</li>
+</ol>
+<h2>計算のしかた</h2>
+<ul>
+<li>推定勝率 ＝ 現地オッズの逆数を、全頭の合計が100%になるように割り戻した値（β=1のとき）。現地の控除率はここで打ち消される。</li>
+<li>期待値 ＝ JRA単勝オッズ × 推定勝率。1.00で収支ゼロ。推定の誤差を見込んで、目安は1.15以上にしている。</li>
+<li>β を1より大きくすると本命寄りに補正する（穴馬が売れすぎる傾向への補正）。迷ったら1.00のまま。</li>
+</ul>
+<p class="note">現地オッズは見るだけにしてください。日本から海外の馬券業者で購入することは違法です。1回の結果では判定できません。期待値が1を超えていても外れることは普通にあります。</p>
+</div></section>
+
+<script>
+{
+const GAS_URL='https://script.google.com/macros/s/AKfycbxcpXYNxHPS4wFmnX-EOyWaTU8AKt1ZQhJAL6dz5sTeEWoR319EfCqqDB0B1NHTHAYW/exec';
+const RACES=[{id:'sprint',slug:'2026hkir/sprint',r:'5R',name:'香港スプリント',t:'15:50'},{id:'mile',slug:'2026hkir/mile',r:'7R',name:'香港マイル',t:'17:00'},{id:'cup',slug:'2026hkir/cup',r:'8R',name:'香港カップ',t:'17:50'}];
+const KEY='hkodds2026';
+let st;try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){st={}}
+st.cur=st.cur||'sprint';
+for(const r of RACES){if(!st[r.id])st[r.id]=Array.from({length:14},(_,i)=>({n:i+1,nm:'',j:'',h:''}))}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+if(typeof st.th==='number')$('#th').value=st.th;
+if(typeof st.beta==='number')$('#beta').value=st.beta;
+
+function tabs(){
+  $('#tabs').innerHTML=RACES.map(r=>`<button data-r="${r.id}" aria-pressed="${st.cur===r.id}">${r.name}<small>${r.r}・発走 ${r.t}</small></button>`).join('');
+}
+function calc(){
+  const rows=st[st.cur],th=+$('#th').value||1.15,b=+$('#beta').value||1;
+  const w=rows.map(x=>{const h=parseFloat(x.h);return h>1?Math.pow(1/h,b):0});
+  const s=w.reduce((a,c)=>a+c,0);
+  return rows.map((x,i)=>{const p=s>0?w[i]/s:0,j=parseFloat(x.j);const ev=(p>0&&j>1)?j*p:null;return{p,ev,buy:ev!==null&&ev>=th}});
+}
+function render(){
+  tabs();
+  const rows=st[st.cur];
+  $('#rows').innerHTML=rows.map((x,i)=>`<tr data-i="${i}"><td class="n">${x.n}</td><td class="nm"><input data-k="nm" value="${esc(x.nm)}" aria-label="馬番${x.n}の馬名"></td><td class="o"><input data-k="j" inputmode="decimal" value="${esc(x.j)}" aria-label="馬番${x.n}のJRA単勝"></td><td class="o"><input data-k="h" inputmode="decimal" value="${esc(x.h)}" aria-label="馬番${x.n}の現地単勝"></td><td class="r p"></td><td class="r ev"></td></tr>`).join('');
+  update();
+}
+function update(){
+  $('#note').textContent=(st.note&&st.note[st.cur])||'';
+  const res=calc(),rows=st[st.cur];
+  const trs=document.querySelectorAll('#rows tr');
+  let nh=0,nj=0,nb=0;
+  res.forEach((r,i)=>{
+    const tr=trs[i];if(!tr)return;
+    if(parseFloat(rows[i].h)>1)nh++;if(parseFloat(rows[i].j)>1)nj++;if(r.buy)nb++;
+    tr.classList.toggle('buy',r.buy);
+    tr.querySelector('.p').textContent=r.p>0?(r.p*100).toFixed(1)+'%':'';
+    tr.querySelector('.ev').innerHTML=r.ev===null?'':r.ev.toFixed(2)+(r.buy?'<span class="tag">買い</span>':'');
+  });
+  const race=RACES.find(r=>r.id===st.cur);
+  $('#sum').textContent=`${race.name}：現地オッズ ${nh}頭・JRAオッズ ${nj}頭 入力済み／目安超え ${nb}頭`+(nh&&nh<rows.length?'　※取消馬以外は全頭の現地オッズを入れないと勝率が過大になります':'');
+}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.cur=b.dataset.r;save();render()});
+$('#rows').addEventListener('input',e=>{const t=e.target,tr=t.closest('tr');if(!tr)return;st[st.cur][+tr.dataset.i][t.dataset.k]=t.value;save();update()});
+for(const id of ['#th','#beta'])$(id).addEventListener('input',()=>{st.th=+$('#th').value;st.beta=+$('#beta').value;save();update()});
+$('#add').addEventListener('click',()=>{const r=st[st.cur];r.push({n:r.length+1,nm:'',j:'',h:''});save();render()});
+$('#clr').addEventListener('click',()=>{
+  const b=$('#clr');
+  if(b.dataset.ok){st[st.cur]=Array.from({length:14},(_,i)=>({n:i+1,nm:'',j:'',h:''}));delete b.dataset.ok;b.textContent='このレースを消す';save();render();return}
+  b.dataset.ok='1';b.textContent='もう一度押すと消えます';setTimeout(()=>{delete b.dataset.ok;b.textContent='このレースを消す'},4000);
+});
+$('#copy').addEventListener('click',async()=>{
+  const now=new Date(),ts=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')} ${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
+  const th=+$('#th').value,b=+$('#beta').value;
+  let out='記録時刻,レース,馬番,馬名,JRA単勝,現地単勝,推定勝率,期待値,買い\n';
+  for(const r of RACES){
+    const keep=st.cur;st.cur=r.id;const res=calc();st.cur=keep;
+    st[r.id].forEach((x,i)=>{if(!x.j&&!x.h)return;out+=[ts,r.name,x.n,`"${String(x.nm).replace(/"/g,'""')}"`,x.j,x.h,res[i].p?res[i].p.toFixed(4):'',res[i].ev===null?'':res[i].ev.toFixed(3),res[i].buy?'買い':''].join(',')+'\n'});
+  }
+  out+=`# 目安=${th} β=${b}\n`;
+  try{await navigator.clipboard.writeText(out);$('#msg').textContent='コピーしました。メモ等に貼って保存してください。'}catch(e){$('#msg').textContent='コピーできませんでした。'}
+});
+$('#fetch').addEventListener('click',async()=>{
+  const race=RACES.find(r=>r.id===st.cur),b=$('#fetch');
+  b.disabled=true;b.textContent='取得中…';
+  try{
+    const res=await fetch(GAS_URL+'?action=getHkOdds&slug='+encodeURIComponent(race.slug));
+    const d=await res.json();
+    if(d.status!=='ok')throw new Error(d.message||'取得失敗');
+    const rows=st[st.cur];
+    const at=n=>{let x=rows.find(r=>r.n===n);if(!x){x={n,nm:'',j:'',h:''};rows.push(x);rows.sort((a,c)=>a.n-c.n)}return x};
+    let nj=0,nh=0;
+    for(const h of d.jra||[]){const x=at(h.n);if(h.name&&!x.nm)x.nm=h.name;if(h.odds){x.j=String(h.odds);nj++}}
+    for(const h of d.ref||[]){const x=at(h.n);if(h.name&&!x.nm)x.nm=h.name;if(h.odds){x.h=String(h.odds);nh++}}
+    st.note=st.note||{};st.note[st.cur]=`${d.fetched_at} 取得：JRA ${nj}頭（HTTP ${d.jra_http}）・海外参考 ${nh}頭（HTTP ${d.ref_http}）`+(d.ref_note?`　参考オッズ：${d.ref_note}`:'');
+    save();render();
+    $('#msg').textContent=(nj&&nh)?'取り込みました。現地の直前オッズが分かれば「現地単勝」を上書きしてください。':'一部取れませんでした。取れなかった欄は手で入れてください。';
+  }catch(e){$('#msg').textContent='取得できませんでした（'+e.message+'）。GASの更新が済んでいるか確認してください。手入力は使えます。'}
+  finally{b.disabled=false;b.textContent='🔄 JRAオッズ・海外参考オッズを取得'}
+});
+render();
+}
+</script>
+</body>
+</html>
