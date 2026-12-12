@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T02:29:52.784246+09:00",
+ "updated_at": "2026-12-13T05:36:22.110639+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -3806,6 +3806,27 @@
   },
   {
    "date": "2026-12-13",
+   "race_id": "20261213_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "race_name": "2歳新馬",
+   "num": 13,
+   "name": "ハッピーダイフゴー",
+   "pop": 1,
+   "solo_rank": 6,
+   "rl_rank": 1,
+   "odds": 1.4,
+   "conf": 53,
+   "verdict": "skip",
+   "in_scope": false,
+   "scope_reason": "平場でレース信頼度53（66未満）",
+   "snapshot": "2026-12-13T05:23:25.242638+09:00",
+   "odds_coverage": 1.0,
+   "recorded_at": "2026-12-13T05:36:22.110408+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-12-13",
    "race_id": "20261213_06_06",
    "venue": "中山",
    "race_num": 6,
@@ -3844,6 +3865,27 @@
    "snapshot": "2026-12-13T02:14:11.225620+09:00",
    "odds_coverage": 1.0,
    "recorded_at": "2026-12-13T02:29:52.783937+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-12-13",
+   "race_id": "20261213_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "race_name": "3歳以上1勝クラス",
+   "num": 7,
+   "name": "ターフクリスタル",
+   "pop": 1,
+   "solo_rank": 7,
+   "rl_rank": 1,
+   "odds": 3.8,
+   "conf": 56,
+   "verdict": "light",
+   "in_scope": false,
+   "scope_reason": "平場でレース信頼度56（66未満）",
+   "snapshot": "2026-12-13T05:23:25.242638+09:00",
+   "odds_coverage": 1.0,
+   "recorded_at": "2026-12-13T05:36:22.110408+09:00",
    "result": null
   },
   {
