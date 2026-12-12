@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-12T09:15:30.591066+09:00",
+ "updated_at": "2026-12-12T11:00:40.950216+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -75335,6 +75335,35 @@
    "race_id": "20261212_06_01",
    "venue": "中山",
    "race_num": 1,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26057/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26057/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_01",
+   "venue": "中山",
+   "race_num": 1,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26057/",
@@ -75460,6 +75489,35 @@
    "race_id": "20261212_06_02",
    "venue": "中山",
    "race_num": 2,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26058/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26058/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_02",
+   "venue": "中山",
+   "race_num": 2,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26058/",
@@ -75585,6 +75643,35 @@
    "race_id": "20261212_06_03",
    "venue": "中山",
    "race_num": 3,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26059/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は前〜展開次第。3〜4コーナーの馬場表面が緩いと前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26059/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_03",
+   "venue": "中山",
+   "race_num": 3,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26059/",
@@ -75760,6 +75847,35 @@
    "race_id": "20261212_06_04",
    "venue": "中山",
    "race_num": 4,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26060/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は前〜展開次第。3〜4コーナーの馬場表面が緩いと前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26060/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_04",
+   "venue": "中山",
+   "race_num": 4,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26060/",
@@ -75952,6 +76068,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26061/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は前〜展開次第。3〜4コーナーの馬場表面が緩いと前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26061/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -76085,6 +76230,35 @@
    "race_id": "20261212_06_06",
    "venue": "中山",
    "race_num": 6,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26062/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26062/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_06",
+   "venue": "中山",
+   "race_num": 6,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26062/",
@@ -76202,6 +76376,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26063/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26063/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -76360,6 +76563,35 @@
    "race_id": "20261212_06_08",
    "venue": "中山",
    "race_num": 8,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26064/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26064/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_08",
+   "venue": "中山",
+   "race_num": 8,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26064/",
@@ -76502,6 +76734,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26065/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は前〜展開次第。3〜4コーナーの馬場表面が緩いと前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26065/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -76660,6 +76921,35 @@
    "race_id": "20261212_06_10",
    "venue": "中山",
    "race_num": 10,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26066/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26066/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_10",
+   "venue": "中山",
+   "race_num": 10,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26066/",
@@ -76810,6 +77100,35 @@
    "race_id": "20261212_06_11",
    "venue": "中山",
    "race_num": 11,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26067/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は前〜展開次第。3〜4コーナーの馬場表面が緩いと前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26067/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_11",
+   "venue": "中山",
+   "race_num": 11,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26067/",
@@ -76927,6 +77246,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26068/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。近年は道悪で外枠有利・前有利になることがある。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26068/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -77060,6 +77408,35 @@
    "race_id": "20261212_07_01",
    "venue": "中京",
    "race_num": 1,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26069/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。先週の道悪ではバイアスは出なかった。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26069/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_01",
+   "venue": "中京",
+   "race_num": 1,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26069/",
@@ -77177,6 +77554,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26070/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。先週の道悪ではバイアスは出なかった。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26070/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -77360,6 +77766,35 @@
    "race_id": "20261212_07_03",
    "venue": "中京",
    "race_num": 3,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26071/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。先週の道悪ではバイアスは出なかった。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26071/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_03",
+   "venue": "中京",
+   "race_num": 3,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26071/",
@@ -77527,6 +77962,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26072/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し。先週は2日間とも差し有利のバイアスが出ていた。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26072/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -77685,6 +78149,35 @@
    "race_id": "20261212_07_05",
    "venue": "中京",
    "race_num": 5,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26073/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し。先週は2日間とも差し有利のバイアスが出ていた。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26073/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_05",
+   "venue": "中京",
+   "race_num": 5,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26073/",
@@ -77810,6 +78303,35 @@
    "race_id": "20261212_07_06",
    "venue": "中京",
    "race_num": 6,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26074/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。先週の道悪ではバイアスは出なかった。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26074/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_06",
+   "venue": "中京",
+   "race_num": 6,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26074/",
@@ -77927,6 +78449,64 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26075/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し。先週は2日間とも差し有利のバイアスが出ていた。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26075/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26075/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "horse",
+   "key": "9",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "yosounohone.com"
    ],
    "result": null
   },
@@ -78135,6 +78715,35 @@
    "race_id": "20261212_07_08",
    "venue": "中京",
    "race_num": 8,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26076/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し。先週は2日間とも差し有利のバイアスが出ていた。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26076/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_08",
+   "venue": "中京",
+   "race_num": 8,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26076/",
@@ -78252,6 +78861,64 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26077/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。先週の道悪ではバイアスは出なかった。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26077/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26077/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "horse",
+   "key": "1",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "yosounohone.com"
    ],
    "result": null
   },
@@ -78427,6 +79094,90 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26078/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し。先週は2日間とも差し有利のバイアスが出ていた。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26078/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26078/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "horse",
+   "key": "11",
+   "said": {
+    "note": "最終追い切りは栗東CW",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26078/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "kind": "horse",
+   "key": "13",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12"
+   ],
+   "hosts": [
+    "yosounohone.com"
    ],
    "result": null
   },
@@ -78627,6 +79378,40 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26079/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12",
+    "https://www.yosounohone.com/entry/chunichishinbunhai-2026"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し。先週は2日間とも差し有利のバイアスが出ていた。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26079/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000",
+    "https://www.yosounohone.com/entry/chukyo-2026-12-12",
+    "https://www.yosounohone.com/entry/chunichishinbunhai-2026"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
    ],
    "result": null
   },
@@ -78905,6 +79690,35 @@
    "race_id": "20261212_07_12",
    "venue": "中京",
    "race_num": 12,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26080/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重〜重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。先週の道悪ではバイアスは出なかった。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26080/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_07_12",
+   "venue": "中京",
+   "race_num": 12,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26080/",
@@ -79072,6 +79886,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26081/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は展開次第〜差し。速い上がりが出ており差し有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26081/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -79280,6 +80123,35 @@
    "race_id": "20261212_09_02",
    "venue": "阪神",
    "race_num": 2,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26082/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は展開次第〜差し。速い上がりが出ており差し有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26082/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_02",
+   "venue": "阪神",
+   "race_num": 2,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26082/",
@@ -79422,6 +80294,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26083/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。良馬場では前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26083/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -79680,6 +80581,35 @@
    "race_id": "20261212_09_05",
    "venue": "阪神",
    "race_num": 5,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26085/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は展開次第〜差し。速い上がりが出ており差し有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26085/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_05",
+   "venue": "阪神",
+   "race_num": 5,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26085/",
@@ -79797,6 +80727,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26086/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。良馬場では前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26086/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -79930,6 +80889,35 @@
    "race_id": "20261212_09_07",
    "venue": "阪神",
    "race_num": 7,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26087/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。良馬場では前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26087/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_07",
+   "venue": "阪神",
+   "race_num": 7,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26087/",
@@ -80105,6 +81093,35 @@
    "race_id": "20261212_09_08",
    "venue": "阪神",
    "race_num": 8,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26088/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。良馬場では前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26088/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_08",
+   "venue": "阪神",
+   "race_num": 8,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26088/",
@@ -80247,6 +81264,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26089/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は展開次第〜差し。速い上がりが出ており差し有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26089/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -80430,6 +81476,35 @@
    "race_id": "20261212_09_10",
    "venue": "阪神",
    "race_num": 10,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26090/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。良馬場では前有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26090/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_10",
+   "venue": "阪神",
+   "race_num": 10,
    "collected_at": "2026-12-12T09:14:40+09:00",
    "race_sources": [
     "https://muryou-keiba-ai.jp/predict/2026/12/10/26090/",
@@ -80572,6 +81647,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26091/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は展開次第〜差し。速い上がりが出ており差し有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26091/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
@@ -80722,6 +81826,35 @@
    ],
    "hosts": [
     "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-12",
+   "race_id": "20261212_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-12T10:59:34+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26092/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は展開次第〜差し。速い上がりが出ており差し有利の可能性。前日（12-11 19:00）時点の想定。金曜昼の実績は中山 芝やや重/ダ重、阪神 芝やや重/ダやや重、中京 芝重/ダ重。土曜は3場とも降水確率が低く回復見込み"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/10/26092/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/11/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
    ],
    "result": null
   },
