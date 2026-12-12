@@ -1,0 +1,122 @@
+"""出馬表の見出しを `.race_header` から取ることを固定する。
+
+🔴 2026-12-12 の事故。JRA が出馬表のページ構成を変え、レース見出しが
+   テーブルの外（`div.race_header`）に移った。本番は `tables[0]`（＝馬の表）を
+   `parse_header` に渡し続けたため:
+
+     ⚠ surface判定失敗 → surface='不明' → `_parse_shutuba` が None
+     さらに診断ログが**各馬の前走の日付**を拾って
+     「R01: 日付不一致 expected=2026-12-12 got=2026-11-30」と誤報告した
+
+   その日の朝は 34/34 レースが取得失敗し、`latest.json` が更新されず、
+   アプリは前週（12-06）の予想を表示したままになった。
+
+🔴 North Star #6: fixture は実機の HTML 構造を模す。下の文字列は
+   2026-12-12 中山1R の実ページから取った**実物の見出し**である。
+"""
+
+import pytest
+from bs4 import BeautifulSoup
+
+from src.scraper.jra_scraper import _race_header_text, parse_header
+
+# 実機（2026-12-12 中山1R・accessD.html）の `.race_header` の全文
+REAL_HEADER = (
+    '2026年12月12日（土曜） 5回中山3日 発走時刻： 9時55分 2歳未勝利 2歳 未勝利 '
+    '牝［指定］ 馬齢 コース： 1,200 メートル （ダート・右） 本賞金 （万円） '
+    '1着 590 2着 240 3着 150 4着 89 5着 59 ライブ中継 （無料） レース結果 '
+    'オッズ 印刷用ページ 馬柱の見方'
+)
+# 同じページの `tables[0]`（＝馬の表）。列見出しのあとに各馬の行が続き、
+# 行の中に**前走・前々走の日付と競馬場**が入っている。
+REAL_TABLE_HEAD = (
+    '出馬表 枠 馬番 馬名 / 単勝オッズ(人気) 馬体重 馬主名 / 生産者名 / 調教師名 / '
+    '血統 性齢/毛色 負担重量 騎手名 前走 前々走 3走前 4走前'
+)
+PREV_RUN_NOISE = '2026年11月30日 札幌 1着 2026年9月6日 中京 3着'
+
+
+def _page(header_html, table_text):
+    return BeautifulSoup(
+        f'<html><body>{header_html}'
+        f'<table><tr><th>{table_text}</th></tr></table>'
+        f'</body></html>', 'lxml')
+
+
+# ── 1. 新レイアウト（見出しがテーブルの外） ─────────────────────────────
+
+def test_header_is_taken_from_race_header_div():
+    soup = _page(f'<div class="race_header">{REAL_HEADER}</div>',
+                 REAL_TABLE_HEAD + ' ' + PREV_RUN_NOISE)
+    got = _race_header_text(soup, soup.find_all('table'))
+    assert got == REAL_HEADER
+
+
+def test_the_real_header_parses_into_every_field_we_need():
+    """🔴 `parse_header` は直す必要が無かった。入力が違っただけ。"""
+    info = parse_header(REAL_HEADER)
+    assert info['date'] == '2026-12-12'
+    assert info['racecourse'] == '中山'
+    assert info['surface'] == 'ダート'
+    assert info['distance'] == 1200
+    assert info['direction'] == '右'
+    assert info['start_time'] == '09:55'
+
+
+def test_the_table_alone_does_not_parse_and_yields_a_previous_race_date():
+    """事故の再現。表だけを渡すと surface が落ち、前走の日付を拾う。"""
+    info = parse_header(REAL_TABLE_HEAD + ' ' + PREV_RUN_NOISE)
+    assert info['surface'] == '不明'          # ← ここで _parse_shutuba が None
+    assert info.get('date') == '2026-11-30'   # ← 前走の日付（今日ではない）
+    assert info['date'] != '2026-12-12'
+
+
+# ── 2. 旧レイアウトでも落ちない ─────────────────────────────────────────
+
+def test_falls_back_to_the_first_table_when_there_is_no_race_header():
+    soup = _page('', REAL_HEADER)
+    assert _race_header_text(soup, soup.find_all('table')) == REAL_HEADER
+
+
+def test_empty_race_header_falls_back_to_the_table():
+    soup = _page('<div class="race_header">   </div>', REAL_HEADER)
+    assert _race_header_text(soup, soup.find_all('table')) == REAL_HEADER
+
+
+def test_no_table_and_no_header_returns_empty_string():
+    soup = BeautifulSoup('<html><body><p>なにもない</p></body></html>', 'lxml')
+    assert _race_header_text(soup, soup.find_all('table')) == ''
+
+
+# ── 3. 他の会場・券種の見出しでも同じ経路で読める ───────────────────────
+
+@pytest.mark.parametrize('header,surface,dist,venue', [
+    (REAL_HEADER, 'ダート', 1200, '中山'),
+    ('2026年12月12日（土曜） 5回中山3日 発走時刻： 10時55分 2歳未勝利 '
+     'コース： 1,600 メートル （芝・右 外）', '芝', 1600, '中山'),
+    ('2026年12月12日（土曜） 4回中京3日 発走時刻： 15時45分 第62回中日新聞杯（ＧⅢ） '
+     'コース： 2,000 メートル （芝・左）', '芝', 2000, '中京'),
+    ('2026年12月12日（土曜） 5回阪神3日 発走時刻： 15時15分 リゲルステークス '
+     'コース： 1,600 メートル （芝・右 外）', '芝', 1600, '阪神'),
+])
+def test_real_shaped_headers_parse(header, surface, dist, venue):
+    """🔑 距離は「1,200 メートル」とカンマ＋漢字の単位で書かれている。"""
+    soup = _page(f'<div class="race_header">{header}</div>', REAL_TABLE_HEAD)
+    info = parse_header(_race_header_text(soup, soup.find_all('table')))
+    assert info['surface'] == surface
+    assert info['distance'] == dist
+    assert info['racecourse'] == venue
+    assert info['date'] == '2026-12-12'
+
+
+# ── 4. 診断ログも同じ経路を使う（誤った「日付不一致」を出さない）─────────
+
+def test_the_failure_log_uses_the_same_header_source():
+    """🔴 診断ログだけ `tables[0]` を見ていたため誤報告していた。"""
+    import inspect
+    from src.scraper import jra_scraper
+    src = inspect.getsource(jra_scraper)
+    i = src.index('日付不一致 expected=')
+    window = src[max(0, i - 1200):i]
+    assert '_race_header_text(soup, tables)' in window, (
+        '診断ログが _parse_shutuba と違う経路で見出しを取っている')

@@ -781,7 +781,10 @@ def fetch_races_on_date(sess, target_date, hist_db_path):
                 try:
                     tables = soup.find_all('table')
                     if tables:
-                        header_text = tables[0].get_text(' ', strip=True)
+                        # 🔴 _parse_shutuba と**同じ経路**で見出しを取る。
+                        #    ここだけ tables[0] を見ていたため、2026-12-12 は
+                        #    前走欄の日付を拾って「日付不一致」と誤報告していた。
+                        header_text = _race_header_text(soup, tables)
                         info_tmp = parse_header(header_text)
                         if info_tmp.get('surface') == '障害':
                             print(f'  R{r:02d}: 障害レース → スキップ')
@@ -839,12 +842,40 @@ def fetch_races_on_date(sess, target_date, hist_db_path):
     return all_races, failures
 
 
+def _race_header_text(soup, tables):
+    """出馬表ページからレース見出しの文字列を取る。
+
+    🔴 2026-12-12: JRA が出馬表のページ構成を変え、**レース見出しがテーブルの
+       外（`div.race_header`）に移った**。それまで見ていた `tables[0]` は
+       馬の表そのものなので、`parse_header` が前走欄の日付・競馬場を拾い、
+       `surface='不明'` になって全レースが落ちた（当日 34/34 件が取得失敗）。
+
+       実機の見出し（2026-12-12 中山1R）:
+         '2026年12月12日（土曜） 5回中山3日 発走時刻： 9時55分 2歳未勝利 …
+          コース： 1,200 メートル （ダート・右） 本賞金 …'
+       これを `parse_header` に渡すと date=2026-12-12 / racecourse=中山 /
+       distance=1200 / surface=ダート / direction=右 / start_time=09:55 が
+       そのまま取れる。**`parse_header` 自体は直す必要が無かった。**
+
+    ⚠ ログの「日付不一致 got=2026-11-30」は各馬の**前走の日付**を拾ったもので、
+       suffix 走査の失敗ではなかった（2026-12-12 に一度そう誤診した）。
+    ⚠ 旧レイアウト（見出しが `tables[0]` に入っている）でも動くよう、
+       `.race_header` が無いときは従来どおり `tables[0]` に落とす。
+    """
+    rh = soup.select_one('.race_header')
+    if rh is not None:
+        text = rh.get_text(' ', strip=True)
+        if text:
+            return text
+    return tables[0].get_text(' ', strip=True) if tables else ''
+
+
 def _parse_shutuba(soup, racecourse, race_num, date, place_code, hist_db_path):
     try:
         tables = soup.find_all('table')
         if not tables:
             return None
-        header_text = tables[0].get_text(' ', strip=True)
+        header_text = _race_header_text(soup, tables)
         info = parse_header(header_text)
         if info.get('surface') in ('障害', '不明'):
             return None
