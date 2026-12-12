@@ -31,15 +31,17 @@ def _setup(monkeypatch, ok_suffix_by_race, half_range=None, budget=None):
     if budget is not None:
         monkeypatch.setattr(js, 'SUFFIX_SCAN_BUDGET_DEFAULT', budget)
 
-    class _Tbl:
-        def get_text(self, *a, **k): return 'ヘッダ'
+    # 🔴 North Star #6: 本番と同じ型で書く。ここを「find_all だけ持つ代用品」に
+    #    していたため、本番が soup.select_one を使い始めた 2026-12-12 の修正で
+    #    テストだけ例外になった。実物の BeautifulSoup を渡す。
+    from bs4 import BeautifulSoup as _BS
 
-    class _Soup:                       # 本番と同じく find_all('table') が使える形にする
-        def find_all(self, _): return [_Tbl()]
+    def _soup():
+        return _BS('<html><body><table>ヘッダ</table></body></html>', 'lxml')
 
     def fake_fetch(sess, base, r, date_str, sx):
         asked.append((r, sx))
-        return (None, _Soup()) if ok_suffix_by_race.get(r) == sx else (None, None)
+        return (None, _soup()) if ok_suffix_by_race.get(r) == sx else (None, None)
 
     monkeypatch.setattr(js, '_try_fetch_shutuba', fake_fetch)
     monkeypatch.setattr(js, '_parse_shutuba',
