@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'hk.html'
       - 'data/latest.json'
       - 'data/stats.json'
       - 'data/workflow_status.json'
@@ -35,6 +36,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html _site/
+          cp hk.html _site/
           cp .nojekyll _site/
           mkdir -p _site/data
           for f in latest.json stats.json workflow_status.json note_schema.json course_profiles.json note_blocks.json; do
