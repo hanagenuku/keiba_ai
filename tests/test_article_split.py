@@ -284,10 +284,24 @@ class TestEndToEnd:
                 if (r.get('horses') or []) and scope.article_kind(r, day)[0] == scope.FREE}
         got = {h[3:].split('　')[0] for h in self._headings(md)}
         assert got == want
-        per_venue = {}
-        for k in got:
-            per_venue.setdefault(k[:2], []).append(k)
-        assert all(len(v) <= 1 + scope.FREE_FLAT_PER_VENUE for v in per_venue.values())
+        # 🔴 2026-12-13: ここは 11-21〜27 の規則（各場で 11R＋平場2本）の名残で
+        #    `len(v) <= 1 + FREE_FLAT_PER_VENUE` を会場ごとに課していた。
+        #    11-25 の改正で推奨は**全会場を通した上位「2×会場数」本**になったので、
+        #    1つの会場がその枠をいくつ取っても良い。12-13 に阪神が推奨4本＋G1で
+        #    5本になり、初めてこの古い不変条件に当たって落ちた
+        #    （記事・article_kind は正しく、落ちたのはこの assert だけ）。
+        #    いま課すべきなのは会場ごとではなく**全体**の上限。
+        #    ⚠ ③「9〜11Rで推奨」の理由文にも「推奨（レース信頼度」が入るので、
+        #       ①だけを拾うために「の上位N位」で終わる形に限定する。
+        import re as _re
+        n_venues = len({k[:2] for k in got})
+        top_re = _re.compile(r'^推奨（レース信頼度\d+）の上位\d+位$')
+        n_rec = sum(1 for r in real
+                    if (r.get('horses') or [])
+                    and top_re.match(scope.article_kind(r, day)[1] or ''))
+        assert n_rec <= scope.FREE_TOP_PER_VENUE * n_venues, (
+            f'推奨枠を超えた: {n_rec} > {scope.FREE_TOP_PER_VENUE}×{n_venues}'
+        )
 
     def test_paid_and_free_do_not_overlap(self):
         paid = set(self._headings(self._run()))
