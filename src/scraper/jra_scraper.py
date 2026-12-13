@@ -1846,7 +1846,12 @@ def fetch_results(sess, target_date, calendar=None, hist_db_path=None,
                 # それ以外は取りこぼしなので区別できるようにする。
                 try:
                     tbls = soup.find_all('table')
-                    head = tbls[0].get_text(' ', strip=True) if tbls else ''
+                    # 🔴 2026-12-13: ここだけ `tbls[0]`（＝馬の表）を読んでおり、
+                    #    PR #426/#427 で直した `div.race_header` への移動に追従して
+                    #    いなかった。そのため障害レースが毎回「結果parse失敗」として
+                    #    記録され、本物の suffix 走査の取りこぼしと見分けがつかなく
+                    #    なっていた（12-13 の中山R04 で発生）。
+                    head = _race_header_text(soup, tbls)
                     if '障害' in head:
                         print(f'  R{r:02d}: 障害レース → スキップ')
                     else:
