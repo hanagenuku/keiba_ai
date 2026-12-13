@@ -170,3 +170,57 @@ def test_parse_result_soup_uses_the_shared_header_source():
     src = inspect.getsource(jra_scraper.parse_result_soup)
     assert '_race_header_text(soup, tables)' in src
     assert "tables[0].get_text(' ', strip=True)" not in src
+
+
+# ── 6. 障害レースの判定も同じ欠陥が残っていた（2026-12-13 夜）─────────
+#
+# 🔴 #426/#427 で出馬表側・結果側の見出しは `.race_header` に直したが、
+#    「parse に失敗したのは障害レースだからか、それとも取りこぼしか」を
+#    切り分ける分岐だけ `tbls[0]`（＝着順表）を読んだままだった。
+#    12-13 の中山R04（障害3歳以上未勝利）が毎回
+#      「R04: 結果parse失敗 (着順なし or 例外) suffix=21」
+#    と記録され、既知の suffix 走査欠陥（実在するレースが落ちる）と
+#    見分けがつかなくなっていた。データ自体は正しく 35/35 取れていた。
+
+# 実機（2026-12-13 中山4R・結果ページ）の `.race_header`。
+REAL_JUMP_HEADER = (
+    '2026年12月13日（日曜） 5回中山4日 発走時刻： 11時20分 天候 曇 芝 良 ダート 稍重 '
+    '障害3歳以上未勝利 3歳以上 未勝利 ［指定］ 別定 コース： 2,880 メートル '
+    '（障害・芝→ダート） 本賞金 （万円） 1着 780 2着 310 3着 200 4着 117 5着 78 '
+    '更新 出馬表 オッズ 印刷用ページ レース結果の見方'
+)
+# 同じページの `tables[0]`（＝着順表）。「障害」の字がどこにも無い。
+REAL_JUMP_TABLE = (
+    'レース結果 4レース 着順 枠 馬 番 馬名 性齢 負担 重量 騎手名 タイム 着差 '
+    'コーナー 通過順位 推定上り 馬体重 （増減） 調教師名 単勝 人気'
+)
+
+
+def test_the_jump_race_header_says_jump():
+    soup = _page(f'<div class="race_header">{REAL_JUMP_HEADER}</div>',
+                 REAL_JUMP_TABLE)
+    head = _race_header_text(soup, soup.find_all('table'))
+    assert '障害' in head
+    assert parse_header(head)['surface'] == '障害'
+
+
+def test_the_result_table_alone_never_says_jump():
+    """事故の再現。着順表には「障害」が無いので全部「結果parse失敗」になった。"""
+    assert '障害' not in REAL_JUMP_TABLE
+
+
+def test_the_jump_skip_branch_uses_the_shared_header_source():
+    """🔴 障害判定も `_race_header_text` を通ること。"""
+    import inspect
+    from src.scraper import jra_scraper
+    src = inspect.getsource(jra_scraper)
+    # 「障害レース → スキップ」は出馬表側（_parse_shutuba の診断ログ）にもある。
+    # ここで固定したいのは**結果側**の分岐なので最後の出現を見る。
+    i = src.rindex('障害レース → スキップ')
+    window = src[max(0, i - 900):i]
+    assert '_race_header_text(soup, tbls)' in window, (
+        '障害判定が他の経路と違う見出しの取り方をしている'
+    )
+    assert "tbls[0].get_text(' ', strip=True)" not in window, (
+        '着順表から障害を判定しようとしている（12-13 の中山R04 で誤記録した形）'
+    )
