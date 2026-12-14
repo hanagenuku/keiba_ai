@@ -100,7 +100,7 @@ jobs:
               ls "$STAGE"/*.jsonl >/dev/null 2>&1 || continue
               for i in 1 2 3; do
                 git fetch -q origin main && git reset -q --hard origin/main
-                mkdir -p data/odds_ts && cp "$STAGE"/*.jsonl data/odds_ts/
+                mkdir -p data/odds_ts && bash scripts/merge_stage_odds.sh "$STAGE" data/odds_ts
                 git add data/odds_ts/ || true
                 git diff --cached --quiet && break
                 git commit -q -m "data: オッズ時系列を収集 (中間 $(date -u +%H:%M))"
@@ -127,7 +127,7 @@ jobs:
           git config user.name "keiba_ai bot"
           for i in 1 2 3 4 5; do
             git fetch origin main && git reset --hard origin/main
-            mkdir -p data/odds_ts && cp "$STAGE"/*.jsonl data/odds_ts/
+            mkdir -p data/odds_ts && bash scripts/merge_stage_odds.sh "$STAGE" data/odds_ts
             git add data/odds_ts/ || true
             if git diff --cached --quiet; then echo "差分なし"; exit 0; fi
             git commit -m "data: オッズ時系列を収集 ($(date -u +%Y-%m-%d))"
