@@ -99,16 +99,30 @@ def _bet_stats(rows, divs, label, bet_type, n):
         'na':        n_na,
         'top_pay':   int(pays[0]) if pays else None,
         '_pay':      sum(pays),
+        '_pays':     pays,
     }
 
 
 def _group(rows, divs, label):
-    """1グループぶん（券種別＋全券種の累計）。"""
+    """1グループぶん（券種別＋全券種の累計）。
+
+    🔴 2026-12-16: 全券種の行にも `roi_cut1` / `roi_cut3` を付けた。
+       それまで総合行だけ素の回収率しか無く、画面は「—」を出していた。
+       会場別（推奨レース × 競馬場）はこの総合行しか使わないので、
+       函館 273.5% のようなセルに高配当を抜いた値を並べられなかった。
+    """
     bets = [_bet_stats(rows, divs, lb, bt, n) for lb, bt, n in SHADOW_BETS]
     tot_n = sum(b['races'] for b in bets)
     tot_h = sum(b['hit'] for b in bets)
     # 累計の回収率は「全券種を1点ずつ買った」合計。各券種の払戻合計を足し上げる
     tot_pay = sum(b.pop('_pay') for b in bets)
+    all_pays = sorted((x for b in bets for x in b.pop('_pays')), reverse=True)
+
+    def _tot_roi(cut):
+        if not tot_n:
+            return None
+        return round(sum(all_pays[cut:]) / (tot_n * 100) * 100, 1)
+
     return {
         'label': label,
         'races': len(rows),
@@ -118,7 +132,9 @@ def _group(rows, divs, label):
             'races':    tot_n,
             'hit':      tot_h,
             'hit_rate': round(tot_h / tot_n * 100, 1) if tot_n else None,
-            'roi':      round(tot_pay / (tot_n * 100) * 100, 1) if tot_n else None,
+            'roi':      _tot_roi(0),
+            'roi_cut1': _tot_roi(1),
+            'roi_cut3': _tot_roi(3),
         },
     }
 
@@ -566,6 +582,167 @@ def calc_scope_accuracy(conn):
         'latest_day':  latest_day,
         'daily':       daily,
         'recent':      recent,
+    }
+
+
+def _top_pays(rows, divs):
+    """券種ごとに「その集合でいちばん高かった的中」を1件返す（2026-12-16）。
+
+    `_bet_stats` の `top_pay` は金額だけなので、どのレースだったかが分からない。
+    ここでは金額とレースを一緒に返す。同額なら会場名・レース番号の順で先に出る方。
+    """
+    out = []
+    for lb, bt, n in SHADOW_BETS:
+        best = None
+        for r in rows:
+            table = divs.get(r['race_id'], {}).get(bt)
+            key = _combo_key(r, n)
+            if key is None or not table or key not in table:
+                continue
+            pay = int(float(table[key] or 0))
+            cand = {'type': lb, 'pay': pay, 'venue': r['racecourse'],
+                    'num': r['race_num'], 'combo': key,
+                    'horse': r['rl1_name'], 'race_id': r['race_id']}
+            if best is None or pay > best['pay']:
+                best = cand
+        out.append(best or {'type': lb, 'pay': None})
+    return out
+
+
+def _venue_groups(rows, divs, is_rec=None):
+    """競馬場ごとに1グループ。本数の多い順。"""
+    venues = defaultdict(list)
+    for r in rows:
+        venues[r['racecourse'] or '不明'].append(r)
+    out = []
+    for venue, rs in sorted(venues.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        g = _group(rs, divs, venue)
+        g['venue'] = venue
+        if is_rec is not None:
+            g['rec_races'] = sum(1 for r in rs if is_rec(r))
+        out.append(g)
+    return out
+
+
+def calc_scoreboard(conn):
+    """成績ページの見出しを4区分にまとめる（2026-12-16 ユーザー指示）。
+
+    ユーザー依頼: 別チャットで作っている地方競馬のアプリと同じ並びにする。
+        ① 推奨レースの本日の結果と累計（各券種別に回収率・的中率）
+        ② 推奨レースの本日の結果と累計（各競馬場）
+        ③ 記事レースの本日の結果と累計（各券種別に回収率・的中率）
+        ④ 本日の的中馬券の最高払戻（各券種別）
+
+    🔴 **基準は `scope_accuracy` と同じ「AI上位の馬を各券種1点ずつ買った参考値」。**
+       実際に出した買い目（アプリの軸1頭ベース／記事の2コース）ではない。
+       2026-11-24 に博士が「今まで、推奨買い目の的中率と思って見てたよ」と
+       言った取り違えを繰り返さないよう、`basis` に明記して画面にも出す。
+       実際の買い目の実績は `shown_bets`（別カード）が持っている。
+       推奨レースのうち記事に載らなかったぶんには買い目自体が無いので、
+       ①② は原理的にこの参考値でしか出せない。
+
+    🔴 範囲の判定は `src/product/scope.py` をそのまま呼ぶ。
+       - 推奨 = `conf >= scope.FLAT_MIN_CONF`（=66・商品側の固定値）
+       - 記事 = `scope.article_ids_for_day`（**日付で規則が切り替わる**）
+       ここで `day_selection` を直に呼ばない（過去の開催日を今日の規則で
+       塗り替えると「この日はどのレースを出したか」が嘘になる・2026-11-24）。
+
+    🔴 回収率は素の値だけを出さない。`_group` が `roi_cut1`/`roi_cut3` を
+       一緒に返すので画面もそれを並べる。100%を超えるセルは例外なく
+       高配当1〜2本で作られている、というのがこのプロジェクトの繰り返しの実測。
+
+    🔴 払戻をまだ1件も引けていない日は「全部ハズレ」ではなく**結果待ち**。
+       `settled` で区別し、画面はそのとき数字を出さない。
+    """
+    try:
+        from src.product import scope
+    except Exception as e:
+        print(f'⚠ scoreboard スキップ（src/product/scope.py を読めない）: {e}')
+        return None
+
+    rows = conn.execute(
+        '''SELECT date, race_id, racecourse, race_num, race_class,
+                  rl1_num, rl1_name, rl2_num, rl3_num,
+                  winner_num, second_num, third_num
+           FROM shadow_bets ORDER BY date'''
+    ).fetchall()
+    if not rows:
+        return None
+
+    confs = _axis_conf_map(conn)
+    divs = _dividend_map(conn)
+
+    usable = [r for r in rows
+              if r['rl1_num'] is not None and r['race_id'] in confs]
+    if not usable:
+        return None
+
+    from src.utils.db import load_race_grades
+    grades = load_race_grades(conn)
+    by_day = defaultdict(list)
+    for r in usable:
+        by_day[r['date']].append({'race_id': r['race_id'], 'r': r['race_num'],
+                                  'conf': confs[r['race_id']],
+                                  '_venue': r['racecourse'] or '不明',
+                                  'grade': grades.get(r['race_id'], '')})
+    article_ids = set()
+    for d, rs in by_day.items():
+        article_ids |= scope.article_ids_for_day(d, rs)
+
+    def _is_rec(r):
+        return confs[r['race_id']] >= scope.FLAT_MIN_CONF
+
+    def _is_article(r):
+        return r['race_id'] in article_ids
+
+    day_dates = sorted({r['date'] for r in usable if r['date']})
+    today = day_dates[-1] if day_dates else None
+    today_rows = [r for r in usable if r['date'] == today]
+
+    rec_all = [r for r in usable if _is_rec(r)]
+    rec_today = [r for r in today_rows if _is_rec(r)]
+    art_all = [r for r in usable if _is_article(r)]
+    art_today = [r for r in today_rows if _is_article(r)]
+
+    def _settled(rs):
+        return any(divs.get(r['race_id']) for r in rs)
+
+    return {
+        'basis': ('AI上位の馬を各券種1点ずつ買った場合の参考値。'
+                  '実際に出した買い目の実績ではありません'),
+        'conf_strong': scope.FLAT_MIN_CONF,
+        'bet_types': [lb for lb, _, _ in SHADOW_BETS],
+        'period': {'from': day_dates[0] if day_dates else None, 'to': today},
+        'days': len(day_dates),
+        'today': {
+            'date': today,
+            'settled': _settled(today_rows),
+            'races': len(today_rows),
+            'rec_races': len(rec_today),
+            'article_races': len(art_today),
+            'venues': sorted({r['racecourse'] or '不明' for r in today_rows}),
+        },
+        # ① 推奨レース × 券種
+        'rec_by_bet': {
+            'today': _group(rec_today, divs, '本日'),
+            'cum':   _group(rec_all, divs, '累計'),
+        },
+        # ② 推奨レース × 競馬場
+        'rec_by_venue': {
+            'today': _venue_groups(rec_today, divs),
+            'cum':   _venue_groups(rec_all, divs),
+        },
+        # ③ 記事レース × 券種
+        'article_by_bet': {
+            'today': _group(art_today, divs, '本日'),
+            'cum':   _group(art_all, divs, '累計'),
+        },
+        # ④ 本日の的中の最高払戻（券種別）。推奨・記事それぞれ
+        'today_top_pay': {
+            'rec':     _top_pays(rec_today, divs),
+            'article': _top_pays(art_today, divs),
+            'all':     _top_pays(today_rows, divs),
+        },
     }
 
 
@@ -1277,6 +1454,14 @@ def generate_stats(base_dir=None):
             stats['shown_bets'] = sb
     except Exception as e:
         print(f'⚠ shown_bets 生成失敗（表示のみ・他の集計は続行）: {e}')
+
+    # ── 成績ページの見出し4区分（2026-12-16 ユーザー指示）───────────────────
+    try:
+        board = calc_scoreboard(conn)
+        if board:
+            stats['scoreboard'] = board
+    except Exception as e:
+        print(f'⚠ scoreboard 生成失敗（表示のみ・他の集計は続行）: {e}')
 
     # ── AI vs 市場 乖離分析 ──────────────────────────────────────────────
     # 🔴 **stats.json には出さない**（＝画面に出さない）。
