@@ -178,7 +178,26 @@ def test_preregistered_constants():
     assert (EV.MIN_POINTS, EV.MIN_BUYABLE) == (50, 50)
     assert EV.MAX_NEEDED_ROI == 150.0
     assert EV.BET_TYPES == ('umaren', 'wide', 'umatan')
-    assert set(EV.ARMS.values()) == {15.0, 3.0}
+    assert set(EV.ARMS.values()) == {15.0, 7.0, 3.0}
+
+
+def test_each_board_goes_to_one_arm():
+    """🔴 7分前を足した（12-14）。±6分の窓だと7分前の盤が A・B にも入る。"""
+    assert EV.nearest_arm(14.5) == 15.0
+    assert EV.nearest_arm(11.5) == 15.0
+    assert EV.nearest_arm(10.5) == 7.0
+    assert EV.nearest_arm(6.8) == 7.0
+    assert EV.nearest_arm(5.5) == 7.0
+    assert EV.nearest_arm(4.5) == 3.0
+    assert EV.nearest_arm(1.7) == 3.0
+
+
+def test_collector_takes_the_same_three_points():
+    import importlib.util, os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        'scripts', 'collect_odds.py')
+    src = open(path, encoding='utf-8').read()
+    assert 'POOL_TARGETS_MIN = (15.0, 7.0, 3.0)' in src
     assert EV.K_GRID == {'umaren': [1.35, 1.5, 1.75, 2.0],
                          'wide': [1.35, 1.5, 1.75, 2.0],
                          'umatan': [1.40, 1.5, 1.75, 2.0]}

@@ -25,7 +25,10 @@ K_GRID = {
     'umatan': [1.40, 1.5, 1.75, 2.0],     # 線 1.333
 }
 BET_TYPES = ('umaren', 'wide', 'umatan')
-ARMS = {'A 15分前': 15.0, 'B 3分前': 3.0}
+ARMS = {'A 15分前': 15.0, 'C 7分前': 7.0, 'B 3分前': 3.0}
+# 🔴 C は 2026-12-14 に追加（博士の決定・アラートを7分前に出すため）。
+#    盤は mtp が**最も近い** arm に1つだけ割り当てる（±6分の窓だと7分前の盤が
+#    A・B にも二重に入る）。境目は 11分 / 5分。
 
 BOOT, SHUFFLE, INJECT = 10_000, 200, 0.50
 MIN_CONFIRM_RACES = 300
@@ -37,6 +40,11 @@ TAN_MATCH_SEC = 120
 SEED = 20261210
 
 rng = np.random.default_rng(SEED)
+
+
+def nearest_arm(mtp):
+    """盤の mtp に最も近い arm の目標分を返す（1つの盤は1つの arm にだけ入る）。"""
+    return min(ARMS.values(), key=lambda t: (abs(mtp - t), t))
 
 
 def _secs(a, b):
@@ -211,7 +219,7 @@ def main():
     for bt in BET_TYPES:
         for arm, target in ARMS.items():
             sub = [r for r in rows if r['bt'] == bt and r['mtp'] is not None
-                   and r['mtp'] <= target + 6.0 and r['mtp'] > target - 6.0]
+                   and nearest_arm(r['mtp']) == target and abs(r['mtp'] - target) <= 6.0]
             dates = sorted({r['date'] for r in sub})
             if len(sub) < 2 * MIN_CONFIRM_RACES:
                 print(f'\n■ {bt} / {arm}: レース {len(sub)} '
@@ -325,9 +333,11 @@ def main():
               f'CI[{lo:7.2f},{hi:7.2f}]  {s}')
     for bt in BET_TYPES:
         v = [x for x in verdicts if x[0] == bt]
-        if len(v) == 2 and all(x[6] for x in v):
-            print(f'\n🟢 {bt}: 両 arm 合格。🔴 ただし採用はしない'
-                  '（複勝で不採用なので2経路一致ではない・3つ目の確認が要る）')
+        c_ok = any(x[1].startswith('C') and x[6] for x in v)
+        ab_ok = any(x[1][0] in 'AB' and x[6] for x in v)
+        if c_ok and ab_ok:
+            print(f'\n🟢 {bt}: C 7分前 合格 ＋ A/B のどちらかも合格（アラートの候補）。'
+                  '🔴 ただし採用はしない（複勝で不採用なので2経路一致ではない・3つ目の確認が要る）')
         elif v:
             print(f'\n🔴 {bt}: 不採用（合格 {sum(1 for x in v if x[6])} / {len(v)} arm）')
 

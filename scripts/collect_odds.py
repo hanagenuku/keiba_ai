@@ -58,13 +58,17 @@ MAX_REQUESTS_DEFAULT = 4000
 #
 # 単複は「発走前しか存在しない最終オッズ」なので細かく取る（1レース約29回）。
 # 他券種は Step 4 の測定に「締切前の1つの盤」があれば足りるので、
-# **1レースにつき2回だけ**にする。負荷を5倍にしない。
+# **1レースにつき3回だけ**にする。負荷を5倍にしない。
 #
-#   2回 × 4券種 × 19レース ≒ 152 リクエスト/日（単複の 280〜561 に対して）
+#   3回 × 4券種 × 36レース ＋ 入口36 ≒ 468 リクエスト/日（上限 POOL_MAX_REQUESTS 未満）
+#
+# 🔴 7分前は 2026-12-14 に博士の決定で追加した。割安な組のアラートを
+#    「発走7分前」に出す（締切は発走2分前なので買う時間が約5分残る）ため、
+#    判定も**実際に使う時点の盤で**行う（North Star #10）。xpool/CRITERIA_XPOOL.md §0-2。
 #
 # 取る時点は mtp がこの値を**初めて下回った**とき（周回は120秒なので
 # 実際の mtp はこれより少し小さい値になる）。
-POOL_TARGETS_MIN = (15.0, 3.0)
+POOL_TARGETS_MIN = (15.0, 7.0, 3.0)
 POOL_BET_TYPES = ('umaren', 'wide', 'umatan', 'sanrenpuku')
 POOL_MAX_REQUESTS = 600
 # 発走の何分前から poll を始めるか / 何分前で打ち切るか（締切は発走1〜2分前）
@@ -261,7 +265,7 @@ def collect(base_dir, date_str=None, max_minutes=330,
             else:
                 total_saved += _append(_ts_path(base_dir, date_str, out_dir), 'odds', rows)
 
-            # ── 他券種の盤（1レース2回だけ・予算つき）────────────────
+            # ── 他券種の盤（1レース3回だけ・予算つき）────────────────
             if pools and not dry_run and pool_req < pool_max_requests:
                 hit = next((t for t in POOL_TARGETS_MIN
                             if mtp <= t and t not in pool_done.get(rid, ())), None)
