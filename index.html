@@ -2870,6 +2870,145 @@ function renderStats(S) {
   //    見つかったので使っていない（複勝の2着まで・三連複の払戻欠損・ワイド欠落）。
   // 🔴 回収率は必ず「3本抜き」と並べて出す。100%超のセルは例外なく
   //    高配当1〜2本で出来ている、というのがこれまでの実測。
+  // ── 成績まとめ（4区分）2026-12-16 ユーザー指示 ──────────────────────
+  // 地方競馬アプリと同じ並びにする:
+  //   ① 推奨レース × 券種（本日／累計）  ② 推奨レース × 競馬場（本日／累計）
+  //   ③ 記事レース × 券種（本日／累計）  ④ 本日の的中の最高払戻（券種別）
+  //
+  // 🔴 基準は「AI上位の馬を各券種1点ずつ買った参考値」。実際に出した買い目では
+  //    ない（それは下の「実際に出した買い目の実績」）。2026-11-24 に博士が
+  //    「今まで、推奨買い目の的中率と思って見てたよ」と言った取り違えを
+  //    繰り返さないよう、カードの先頭に必ず書く。
+  // 🔴 回収率は素の値の隣に必ず「3本抜き」を並べる。100%超のセルは例外なく
+  //    高配当1〜2本で出来ている（累計の三連複 156.1% → 3本抜き 53.6% など）。
+  const bd = S.scoreboard || null;
+  if (bd && bd.today) {
+    const _bp = v => (v == null ? '—' : v + '%');
+    // 🔴 的中が3本以下だと「3本抜き」は必ず 0% になる（抜いたら残らない）。
+    //    5〜7レースしかない当日の列でこれを数字で出すと「回収率0%」に読める。
+    //    情報が無いセルは数字を出さず「—」にする。
+    const _bcut = (v, hit) => (hit == null || hit <= 3 ? '<span style="color:var(--sub)">—</span>' : _bp(v));
+    const _byen = v => (v == null ? '—' : '¥' + Number(v).toLocaleString());
+    const _bymdw = d => {
+      if (!d) return '?';
+      const m = String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);
+      if (!m) return String(d);
+      const w = '日月火水木金土'[new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay()];
+      return `${m[1]}-${m[2]}-${m[3]}(${w})`;
+    };
+    const td = bd.today;
+
+    // 券種テーブル（本日・累計で同じ形）
+    const _bBet = g => {
+      if (!g || !g.races) return '<div style="color:var(--sub);font-size:11px">対象レースなし</div>';
+      let t = '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">';
+      t += '<tr style="color:var(--sub)"><th style="text-align:left;padding:2px 4px">券種</th>'
+         + '<th style="padding:2px 4px">的中</th><th style="padding:2px 4px">的中率</th>'
+         + '<th style="padding:2px 4px">回収率</th><th style="padding:2px 4px">3本抜き</th></tr>';
+      for (const b of (g.bets || [])) {
+        t += `<tr><td style="padding:3px 4px">${b.type}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${b.hit}/${b.races}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${_bp(b.hit_rate)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(b.roi)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(b.roi_cut3, b.hit)}</td></tr>`;
+      }
+      const t2 = g.total || {};
+      t += '<tr style="border-top:1px solid #e5e0d6;font-weight:700">'
+         + `<td style="padding:3px 4px">全券種</td>`
+         + `<td style="padding:3px 4px;text-align:center">${t2.hit}/${t2.races}</td>`
+         + `<td style="padding:3px 4px;text-align:center">${_bp(t2.hit_rate)}</td>`
+         + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(t2.roi)}</td>`
+         + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(t2.roi_cut3, t2.hit)}</td></tr>`;
+      return t + '</table></div>';
+    };
+
+    // 競馬場テーブル
+    const _bVenue = list => {
+      if (!list || !list.length) return '<div style="color:var(--sub);font-size:11px">対象レースなし</div>';
+      let t = '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">';
+      t += '<tr style="color:var(--sub)"><th style="text-align:left;padding:2px 4px">競馬場</th>'
+         + '<th style="padding:2px 4px">レース</th><th style="padding:2px 4px">的中</th>'
+         + '<th style="padding:2px 4px">的中率</th><th style="padding:2px 4px">回収率</th>'
+         + '<th style="padding:2px 4px">3本抜き</th></tr>';
+      for (const g of list) {
+        const t2 = g.total || {};
+        t += `<tr><td style="padding:3px 4px">${g.venue}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${g.races}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${t2.hit}/${t2.races}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${_bp(t2.hit_rate)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(t2.roi)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(t2.roi_cut3, t2.hit)}</td></tr>`;
+      }
+      return t + '</table></div>';
+    };
+
+    // 最高払戻テーブル
+    const _bTop = list => {
+      if (!list || !list.length) return '';
+      let t = '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">';
+      t += '<tr style="color:var(--sub)"><th style="text-align:left;padding:2px 4px">券種</th>'
+         + '<th style="padding:2px 4px">最高払戻</th><th style="text-align:left;padding:2px 4px">レース</th></tr>';
+      for (const x of list) {
+        const where = x.pay == null ? '—'
+          : `${x.venue || ''}${x.num || ''}R <span style="color:var(--sub)">${x.combo || ''}</span>`;
+        t += `<tr><td style="padding:3px 4px">${x.type}</td>`
+           + `<td style="padding:3px 4px;text-align:center;font-weight:${x.pay == null ? 400 : 700}">`
+           + `${x.pay == null ? '<span style="color:var(--sub)">的中なし</span>' : _byen(x.pay)}</td>`
+           + `<td style="padding:3px 4px;font-size:10px">${where}</td></tr>`;
+      }
+      return t + '</table></div>';
+    };
+
+    const _sec = (n, title, body) =>
+      `<div style="margin-top:12px"><div style="font-size:12px;font-weight:700;margin-bottom:5px">`
+      + `${n} ${title}</div>${body}</div>`;
+    const _pair = (todayBody, cumBody) =>
+      `<div style="font-size:10px;color:var(--sub);margin:4px 0 2px">本日 ${_bymdw(td.date)}</div>${todayBody}`
+      + `<div style="font-size:10px;color:var(--sub);margin:8px 0 2px">累計 ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）</div>${cumBody}`;
+
+    h += '<div class="stat-card"><div class="stat-title">📊 成績まとめ</div>';
+    h += '<div style="font-size:11px;color:var(--sub);line-height:1.6;margin-bottom:4px">'
+       + `推奨＝レース信頼度${bd.conf_strong}以上のすべて ／ 記事＝その日の規則で記事に載せたレース<br>`
+       + '<b>⚠ AI上位の馬を各券種1点ずつ買った場合の参考値です。</b>アプリや記事に出した買い目の成績ではありません'
+       + '（それは下の「実際に出した買い目の実績」）<br>'
+       + '⚠ 回収率の隣の「3本抜き」は上位3本の配当を除いた値。100%超のセルは高配当1〜2本で出来ていることが多いので、'
+       + '素の回収率だけで判断しないでください'
+       + '</div>';
+
+    if (!td.settled) {
+      h += '<div style="font-size:11px;color:var(--sub);background:rgba(0,0,0,.04);border-radius:8px;padding:8px;margin-top:8px">'
+         + `⏳ ${_bymdw(td.date)} の払戻はまだ1件も取れていません（結果待ち）。本日の欄は夜の結果取得のあとに入ります</div>`;
+    }
+
+    h += _sec('①', `推奨レースの券種別（本日 ${td.rec_races}本）`,
+              _pair(td.settled ? _bBet(bd.rec_by_bet.today)
+                               : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
+                    _bBet(bd.rec_by_bet.cum)));
+    h += _sec('②', '推奨レースの競馬場別',
+              _pair(td.settled ? _bVenue(bd.rec_by_venue.today)
+                               : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
+                    _bVenue(bd.rec_by_venue.cum)));
+    h += _sec('③', `記事レースの券種別（本日 ${td.article_races}本）`,
+              _pair(td.settled ? _bBet(bd.article_by_bet.today)
+                               : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
+                    _bBet(bd.article_by_bet.cum)));
+
+    const tp = bd.today_top_pay || {};
+    let topBody = '';
+    if (!td.settled) {
+      topBody = '<div style="color:var(--sub);font-size:11px">結果待ち</div>';
+    } else {
+      topBody = '<div style="font-size:10px;color:var(--sub);margin:4px 0 2px">推奨レースのなかで</div>'
+              + _bTop(tp.rec)
+              + '<div style="font-size:10px;color:var(--sub);margin:8px 0 2px">記事レースのなかで</div>'
+              + _bTop(tp.article)
+              + '<details style="margin-top:8px"><summary style="font-size:10px;color:var(--sub);cursor:pointer">本日の全レースのなかで</summary>'
+              + _bTop(tp.all) + '</details>';
+    }
+    h += _sec('④', `本日の的中の最高払戻（${_bymdw(td.date)}）`, topBody);
+    h += '</div>';
+  }
+
   // ── 実際に出した買い目の実績（2026-11-24）──────────────────────────
   // 博士「今まで、推奨買い目の的中率と思って見てたよ」。下の「AI上位を1点ずつ」は
   // 参考値で、画面の軸1頭ベース買い目とも記事の2コースとも別物だった。
