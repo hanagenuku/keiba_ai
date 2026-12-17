@@ -2926,8 +2926,10 @@ function renderStats(S) {
     const _bVenue = list => {
       if (!list || !list.length) return '<div style="color:var(--sub);font-size:11px">対象レースなし</div>';
       let t = '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">';
+      // 🔴 「推奨」はレース数、「的中」の分母は全券種の評価数（≒レース×5）。
+      //    同じ列に見えるが別物なので見出しで書き分ける。
       t += '<tr style="color:var(--sub)"><th style="text-align:left;padding:2px 4px">競馬場</th>'
-         + '<th style="padding:2px 4px">レース</th><th style="padding:2px 4px">的中</th>'
+         + '<th style="padding:2px 4px">推奨</th><th style="padding:2px 4px">的中<br><span style="font-weight:400;font-size:9px">(全券種)</span></th>'
          + '<th style="padding:2px 4px">的中率</th><th style="padding:2px 4px">回収率</th>'
          + '<th style="padding:2px 4px">3本抜き</th></tr>';
       for (const g of list) {
@@ -2962,12 +2964,14 @@ function renderStats(S) {
     const _sec = (n, title, body) =>
       `<div style="margin-top:12px"><div style="font-size:12px;font-weight:700;margin-bottom:5px">`
       + `${n} ${title}</div>${body}</div>`;
+    // 期間はカードの冒頭に1回だけ出す。①②③で3回繰り返すと縦に長いわりに読めない
     const _pair = (todayBody, cumBody) =>
       `<div style="font-size:10px;color:var(--sub);margin:4px 0 2px">本日 ${_bymdw(td.date)}</div>${todayBody}`
-      + `<div style="font-size:10px;color:var(--sub);margin:8px 0 2px">累計 ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）</div>${cumBody}`;
+      + '<div style="font-size:10px;color:var(--sub);margin:8px 0 2px">累計</div>' + cumBody;
 
     h += '<div class="stat-card"><div class="stat-title">📊 成績まとめ</div>';
     h += '<div style="font-size:11px;color:var(--sub);line-height:1.6;margin-bottom:4px">'
+       + `累計の期間は ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）<br>`
        + `推奨＝レース信頼度${bd.conf_strong}以上のすべて ／ 記事＝その日の規則で記事に載せたレース<br>`
        + '<b>⚠ AI上位の馬を各券種1点ずつ買った場合の参考値です。</b>アプリや記事に出した買い目の成績ではありません'
        + '（それは下の「実際に出した買い目の実績」）<br>'
@@ -2998,11 +3002,20 @@ function renderStats(S) {
     if (!td.settled) {
       topBody = '<div style="color:var(--sub);font-size:11px">結果待ち</div>';
     } else {
-      topBody = '<div style="font-size:10px;color:var(--sub);margin:4px 0 2px">推奨レースのなかで</div>'
-              + _bTop(tp.rec)
-              + '<div style="font-size:10px;color:var(--sub);margin:8px 0 2px">記事レースのなかで</div>'
-              + _bTop(tp.article)
-              + '<details style="margin-top:8px"><summary style="font-size:10px;color:var(--sub);cursor:pointer">本日の全レースのなかで</summary>'
+      // 推奨 ⊂ 記事 の日がほとんどで、2つの表が丸ごと同じになることが多い。
+      // 中身が一致する日は1つにまとめる（違う日だけ並べる）。
+      const _sig = l => JSON.stringify((l || []).map(x => [x.type, x.pay, x.race_id]));
+      const same = _sig(tp.rec) === _sig(tp.article);
+      if (same) {
+        topBody = '<div style="font-size:10px;color:var(--sub);margin:4px 0 2px">'
+                + '推奨レース・記事レースとも同じ</div>' + _bTop(tp.rec);
+      } else {
+        topBody = '<div style="font-size:10px;color:var(--sub);margin:4px 0 2px">推奨レースのなかで</div>'
+                + _bTop(tp.rec)
+                + '<div style="font-size:10px;color:var(--sub);margin:8px 0 2px">記事レースのなかで</div>'
+                + _bTop(tp.article);
+      }
+      topBody += '<details style="margin-top:8px"><summary style="font-size:10px;color:var(--sub);cursor:pointer">本日の全レースのなかで</summary>'
               + _bTop(tp.all) + '</details>';
     }
     h += _sec('④', `本日の的中の最高払戻（${_bymdw(td.date)}）`, topBody);
