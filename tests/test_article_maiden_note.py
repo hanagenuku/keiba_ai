@@ -153,3 +153,62 @@ def test_grade_index_text_does_not_assert_a_direction():
     assert 'S だから回収率が100%を超えるという根拠はありません' in out
     for banned in ('0.758', '0.566', '過信'):
         assert banned not in out, f'「{banned}」が S/A の注記に残っている'
+
+
+# ── conf を「確率」と呼ばない（2026-12-19 ユーザー決定・案②）──────────
+#
+# 🔴 12-07 の測定（`conf/RESULTS_CONF_SCALE.md`）:
+#    水準は実測とずれ、**向きが時期で逆転する**（学習期 +3.0pt の過信 /
+#    検証期 −7.2pt の過小）。固定的な較正では直せない。
+#    一方 順位（AUC）は正しく、単調変換では ◎・印・買い目・推奨の並びは
+#    **厳密に0件**しか変わらない。動くのは CONF_STRONG=66 に掛かる本数だけ。
+#
+# → 数字を動かす理由は無い。誤解の原因は「70 = 70%」と読めてしまう名乗り方。
+#   ユーザー決定: **数字はそのまま、呼び方だけ「指標」に改める。**
+import re as _re2
+
+
+def _conf_texts():
+    """読者の目に入る conf の説明文を集める。"""
+    from src.product import commentary, article
+    out = [commentary.AXIS_BASIS_CONF]
+    import inspect
+    out.append(inspect.getsource(article))
+    return out
+
+
+def test_conf_is_not_called_a_probability():
+    """🔴 「◎が3着以内に来る確率」という言い方を戻さない。"""
+    for t in _conf_texts():
+        assert '3着以内に来る確率' not in t, 'conf を確率と呼んでいる'
+        assert '3着内に来る確率' not in t
+
+
+def test_conf_is_described_as_an_index():
+    from src.product import commentary
+    t = commentary.AXIS_BASIS_CONF
+    assert '指標' in t, 'conf が何なのかを言っていない'
+    assert '確率ではありません' in t
+    assert '0〜99' in t, '値の範囲を言っていない'
+
+
+def test_conf_still_says_the_direction_of_the_error_changes():
+    """⚠ 12-07 の決定（向きを断定しない）を消さない。"""
+    from src.product import commentary
+    t = commentary.AXIS_BASIS_CONF
+    assert '向きが変わります' in t or '向きは時期によって変わります' in t
+
+
+def test_conf_keeps_the_one_thing_that_was_measured():
+    """順位（当てやすいレースの見分け）は実測で上回っている。ここは残す。"""
+    from src.product import commentary
+    t = commentary.AXIS_BASIS_CONF
+    assert '0.6041' in t and '0.5708' in t
+
+
+def test_the_article_explains_that_70_is_not_70_percent():
+    """読者がいちばん誤読する点を名指しで否定する。"""
+    import inspect
+    from src.product import article
+    src = inspect.getsource(article)
+    assert '70%当たる' in src, '「70 でも 70%当たるではない」を書いていない'
