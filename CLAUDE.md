@@ -120,6 +120,7 @@
 ### 未解決の欠陥（知ったうえで触る）
 
 - 出馬表・結果ページの CNAME suffix 走査が間欠的に失敗し、実在するレースが朝の記事や `history.db` から落ちる（2026-10-10〜12 に3開催日中2日）。「欠番」と誤記録する点は直した（今は「suffix走査で発見できず」と記録）が、**走査の失敗そのものは直っていない**。朝に落ちた分は 11:30 の追い更新で戻ることが多い。
+- 🟢 **suffix は日付ごとにキャッシュする**（12-19・`src/scraper/suffix_cache.py`・`data/jra_suffix_cache.json`）。同じ日なら不変（同日3回の実行で 中山48/阪神26/中京61 が一致）。🔴 使う前に必ず1リクエストで検証（`parse_header` で日付一致まで見る）し、外れたら総当たりに落ちる。⚠ **走査そのものの遅さは残っている**（12-19 実測で中京の発見に2時間23分・`collect-odds` 2本目は出馬表だけで82分かかり座標が 23/35 に落ちた）。キャッシュが外れた日は従来どおり最大256リクエスト。原因（応答の遅さか探索順か）は未調査。
 - 🔴 **本番の `rl_rank` と `conf` は残差モデルの出力から再現できない。** 本番は `engine.calc_all` の `total`（モデル×(1−RELATIVE_WEIGHT)＋`f_relative_score`×RELATIVE_WEIGHT）→ `softmax(3.5)` → `rl_rank`／Harville → `conf`。margin 順や生確率で代用すると**別の量**になる。🔑 **`conf` は `race_predictions.fuku_prob`（`rl_rank=1` の行）から復元する**（`generate_stats._axis_conf_map`・`latest.json` と34/34一致）。`win_prob` から Harville で組み直すと別の量になり、11-25・12-06 がそれで測定不能になった。⚠ 復元できるのはその日の**最後の refresh 時点**の値。
 - 🔴 **学習と本番の推論でキーが違う**: 馬番は学習 `horse_num`／本番 `num`・`post_position`、レースIDは `race_id`／`id`、日付は `YYYY-MM-DD`／`YYYYMMDD`。片方だけ読むコードは本番でだけ黙って既定値に落ちる（2026-11-13 に `f_post`・`f_sex`・web 指数の3経路で発見して修正。馬番は `web_signals.horse_number()`、レースIDは `race_key()` を使う・`tests/test_inference_key_parity.py`）。
 - 特徴量の作り方を直したら `retrain-production.yml` でモデル一式（☆含む）を作り直す（2026-11-18 にスピード指数の馬場差キャッシュを直したときの手順）。
@@ -130,6 +131,7 @@
 - base_margin の情報の成熟度が学習時（確定人気）と推論時（朝オッズ）で違う。較正（`calibrate_xgb.py`）も確定人気で当てている。直す案は2026-10-19 に測って不採用（改善幅が基準未達）。
 - 🟢 **`conf` のずれの向きを断定しない**（12-07 に文面を直した）。2026-08-20 の「0.65超は予測0.758に対し実測0.566＝過信」は**夏の窓の数字**で、12-07 の測定では期間で符号が逆転した（`>=70` は学習期 +23.3pt の過信 / 検証期 −7.6pt の過小）。`commentary.AXIS_BASIS_CONF`・`article.grade_index`・`tickets.grade` の3か所を「ずれるし向きは時期で変わる」に書き換え、`tests/test_article_maiden_note.py` が`0.758`/`0.566` の復活を禁じる。⚠ コメント・docstring では経緯として引用してよい。
 - 🔑 **`conf` の水準は実測とずれるが、固定的な較正では直せない**（12-07・符号が期で逆転: 学習期 +3.0pt / 検証期 −7.2pt・`conf/RESULTS_CONF_SCALE.md`）。**順位（AUC）は正しく、単調変換では ◎・印・買い目・推奨の並びは1つも変わらない**（厳密0件）。動くのは `CONF_STRONG=66` の本数だけ。残る案はローリング較正。
+- 🟢 **`conf` を「確率」と呼ばない**（2026-12-19 ユーザー決定・案②）。数字・閾値・買い目・推奨の本数は変えず、呼び方だけ改めた: 「◎の堅さをAIが0〜99で表した**指標**（大きいほど◎が3着以内に来やすい）。🔴 確率ではありません。70 でも『70%当たる』ではない」。`commentary.AXIS_BASIS_CONF`・`article.grade_index`・無料記事の見出し2箇所。残したのは「ずれの向きは時期で変わる」「判別力 0.6041 対 0.5708」の2点。⚠ アプリ（`index.html`）は元から確率と呼んでいない。`tests/test_article_maiden_note.py` が復活を禁じる。
 - `Booster.predict()` の既定（全木）に本番の精度が 0.008 AUC ぶん依存している。`engine.py` で本数を明示し `tests/test_predict_tree_count.py` で固定したが、`requirements.txt` は xgboost の版を固定していない。
 
 ---

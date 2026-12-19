@@ -269,14 +269,22 @@ def test_the_cache_dir_can_be_pointed_elsewhere(tmp_path, monkeypatch):
        次のテストがそれを検証しにいって1リクエスト増えて落ちた。
        `tests/conftest.py` が全テストを一時ディレクトリに向けている。
     """
+    repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    repo_file = os.path.join(repo, sc.REL_PATH)
+    # ⚠ 空のキャッシュはリポジトリに commit してある（初回から存在させるため）。
+    #   「無いこと」ではなく「**変わらないこと**」を見る。
+    before = open(repo_file, encoding='utf-8').read() if os.path.exists(repo_file) else None
+
     J.set_suffix_cache_dir(str(tmp_path))
     J.reset_suffix_cache(None)
     monkeypatch.setattr(J, '_scan_r01_shutuba', lambda *a, **k: (0x61, {}))
     assert J.find_r01_shutuba(BASE_D, DATE, _Sess('')) == 0x61
     assert (tmp_path / sc.REL_PATH).exists(), '指定した置き場に書かれていない'
-    repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    assert not os.path.exists(os.path.join(repo, sc.REL_PATH)), \
-        'リポジトリの data/ に書いてしまっている'
+    assert sc.get(sc.load(base_dir=str(tmp_path)),
+                  sc.KIND_SHUTUBA, BASE_D, DATE) == 0x61
+
+    after = open(repo_file, encoding='utf-8').read() if os.path.exists(repo_file) else None
+    assert after == before, 'リポジトリの data/ を書き換えてしまっている'
 
 
 def test_conftest_points_the_cache_away_from_the_repo():
