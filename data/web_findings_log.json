@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-13T18:46:59.196628+09:00",
+ "updated_at": "2026-12-19T09:10:10.548667+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -93088,6 +93088,6716 @@
     "fukusho_payout": null,
     "fukusho_sold": true
    }
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "horse",
+   "key": "9",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_01",
+   "venue": "中山",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26257/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_02",
+   "venue": "中山",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26258/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はフラット想定、前後は前〜展開次第。3〜4コーナーの表面が緩く加速しにくいため前有利の可能性。内ラチ沿いに少し、3〜4コーナーは内から広めの範囲にダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "horse",
+   "key": "6",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_03",
+   "venue": "中山",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26259/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_04",
+   "venue": "中山",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_04",
+   "venue": "中山",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_04",
+   "venue": "中山",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_04",
+   "venue": "中山",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_04",
+   "venue": "中山",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_04",
+   "venue": "中山",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26260/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はフラット想定、前後は前〜展開次第。3〜4コーナーの表面が緩く加速しにくいため前有利の可能性。内ラチ沿いに少し、3〜4コーナーは内から広めの範囲にダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_05",
+   "venue": "中山",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26261/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_06",
+   "venue": "中山",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はフラット想定、前後は前〜展開次第。3〜4コーナーの表面が緩く加速しにくいため前有利の可能性。内ラチ沿いに少し、3〜4コーナーは内から広めの範囲にダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_06",
+   "venue": "中山",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_06",
+   "venue": "中山",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_06",
+   "venue": "中山",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "16",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_06",
+   "venue": "中山",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_06",
+   "venue": "中山",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26262/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_07",
+   "venue": "中山",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26263/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "horse",
+   "key": "13",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_08",
+   "venue": "中山",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26264/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はフラット想定、前後は前〜展開次第。3〜4コーナーの表面が緩く加速しにくいため前有利の可能性。内ラチ沿いに少し、3〜4コーナーは内から広めの範囲にダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_09",
+   "venue": "中山",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26265/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_10",
+   "venue": "中山",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_10",
+   "venue": "中山",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_10",
+   "venue": "中山",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_10",
+   "venue": "中山",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_10",
+   "venue": "中山",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_10",
+   "venue": "中山",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26266/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はフラット想定、前後は前〜展開次第。3〜4コーナーの表面が緩く加速しにくいため前有利の可能性。内ラチ沿いに少し、3〜4コーナーは内から広めの範囲にダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "horse",
+   "key": "10",
+   "said": {
+    "note": "最終追い切りは美浦W",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "horse",
+   "key": "12",
+   "said": {
+    "note": "12/10 美浦W と 12/16 美浦W。記事は「1週前はラスト一杯だが5F63秒台をマーク」としている",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "horse",
+   "key": "16",
+   "said": {
+    "note": "12/10 栗東CW",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "horse",
+   "key": "5",
+   "said": {
+    "note": "ターコイズステークスのプレビュー記事が「狙いたいのは」として挙げている1頭。🔴 記事に ◎○▲ の印は無く、順位付けもされていない。記事は「追い切りからの最終評価は当日までに追記する」としている",
+    "direction": null,
+    "grade": null
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_11",
+   "venue": "中山",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19",
+    "https://www.yosounohone.com/entry/turquoise-s-2026"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26267/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定（キックバックが多ければ外枠有利の可能性）、直線はフラット想定、前後は前〜展開次第。今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work",
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "horse",
+   "key": "10",
+   "said": {
+    "note": "最終追い切りは美浦W",
+    "direction": null,
+    "grade": "★2"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "horse",
+   "key": "13",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "horse",
+   "key": "9",
+   "said": {
+    "note": "最終追い切りは美浦坂路",
+    "direction": null,
+    "grade": "★3"
+   },
+   "sources": [
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "hosts": [
+    "yosounohone.com"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "16",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000",
+    "https://www.yosounohone.com/entry/nakayama-2026-12-19"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26268/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_01",
+   "venue": "中京",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26269/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "16",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_02",
+   "venue": "中京",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26270/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_03",
+   "venue": "中京",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_03",
+   "venue": "中京",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_03",
+   "venue": "中京",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_03",
+   "venue": "中京",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_03",
+   "venue": "中京",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_03",
+   "venue": "中京",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26271/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し（今開催は馬場状態に関わらず差し有利になりやすい）。今週から A→B のコース替わり。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_04",
+   "venue": "中京",
+   "race_num": 4,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26272/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_05",
+   "venue": "中京",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_05",
+   "venue": "中京",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_05",
+   "venue": "中京",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_05",
+   "venue": "中京",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_05",
+   "venue": "中京",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_05",
+   "venue": "中京",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26273/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し（今開催は馬場状態に関わらず差し有利になりやすい）。今週から A→B のコース替わり。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "17@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "17",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "18@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "18",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_06",
+   "venue": "中京",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26274/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_07",
+   "venue": "中京",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26275/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し（今開催は馬場状態に関わらず差し有利になりやすい）。今週から A→B のコース替わり。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_08",
+   "venue": "中京",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26276/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し（今開催は馬場状態に関わらず差し有利になりやすい）。今週から A→B のコース替わり。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_09",
+   "venue": "中京",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26277/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "16",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_10",
+   "venue": "中京",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26278/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "重",
+    "expected": "やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜外想定、直線はやや内〜フラット想定、前後は前〜展開次第。道悪では今開催はバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_11",
+   "venue": "中京",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26279/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定、直線はやや内〜フラット想定、前後は展開次第〜差し（今開催は馬場状態に関わらず差し有利になりやすい）。今週から A→B のコース替わり。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_07_12",
+   "venue": "中京",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26280/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。今開催は馬場状態に関わらずバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_01",
+   "venue": "阪神",
+   "race_num": 1,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26281/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定（水分が早く抜ければ内枠有利の可能性）、直線はやや内〜フラット想定、前後は展開次第〜差し（外回りは差し有利の可能性）。外回り3〜4コーナーの内ラチ沿いに若干のダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_02",
+   "venue": "阪神",
+   "race_num": 2,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26282/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。今開催は馬場状態に関わらずバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_03",
+   "venue": "阪神",
+   "race_num": 3,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26283/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_05",
+   "venue": "阪神",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定（水分が早く抜ければ内枠有利の可能性）、直線はやや内〜フラット想定、前後は展開次第〜差し（外回りは差し有利の可能性）。外回り3〜4コーナーの内ラチ沿いに若干のダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_05",
+   "venue": "阪神",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_05",
+   "venue": "阪神",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_05",
+   "venue": "阪神",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_05",
+   "venue": "阪神",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_05",
+   "venue": "阪神",
+   "race_num": 5,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26285/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。今開催は馬場状態に関わらずバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_06",
+   "venue": "阪神",
+   "race_num": 6,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26286/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定（水分が早く抜ければ内枠有利の可能性）、直線はやや内〜フラット想定、前後は展開次第〜差し（外回りは差し有利の可能性）。外回り3〜4コーナーの内ラチ沿いに若干のダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "11@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "11",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_07",
+   "venue": "阪神",
+   "race_num": 7,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26287/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。今開催は馬場状態に関わらずバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_08",
+   "venue": "阪神",
+   "race_num": 8,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26288/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "ダート",
+   "said": {
+    "surface": "ダート",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠はフラット〜外想定、直線はフラット想定、前後は前〜展開次第。今開催は馬場状態に関わらずバイアスが出にくい傾向。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "8@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "8",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_09",
+   "venue": "阪神",
+   "race_num": 9,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26289/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定（水分が早く抜ければ内枠有利の可能性）、直線はやや内〜フラット想定、前後は展開次第〜差し（外回りは差し有利の可能性）。外回り3〜4コーナーの内ラチ沿いに若干のダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "1@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "1",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "5@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "5",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_10",
+   "venue": "阪神",
+   "race_num": 10,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "9@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "9",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26290/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定（水分が早く抜ければ内枠有利の可能性）、直線はやや内〜フラット想定、前後は展開次第〜差し（外回りは差し有利の可能性）。外回り3〜4コーナーの内ラチ沿いに若干のダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "10@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "10",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "12@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "12",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "15@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "15",
+   "said": {
+    "mark": "消",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "16@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "16",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "3@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "3",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_11",
+   "venue": "阪神",
+   "race_num": 11,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "7@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "7",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26291/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "going",
+   "key": "芝",
+   "said": {
+    "surface": "芝",
+    "state": "やや重",
+    "expected": "良〜やや重",
+    "expected_state": "重",
+    "summary": "枠は内〜フラット想定（水分が早く抜ければ内枠有利の可能性）、直線はやや内〜フラット想定、前後は展開次第〜差し（外回りは差し有利の可能性）。外回り3〜4コーナーの内ラチ沿いに若干のダメージ。金曜昼時点の実績と土曜の想定（2026-12-18 19:00 公開）。想定雨量は中山・阪神とも0mm。中京は今週から A→B のコース替わり。🔴 記事は中京の天気を芝の欄で「曇り時々雨」、時計の説明で「曇り時々晴れ」と書いており一致していない"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp",
+    "bloodline-trackbias.work"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "13@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "13",
+   "said": {
+    "mark": "◎",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "14@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "14",
+   "said": {
+    "mark": "△",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "2@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "2",
+   "said": {
+    "mark": "☆",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "4@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "4",
+   "said": {
+    "mark": "○",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
+  },
+  {
+   "date": "2026-12-19",
+   "race_id": "20261219_09_12",
+   "venue": "阪神",
+   "race_num": 12,
+   "collected_at": "2026-12-19T09:08:55+09:00",
+   "race_sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/",
+    "https://www.bloodline-trackbias.work/entry/2026/12/18/190000"
+   ],
+   "kind": "pick",
+   "key": "6@muryou-keiba-ai.jp/muryou-keiba-ai",
+   "num": "6",
+   "said": {
+    "mark": "▲",
+    "tipster": "muryou-keiba-ai"
+   },
+   "sources": [
+    "https://muryou-keiba-ai.jp/predict/2026/12/17/26292/"
+   ],
+   "hosts": [
+    "muryou-keiba-ai.jp"
+   ],
+   "result": null
   }
  ]
 }
