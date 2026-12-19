@@ -184,7 +184,76 @@ def _axis_place_map(conn):
     return out
 
 
-def _race_row(r, conf, is_rec, is_main, divs, axis):
+def _horse_place_map(conn):
+    """race_id → {馬番: {name, pop, place}}。記事の版の軸の着順を引くのに使う。
+
+    `_axis_place_map` は rl_rank==1 の行だけなので、軸が動いた日は
+    「記事に出した馬」の着順が引けない（2026-12-19 の中山10R）。
+    """
+    out = {}
+    for r in conn.execute(
+            'SELECT race_id, horse_num, horse_name, popularity, actual_place '
+            'FROM race_predictions'):
+        out.setdefault(r['race_id'], {})[r['horse_num']] = {
+            'num': r['horse_num'], 'name': r['horse_name'],
+            'pop': r['popularity'], 'place': r['actual_place'],
+        }
+    return out
+
+
+def _article_axis_map(conn):
+    """race_id → **記事に出したときの**軸と相手（2026-12-19）。
+
+    🔴 なぜ必要か（2026-12-19 の中山10R）:
+       朝の記事は ◎1 シャローファースト（conf 70）で出したのに、成績ページは
+       ◎7 タケルムサシ（conf 68）と記録していた。10:55 の追い更新で軸が
+       市場1番人気に追従して動いたため。記事を読んだ人の◎は2着、記録側の◎は
+       1着で、同じレースの成績が2通りある状態だった。
+
+    🔑 **実測で記事レースの 21.1%（166本中35本）で軸が動いている。**
+       稀な例外ではないので、記事レースの集計は「記事に出した版」で行う。
+       （全レース・推奨レースの集計は従来どおり最後の版のまま。あちらは
+       「AIの順位そのものの当たり具合」を見るもので、記事とは別の問い。）
+
+    `prediction_snapshots` はその日の**最初の refresh を 'refresh'**、
+    以降の追い更新を 'refresh_<時>' で持つ（実データで確認）。記事はその日
+    最初の refresh の `latest.json` から作るので 'refresh' が記事の版。
+    """
+    out = {}
+    for r in conn.execute(
+            "SELECT race_id, horse_num, horse_name, rl_rank, fuku_prob "
+            "FROM prediction_snapshots WHERE snapshot = 'refresh' AND rl_rank <= 3"):
+        e = out.setdefault(r['race_id'], {})
+        e[r['rl_rank']] = (r['horse_num'], r['horse_name'], r['fuku_prob'])
+    return out
+
+
+def _as_article_row(r, art):
+    """`shadow_bets` の行を「記事に出した版」の軸に差し替えた dict にする。
+
+    差し替えられないとき（その日の 'refresh' が無い等）は元の行をそのまま返す。
+    ⚠ `conf` は別に持つ（`_article_conf`）。ここでは軸と相手だけを入れ替える。
+    """
+    e = art.get(r['race_id'])
+    if not e or 1 not in e:
+        return r, False
+    d = {k: r[k] for k in r.keys()}
+    moved = (d.get('rl1_num') != e[1][0])
+    d['rl1_num'], d['rl1_name'] = e[1][0], e[1][1]
+    d['rl2_num'] = e[2][0] if 2 in e else None
+    d['rl3_num'] = e[3][0] if 3 in e else None
+    return d, moved
+
+
+def _article_conf(art, race_id, fallback):
+    """記事に出したときの conf（`prediction_snapshots` の軸の fuku_prob）。"""
+    e = art.get(race_id)
+    if not e or 1 not in e or e[1][2] is None:
+        return fallback
+    return min(99, max(0, int(round(float(e[1][2]) * 100))))
+
+
+def _race_row(r, conf, is_rec, is_main, divs, axis, places=None, moved=False):
     """レース1本ぶんの表示用の行。
 
     🔴 当日分の一覧（`latest_day.races`）と直近一覧（`recent`）は**この1つの
@@ -204,13 +273,17 @@ def _race_row(r, conf, is_rec, is_main, divs, axis):
     #    ときだけ**使う。別の馬の着順を◎の着順として出さないため。
     a = axis.get(r['race_id']) or {}
     if a.get('num') != r['rl1_num']:
-        a = {}
+        # 🔴 2026-12-19: 記事の版の軸は `race_predictions` の rl_rank==1 と
+        #    別の馬のことがある（追い更新で軸が動いた日）。馬番で引き直す。
+        a = ((places or {}).get(r['race_id']) or {}).get(r['rl1_num']) or {}
     return {
         'date':  r['date'], 'venue': r['racecourse'], 'num': r['race_num'],
         'cls':   r['race_class'],
         'conf':  conf,
         'rec':   1 if is_rec else 0,
         'main':  1 if is_main else 0,
+        # 朝の記事の◎と、その日の最後の版の◎が別の馬だったか
+        'axis_moved': 1 if moved else 0,
         'rl':    [r['rl1_num'], r['rl2_num'], r['rl3_num']],
         'axis':  {'num':  r['rl1_num'],
                   'name': r['rl1_name'] or a.get('name'),
@@ -443,7 +516,22 @@ def calc_scope_accuracy(conn):
     def _is_article(r):
         return r['race_id'] in article_ids
 
-    article_rows = [r for r in usable if _is_article(r)]
+    # 🔴 2026-12-19: 記事レースだけ「記事に出した版」の軸で集計する。
+    #    追い更新（11:30/14:00）で軸が市場1番人気に追従して動くことがあり、
+    #    記事を読んだ人の◎と記録の◎が別の馬になっていた（中山10R）。
+    #    実測で記事レース583本中35本（6.0%）。集計への影響は小さい
+    #    （全券種の回収 90.1% → 90.8%）が、1本1本の行は別物になる。
+    #    ⚠ 推奨レース・全レースの集計は**従来どおり最後の版**のまま。
+    #      あちらは「AIの順位そのものの当たり具合」を見るもので別の問い。
+    article_axis = _article_axis_map(conn)
+    horse_places = _horse_place_map(conn)
+    article_rows, article_moved = [], 0
+    for r in usable:
+        if not _is_article(r):
+            continue
+        d, moved = _as_article_row(r, article_axis)
+        article_rows.append(d)
+        article_moved += 1 if moved else 0
 
     groups = [
         _group(article_rows, divs, '記事に載せたレース（その日の規則で判定）'),
@@ -551,8 +639,11 @@ def calc_scope_accuracy(conn):
             # 結果表示をしてくれ」→ 2026-11-24「記事の対象レースに合わせて」。
             # **記事に出したレースだけ**を会場・R順に並べる。
             'race_list': sorted(
-                [_race_row(r, confs[r['race_id']], _is_rec(r), _is_main(r),
-                           divs, axis)
+                [_race_row(_as_article_row(r, article_axis)[0],
+                           _article_conf(article_axis, r['race_id'],
+                                         confs[r['race_id']]),
+                           _is_rec(r), _is_main(r), divs, axis,
+                           horse_places, _as_article_row(r, article_axis)[1])
                  for r in rs if _is_article(r)],
                 key=lambda d: (d['venue'] or '', d['num'] or 0)),
         }
@@ -562,8 +653,10 @@ def calc_scope_accuracy(conn):
     for r in reversed(usable):
         if not _is_article(r):
             continue
-        recent.append(_race_row(r, confs[r['race_id']], _is_rec(r), _is_main(r),
-                                divs, axis))
+        d, moved = _as_article_row(r, article_axis)
+        recent.append(_race_row(
+            d, _article_conf(article_axis, r['race_id'], confs[r['race_id']]),
+            _is_rec(r), _is_main(r), divs, axis, horse_places, moved))
         if len(recent) >= 40:
             break
 
@@ -576,6 +669,8 @@ def calc_scope_accuracy(conn):
                         'to':   max(dates) if dates else None},
         'races':       len(usable),
         'excluded':    {'no_axis': no_axis, 'no_conf': no_conf},
+        # 記事の版と最後の版で◎が別の馬だった記事レースの本数
+        'article_axis_moved': article_moved,
         'groups':      groups,
         'by_venue':    by_venue,
         'monthly':     monthly,
@@ -701,8 +796,16 @@ def calc_scoreboard(conn):
 
     rec_all = [r for r in usable if _is_rec(r)]
     rec_today = [r for r in today_rows if _is_rec(r)]
-    art_all = [r for r in usable if _is_article(r)]
-    art_today = [r for r in today_rows if _is_article(r)]
+    # 🔴 記事レースは「記事に出した版」の軸で集計する（2026-12-19）。
+    #    追い更新で軸が動いた日に、記事を読んだ人の◎と別の馬で数えないため。
+    #    推奨レースは従来どおり最後の版（別の問いなので揃えない）。
+    article_axis = _article_axis_map(conn)
+    art_all = [_as_article_row(r, article_axis)[0]
+               for r in usable if _is_article(r)]
+    art_today = [_as_article_row(r, article_axis)[0]
+                 for r in today_rows if _is_article(r)]
+    art_moved_today = sum(1 for r in today_rows if _is_article(r)
+                          and _as_article_row(r, article_axis)[1])
 
     def _settled(rs):
         return any(divs.get(r['race_id']) for r in rs)
@@ -710,6 +813,8 @@ def calc_scoreboard(conn):
     return {
         'basis': ('AI上位の馬を各券種1点ずつ買った場合の参考値。'
                   '実際に出した買い目の実績ではありません'),
+        'article_basis': ('記事レースは「朝の記事に出した版」の軸で数えています'
+                          '（追い更新で軸が動いた日に、記事と別の馬で数えないため）'),
         'conf_strong': scope.FLAT_MIN_CONF,
         'bet_types': [lb for lb, _, _ in SHADOW_BETS],
         'period': {'from': day_dates[0] if day_dates else None, 'to': today},
@@ -720,6 +825,7 @@ def calc_scoreboard(conn):
             'races': len(today_rows),
             'rec_races': len(rec_today),
             'article_races': len(art_today),
+            'article_axis_moved': art_moved_today,
             'venues': sorted({r['racecourse'] or '不明' for r in today_rows}),
         },
         # ① 推奨レース × 券種
