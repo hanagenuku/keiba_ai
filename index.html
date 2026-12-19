@@ -2899,18 +2899,31 @@ function renderStats(S) {
     const td = bd.today;
 
     // 券種テーブル（本日・累計で同じ形）
-    const _bBet = g => {
+    // 🔴 2026-12-19: 本日の列は**実額を併記する**。
+    //    3本しかない日の「三連複 166.7%」は中身が「¥500 ÷ ¥300」で、
+    //    ％だけ見ると率のように読める。しかも的中が3本以下だと
+    //    「3本抜き」が出せず（—）、打ち消す数字が隣に無い。
+    //    累計は桁が大きく邪魔になるので ％のままにする。
+    const _bBet = (g, withYen) => {
       if (!g || !g.races) return '<div style="color:var(--sub);font-size:11px">対象レースなし</div>';
       let t = '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">';
       t += '<tr style="color:var(--sub)"><th style="text-align:left;padding:2px 4px">券種</th>'
          + '<th style="padding:2px 4px">的中</th><th style="padding:2px 4px">的中率</th>'
-         + '<th style="padding:2px 4px">回収率</th><th style="padding:2px 4px">3本抜き</th></tr>';
+         + '<th style="padding:2px 4px">回収率</th>'
+         + (withYen ? '<th style="padding:2px 4px">回収/投資</th>'
+                    : '<th style="padding:2px 4px">3本抜き</th>') + '</tr>';
+      const _yenCell = b => (b.stake == null
+        ? '<span style="color:var(--sub)">—</span>'
+        : `<span style="color:var(--sub)">${_byen(b.pay)}<span style="font-size:9px">/${_byen(b.stake)}</span></span>`);
       for (const b of (g.bets || [])) {
         t += `<tr><td style="padding:3px 4px">${b.type}</td>`
            + `<td style="padding:3px 4px;text-align:center">${b.hit}/${b.races}</td>`
            + `<td style="padding:3px 4px;text-align:center">${_bp(b.hit_rate)}</td>`
            + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(b.roi)}</td>`
-           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(b.roi_cut3, b.hit)}</td></tr>`;
+           + `<td style="padding:3px 4px;text-align:center">`
+           + (withYen ? _yenCell(b)
+                      : `<span style="color:var(--sub)">${_bcut(b.roi_cut3, b.hit)}</span>`)
+           + '</td></tr>';
       }
       const t2 = g.total || {};
       t += '<tr style="border-top:1px solid #e5e0d6;font-weight:700">'
@@ -2918,7 +2931,10 @@ function renderStats(S) {
          + `<td style="padding:3px 4px;text-align:center">${t2.hit}/${t2.races}</td>`
          + `<td style="padding:3px 4px;text-align:center">${_bp(t2.hit_rate)}</td>`
          + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(t2.roi)}</td>`
-         + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(t2.roi_cut3, t2.hit)}</td></tr>`;
+         + `<td style="padding:3px 4px;text-align:center">`
+         + (withYen ? _yenCell(t2)
+                    : `<span style="color:var(--sub)">${_bcut(t2.roi_cut3, t2.hit)}</span>`)
+         + '</td></tr>';
       return t + '</table></div>';
     };
 
@@ -2973,14 +2989,16 @@ function renderStats(S) {
     h += '<div style="font-size:11px;color:var(--sub);line-height:1.6;margin-bottom:4px">'
        + `累計の期間は ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）<br>`
        + `推奨＝レース信頼度${bd.conf_strong}以上のすべて ／ 記事＝その日の規則で記事に載せたレース<br>`
-       + (bd.article_basis ? `③④の記事レースは${bd.article_basis}<br>` : '')
+       + (bd.article_basis ? `③④: ${bd.article_basis}<br>` : '')
        + ((td.article_axis_moved || 0) > 0
           ? `🔄 本日の記事レースのうち ${td.article_axis_moved}本 は、追い更新で◎が動きました`
             + '（この表は朝の記事に出した◎で数えています）<br>' : '')
        + '<b>⚠ AI上位の馬を各券種1点ずつ買った場合の参考値です。</b>アプリや記事に出した買い目の成績ではありません'
        + '（それは下の「実際に出した買い目の実績」）<br>'
        + '⚠ 回収率の隣の「3本抜き」は上位3本の配当を除いた値。100%超のセルは高配当1〜2本で出来ていることが多いので、'
-       + '素の回収率だけで判断しないでください'
+       + '素の回収率だけで判断しないでください<br>'
+       + '⚠ <b>本日はレース数が少ないので％は大きく振れます。</b>'
+       + '1本当たるだけで100%を超えることがあるため、実額（回収/投資）を併記しています'
        + '</div>';
 
     if (!td.settled) {
@@ -2989,7 +3007,7 @@ function renderStats(S) {
     }
 
     h += _sec('①', `推奨レースの券種別（本日 ${td.rec_races}本）`,
-              _pair(td.settled ? _bBet(bd.rec_by_bet.today)
+              _pair(td.settled ? _bBet(bd.rec_by_bet.today, true)
                                : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
                     _bBet(bd.rec_by_bet.cum)));
     h += _sec('②', '推奨レースの競馬場別',
@@ -2997,7 +3015,7 @@ function renderStats(S) {
                                : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
                     _bVenue(bd.rec_by_venue.cum)));
     h += _sec('③', `記事レースの券種別（本日 ${td.article_races}本）`,
-              _pair(td.settled ? _bBet(bd.article_by_bet.today)
+              _pair(td.settled ? _bBet(bd.article_by_bet.today, true)
                                : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
                     _bBet(bd.article_by_bet.cum)));
 

@@ -98,6 +98,11 @@ def _bet_stats(rows, divs, label, bet_type, n):
         'roi_cut3':  _roi(3),
         'na':        n_na,
         'top_pay':   int(pays[0]) if pays else None,
+        # 🔴 2026-12-19: 実額を一緒に返す。3本しかない日の「166.7%」は
+        #    中身が「¥500 ÷ ¥300」で、％だけ見ると率のように読めてしまう。
+        #    しかも的中が3本以下だと「3本抜き」が出せず打ち消しも無い。
+        'stake':     n_eval * 100,
+        'pay':       int(sum(pays)),
         '_pay':      sum(pays),
         '_pays':     pays,
     }
@@ -135,6 +140,8 @@ def _group(rows, divs, label):
             'roi':      _tot_roi(0),
             'roi_cut1': _tot_roi(1),
             'roi_cut3': _tot_roi(3),
+            'stake':    tot_n * 100,
+            'pay':      int(tot_pay),
         },
     }
 
