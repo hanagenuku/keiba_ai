@@ -282,3 +282,142 @@ def test_a_day_with_no_dividends_is_not_settled(conn):
 
 def test_a_day_with_dividends_is_settled(board):
     assert board['today']['settled'] is True
+
+
+# ── 6. 記事レースは「記事に出した版」の軸で数える（2026-12-19）──────────
+#
+# 🔴 事故: 2026-12-19 の中山10R。朝の記事は ◎1 シャローファースト（conf 70）
+#    で出したのに、成績ページは ◎7 タケルムサシ（conf 68）と記録していた。
+#    10:55 の追い更新で軸が市場1番人気に追従して動いたため。記事を読んだ人の
+#    ◎は2着、記録側の◎は1着で、同じレースの成績が2通りあった。
+#
+# 🔑 実測: 記事レース583本のうち35本（6.0%）で軸が動いていた。
+#    集計への影響は小さい（全券種の回収 90.1% → 90.8%）が、行は別物になる。
+#    ⚠ 推奨レース・全レースは**従来どおり最後の版**（別の問いなので揃えない）。
+from scripts.generate_stats import (_article_axis_map, _as_article_row,   # noqa: E402
+                                    _article_conf, calc_scope_accuracy)
+
+
+def _snap(conn, rid, snapshot, rows):
+    """rows: [(rl_rank, 馬番, 馬名, fuku_prob)]"""
+    for rank, num, name, fp in rows:
+        conn.execute(
+            'INSERT INTO prediction_snapshots (date, race_id, horse_num, horse_name,'
+            ' snapshot, rl_rank, fuku_prob) VALUES (?,?,?,?,?,?,?)',
+            (TODAY, rid, num, name, snapshot, rank, fp))
+    conn.commit()
+
+
+@pytest.fixture()
+def drifted(conn, db_path):
+    """朝は◎1、10時の追い更新で◎7 に動いたレース。結果は 7番が1着・1番が2着。"""
+    rid = '20261219_06_10'
+    conn.execute(
+        'INSERT INTO shadow_bets (date, race_id, racecourse, race_num, race_class,'
+        ' rl1_num, rl1_name, rl2_num, rl3_num, winner_num, second_num, third_num)'
+        ' VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+        (TODAY, rid, '中山', 10, '2勝', 7, 'タケルムサシ', 1, 9, 7, 1, 9))
+    # 最後の版（race_predictions）＝ ◎7
+    for num, name, rank, fp, place in [(7, 'タケルムサシ', 1, 0.68, 1),
+                                       (1, 'シャローファースト', 2, 0.60, 2),
+                                       (9, 'ホークライト', 3, 0.44, 3)]:
+        conn.execute(
+            'INSERT INTO race_predictions (date, race_id, racecourse, race_num,'
+            ' horse_num, horse_name, rl_rank, fuku_prob, actual_place)'
+            ' VALUES (?,?,?,?,?,?,?,?,?)',
+            (TODAY, rid, '中山', 10, num, name, rank, fp, place))
+    conn.commit()
+    # 朝の版（prediction_snapshots 'refresh'）＝ ◎1
+    _snap(conn, rid, 'refresh', [(1, 1, 'シャローファースト', 0.70),
+                                 (2, 7, 'タケルムサシ', 0.565),
+                                 (3, 9, 'ホークライト', 0.44)])
+    # 10時の追い更新
+    _snap(conn, rid, 'refresh_10', [(1, 7, 'タケルムサシ', 0.68),
+                                    (2, 1, 'シャローファースト', 0.60),
+                                    (3, 9, 'ホークライト', 0.44)])
+    _pay(db_path, rid, TODAY,
+         [('tansho', [7], 190), ('fukusho', [7], 110), ('fukusho', [1], 110),
+          ('umaren', [1, 7], 240), ('wide', [1, 7], 140),
+          ('sanrenpuku', [1, 7, 9], 500)])
+    return rid
+
+
+def test_the_morning_axis_is_recoverable(conn, drifted):
+    art = _article_axis_map(conn)
+    assert art[drifted][1][0] == 1, "朝の版は 'refresh' スナップショット"
+    assert _article_conf(art, drifted, None) == 70
+
+
+def test_the_row_is_rewritten_to_the_morning_axis(conn, drifted):
+    art = _article_axis_map(conn)
+    r = conn.execute('SELECT * FROM shadow_bets WHERE race_id=?', (drifted,)).fetchone()
+    assert r['rl1_num'] == 7, '元の行は最後の版'
+    d, moved = _as_article_row(r, art)
+    assert (d['rl1_num'], d['rl1_name']) == (1, 'シャローファースト')
+    assert moved is True
+
+
+def test_a_race_that_did_not_move_is_left_alone(conn, db_path):
+    rid = '20261219_06_09'
+    conn.execute(
+        'INSERT INTO shadow_bets (date, race_id, racecourse, race_num, race_class,'
+        ' rl1_num, rl1_name, rl2_num, rl3_num, winner_num, second_num, third_num)'
+        ' VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+        (TODAY, rid, '中山', 9, '1勝', 4, 'フィリオソラーレ', 5, 7, 5, 1, 7))
+    conn.commit()
+    _snap(conn, rid, 'refresh', [(1, 4, 'フィリオソラーレ', 0.68),
+                                 (2, 5, 'レッドシーカー', 0.5),
+                                 (3, 7, 'サトノフルーク', 0.4)])
+    art = _article_axis_map(conn)
+    r = conn.execute('SELECT * FROM shadow_bets WHERE race_id=?', (rid,)).fetchone()
+    d, moved = _as_article_row(r, art)
+    assert d['rl1_num'] == 4
+    assert moved is False
+
+
+def test_without_a_morning_snapshot_the_row_is_untouched(conn):
+    """'refresh' が無い古い日は、そのまま最後の版で数える（壊さない）。"""
+    rid = '20261219_06_11'
+    conn.execute(
+        'INSERT INTO shadow_bets (date, race_id, racecourse, race_num, race_class,'
+        ' rl1_num, rl1_name, rl2_num, rl3_num, winner_num, second_num, third_num)'
+        ' VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+        (TODAY, rid, '中山', 11, 'OP', 12, 'ジョイフルニュース', 2, 4, 12, 15, 2))
+    conn.commit()
+    art = _article_axis_map(conn)
+    r = conn.execute('SELECT * FROM shadow_bets WHERE race_id=?', (rid,)).fetchone()
+    d, moved = _as_article_row(r, art)
+    assert d is r, '差し替えられないときは元の行をそのまま返す'
+    assert moved is False
+
+
+def test_the_stats_row_shows_the_article_axis_and_flags_the_drift(conn, drifted):
+    sa = calc_scope_accuracy(conn)
+    rows = {(x['venue'], x['num']): x for x in sa['latest_day']['race_list']}
+    row = rows[('中山', 10)]
+    assert row['axis']['num'] == 1, '記事に出した◎で表示する'
+    assert row['axis']['name'] == 'シャローファースト'
+    assert row['axis']['place'] == 2, '記事の◎の着順を引けている'
+    assert row['conf'] == 70, '記事に出したときの conf'
+    assert row['axis_moved'] == 1
+    assert sa['article_axis_moved'] == 1
+
+
+def test_the_payouts_follow_the_article_axis(conn, drifted):
+    """🔴 ここが実害。最後の版の◎7 なら単勝190が当たるが、
+       記事の◎1 は2着なので単勝は外れ・複勝は当たり。"""
+    sa = calc_scope_accuracy(conn)
+    row = [x for x in sa['latest_day']['race_list'] if x['num'] == 10][0]
+    assert row['pays']['単勝'] == 0, '記事の◎は1着ではない'
+    assert row['pays']['複勝'] == 110
+    assert row['pays']['馬連'] == 240      # 1-7
+    assert row['pays']['三連複'] == 500    # 1-7-9
+
+
+def test_recommended_races_keep_the_final_version(conn, drifted):
+    """⚠ 推奨レースは揃えない（「AIの順位そのもの」を見る別の問い）。"""
+    import inspect
+    from scripts import generate_stats as G
+    src = inspect.getsource(G.calc_scope_accuracy)
+    i = src.index("rec  = [r for r in usable if _is_rec(r)]")
+    assert '_as_article_row' not in src[:i], '推奨レースまで記事の版にしている'

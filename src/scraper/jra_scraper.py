@@ -8,6 +8,7 @@ from bs4 import BeautifulSoup
 
 from src.utils.config import JRA_BASE, HEADERS, PLACE_NAMES
 from src.scraper.calendar import get_base_from_calendar, get_kaisai_on_date
+from src.scraper import suffix_cache as _sfc
 from src.scraper.parser import (
     parse_header, parse_rname, parse_hist, parse_horse,
     get_class_from_racename, _detect_surface,
@@ -84,6 +85,103 @@ def _scan_r01_shutuba(base, date, sess):
     return None, diag
 
 
+# ── R01 suffix のキャッシュ（2026-12-19）──────────────────────────────
+# 総当たりは最大256リクエストで、実測で1会場に数分〜2時間半かかる。
+# 同じ日なら suffix は変わらない（同日3回の実行で完全一致・suffix_cache.py 参照）。
+# 🔴 覚えた値は**使う前に必ず1リクエストで検証する**。外れたら総当たりに落ちる。
+#    「取りこぼすより遅いほうがまし」という方針（2026-08-09 の新潟全滅）は変えない。
+_SUFFIX_CACHE = None
+#: キャッシュを置くディレクトリ。None ならリポジトリ直下（本番）。
+#: 🔴 テストは必ず一時ディレクトリに向ける（`tests/conftest.py` が自動でやる）。
+#:    向けないと**テストの偽 suffix が本番の data/ に書かれ**、次の実行が
+#:    それを検証しにいって壊れる（2026-12-19 に実際にそうなった。
+#:    North Star #5「実験の一時ファイルを本番のパスに置いたままにしない」）。
+_SUFFIX_CACHE_DIR = None
+
+
+def _suffix_cache():
+    global _SUFFIX_CACHE
+    if _SUFFIX_CACHE is None:
+        _SUFFIX_CACHE = _sfc.load(_SUFFIX_CACHE_DIR)
+    return _SUFFIX_CACHE
+
+
+def set_suffix_cache_dir(base_dir):
+    """キャッシュの置き場を差し替える（読み込み済みのものは捨てる）。"""
+    global _SUFFIX_CACHE_DIR, _SUFFIX_CACHE
+    _SUFFIX_CACHE_DIR = base_dir
+    _SUFFIX_CACHE = None
+
+
+def reset_suffix_cache(cache=None):
+    """テスト用。プロセス内のキャッシュを差し替える。"""
+    global _SUFFIX_CACHE
+    _SUFFIX_CACHE = cache
+    return _SUFFIX_CACHE
+
+
+def _verify_suffix(kind, base, date, suffix, sess):
+    """覚えた suffix が**その日のその会場**を指しているかを1リクエストで確かめる。
+
+    🔴 テーブルの有無だけでは足りない。別の開催日のページでもテーブルはある。
+       `_race_header_text` → `parse_header` で**日付が一致すること**まで見る
+       （この見出しは #426/#427 で `div.race_header` から取れるようになった）。
+       見出しが読めないときは「確かめられなかった」として False を返す
+       （キャッシュを使わず総当たりに落ちる。間違ったページを使うより安全）。
+    """
+    page = 'accessD.html' if kind == _sfc.KIND_SHUTUBA else 'accessS.html'
+    cn = f'{base}01{date}/{suffix:02X}'
+    try:
+        if kind == _sfc.KIND_SHUTUBA:
+            r = _jradb_post(sess, page, cn, timeout=10)
+            if r is None:
+                return False
+            text = r.text
+        else:
+            r = sess.post(f'{JRA_BASE}/JRADB/{page}', data={'CNAME': cn},
+                          headers=HEADERS, timeout=10)
+            r.encoding = 'shift_jis'
+            text = r.text
+            if 'パラメータエラー' in text:
+                return False
+    except Exception:
+        return False
+    soup = BeautifulSoup(text, 'lxml')
+    tables = soup.find_all('table')
+    if not tables:
+        return False
+    head = _race_header_text(soup, tables)
+    if not head:
+        return False
+    try:
+        info = parse_header(head)
+    except Exception:
+        return False
+    got = (info or {}).get('date') or ''
+    want = f'{date[:4]}-{date[4:6]}-{date[6:8]}'
+    return got == want
+
+
+def _suffix_from_cache(kind, base, date, sess):
+    cache = _suffix_cache()
+    s = _sfc.get(cache, kind, base, date)
+    if s is None:
+        return None
+    if _verify_suffix(kind, base, date, s, sess):
+        print(f'  [cache] suffix {s:02X} を再利用（検証OK）')
+        return s
+    print(f'  [cache] suffix {s:02X} は今は合わない → 総当たりに戻る')
+    return None
+
+
+def _remember_suffix(kind, base, date, suffix):
+    if suffix is None:
+        return
+    cache = _suffix_cache()
+    _sfc.put(cache, kind, base, date, suffix)
+    _sfc.save(cache, _SUFFIX_CACHE_DIR)
+
+
 def find_r01_shutuba(base, date, sess, attempts=3):
     """R01出走表のsuffixを探索する（0x00〜0xFF を順次スキャン）。
 
@@ -100,9 +198,13 @@ def find_r01_shutuba(base, date, sess, attempts=3):
     「パラメータエラー」なら、そのページは本当に存在しないので即座に
     諦める（開催のない会場で待たされない）。
     """
+    cached = _suffix_from_cache(_sfc.KIND_SHUTUBA, base, date, sess)
+    if cached is not None:
+        return cached
     for attempt in range(1, attempts + 1):
         s, diag = _scan_r01_shutuba(base, date, sess)
         if s is not None:
+            _remember_suffix(_sfc.KIND_SHUTUBA, base, date, s)
             return s
         transient = diag['exc'] or diag['no_table'] or diag['no_content']
         if not transient:
@@ -171,9 +273,13 @@ def find_r01_result(base, date, sess, attempts=3):
     256件すべてが綺麗に「パラメータエラー」なら、そのページは本当に存在しない
     ので再試行しても無駄なため即座に諦める（開催のない会場で5分待たない）。
     """
+    cached = _suffix_from_cache(_sfc.KIND_RESULT, base, date, sess)
+    if cached is not None:
+        return cached
     for attempt in range(1, attempts + 1):
         s, diag = _scan_r01_result(base, date, sess)
         if s is not None:
+            _remember_suffix(_sfc.KIND_RESULT, base, date, s)
             return s
         transient = diag['exc'] or diag['no_table'] or diag['no_content']
         if not transient:

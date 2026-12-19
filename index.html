@@ -2973,6 +2973,10 @@ function renderStats(S) {
     h += '<div style="font-size:11px;color:var(--sub);line-height:1.6;margin-bottom:4px">'
        + `累計の期間は ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）<br>`
        + `推奨＝レース信頼度${bd.conf_strong}以上のすべて ／ 記事＝その日の規則で記事に載せたレース<br>`
+       + (bd.article_basis ? `③④の記事レースは${bd.article_basis}<br>` : '')
+       + ((td.article_axis_moved || 0) > 0
+          ? `🔄 本日の記事レースのうち ${td.article_axis_moved}本 は、追い更新で◎が動きました`
+            + '（この表は朝の記事に出した◎で数えています）<br>' : '')
        + '<b>⚠ AI上位の馬を各券種1点ずつ買った場合の参考値です。</b>アプリや記事に出した買い目の成績ではありません'
        + '（それは下の「実際に出した買い目の実績」）<br>'
        + '⚠ 回収率の隣の「3本抜き」は上位3本の配当を除いた値。100%超のセルは高配当1〜2本で出来ていることが多いので、'
@@ -3187,6 +3191,11 @@ function renderStats(S) {
           for (const r of ld.race_list) {
             const a = r.axis || {};
             const star = r.rec ? '<span style="color:#e67e22">★</span>' : '';
+            // 🔴 2026-12-19: 朝の記事に出した◎と、その日の最後の版の◎が
+            //    別の馬だったレース。この行は**記事に出した版**で数えている。
+            const mv = r.axis_moved
+              ? '<span title="朝の記事に出した◎と、その日の最後の版の◎が別の馬です。'
+                + 'この行は記事に出した版で数えています" style="color:#b9770e">🔄</span>' : '';
             const pl = a.place == null ? '—' : a.place + '着';
             const plCol = (a.place != null && a.place <= 3) ? '#117a65' : 'var(--sub)';
             h += `<tr style="border-top:1px solid var(--line)">`
@@ -3194,7 +3203,7 @@ function renderStats(S) {
                + `<span style="color:var(--sub)">${r.cls ? ' ' + r.cls : ''}</span></td>`
                + `<td style="padding:3px 4px;text-align:center">${r.conf == null ? '—' : r.conf}</td>`
                + `<td style="padding:3px 4px;white-space:nowrap">${a.num == null ? '—' : a.num}`
-               + `${a.name ? ' ' + a.name : ''}`
+               + `${a.name ? ' ' + a.name : ''}${mv}`
                + `${a.pop == null ? '' : `<span style="color:var(--sub)">(${a.pop}番人気)</span>`}</td>`
                + `<td style="padding:3px 4px;text-align:center;color:${plCol};font-weight:700">${pl}</td>`;
             for (const t of types) {
