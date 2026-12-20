@@ -1168,6 +1168,9 @@ function _harvilleTop3(winProbs) {
 const AX_ANA_ODDS_MIN = 7.0, AX_ANA_ODDS_MAX = 30.0;
 const AX_WIDE_MAX_POINTS = 3, AX_TRIO_MAX_POINTS = 24;
 const AX_TRIO_SECOND_LEG = 2, AX_TRIO_THIRD_LEG_RL_MAX = 9;
+// 三連複の点数は上限ではなく「当たっても元本割れしない範囲」で決まる
+// （2026-12-20・axis_bets.TRIO_MIN_RETURN_ON_HIT の写し）。
+const AX_TRIO_MIN_RETURN_ON_HIT = 1.0;
 const AX_QUINELLA_MIN_SYN_ODDS = 3.0, AX_UNIT = 100;
 // Gumbel温度。data/rating_temperature.json の calibration.gumbel_rating.T が
 // 無ければ bet_optimizer.DEFAULT_GUMBEL_RATING_T=1.0。JSはJSONを読めないので
@@ -1354,7 +1357,7 @@ function buildAxisBetsJS(horses, probs, oddsMap) {
       _axRound(_axSyntheticOdds(picked.map(x => x[1])), 1);
   }
 
-  // ④ 三連複: A - 中穴2 - (RL2..9 ＋ 中穴)
+  // ④ 三連複: A - 中穴2 - (RL2..9 ＋ 中穴)。点数は取りガミにならない範囲
   const g2 = _axSelectAnas(horses, a, AX_TRIO_SECOND_LEG).map(h => h.n);
   if (g2.length >= 2) {
     const g3 = horses.filter(h => h.rl_rank)
@@ -1374,11 +1377,16 @@ function buildAxisBetsJS(horses, probs, oddsMap) {
       }
     }
     combos.sort((x, y) => (y[0] - x[0]) || (y[1] - x[1]) || _axCmpKey(y[2], x[2]));
+    // 🔴 1点100円なので、N点買った時点の投資は N×100 円。買った中の最低配当が
+    //    それを下回るなら取りガミなのでそこで打ち切る（Python と同じ形）。
+    let curMin = null;
     for (const [p, o, t] of combos.slice(0, AX_TRIO_MAX_POINTS)) {
-      if (p > 0 && o > 0) {
-        out.trio.push(_axEntry('sanfuku', '三連複', t, _axRound(p, 5),
-                               _axRound(o, 1)));
-      }
+      if (!(p > 0 && o > 0)) continue;
+      const nm = curMin === null ? o : Math.min(curMin, o);
+      if (nm < AX_TRIO_MIN_RETURN_ON_HIT * (out.trio.length + 1)) break;
+      curMin = nm;
+      out.trio.push(_axEntry('sanfuku', '三連複', t, _axRound(p, 5),
+                             _axRound(o, 1)));
     }
     if (out.trio.length) {
       const oddsL = out.trio.map(b => b.odds);

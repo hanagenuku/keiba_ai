@@ -557,11 +557,11 @@
     ],
     "summary": {
      "axis": 2,
-     "payout_max": 25639,
+     "payout_max": 3540,
      "payout_min": 620,
      "quinella_syn_odds": 3.3,
-     "total_amount": 2100,
-     "total_points": 21,
+     "total_amount": 1400,
+     "total_points": 14,
      "trio_legs": [
       [
        2
@@ -574,15 +574,12 @@
        1,
        3,
        4,
-       5,
        6,
-       7,
-       8,
-       9
+       7
       ]
      ],
-     "trio_points": 13,
-     "trio_syn_odds": 1.8
+     "trio_points": 6,
+     "trio_syn_odds": 2.1
     },
     "trio": [
      {
@@ -637,69 +634,6 @@
       "label": "三連複",
       "odds": 35.4,
       "prob": 0.02057,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.81,
-      "key": "2,3,7",
-      "label": "三連複",
-      "odds": 51.8,
-      "prob": 0.01562,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.81,
-      "key": "1,2,9",
-      "label": "三連複",
-      "odds": 57.1,
-      "prob": 0.01423,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.9,
-      "key": "2,7,9",
-      "label": "三連複",
-      "odds": 83.5,
-      "prob": 0.0108,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.82,
-      "key": "1,2,5",
-      "label": "三連複",
-      "odds": 98.9,
-      "prob": 0.00831,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.91,
-      "key": "2,5,7",
-      "label": "三連複",
-      "odds": 144.8,
-      "prob": 0.00631,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.89,
-      "key": "1,2,8",
-      "label": "三連複",
-      "odds": 175.2,
-      "prob": 0.0051,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.99,
-      "key": "2,7,8",
-      "label": "三連複",
-      "odds": 256.4,
-      "prob": 0.00387,
       "tag": "sanfuku"
      }
     ],
@@ -816,24 +750,17 @@
      "tag": "umaren"
     },
     {
-     "amt": "¥1300",
+     "amt": "¥600",
      "combos": [
       "1-2-4",
       "2-4-7",
       "1-2-6",
       "2-6-7",
       "1-2-7",
-      "1-2-3",
-      "2-3-7",
-      "1-2-9",
-      "2-7-9",
-      "1-2-5",
-      "2-5-7",
-      "1-2-8",
-      "2-7-8"
+      "1-2-3"
      ],
-     "est": "¥620〜¥25,639",
-     "label": "三連複(13点)",
+     "est": "¥620〜¥3,540",
+     "label": "三連複(6点)",
      "legs": [
       [
        2
@@ -846,11 +773,8 @@
        1,
        3,
        4,
-       5,
        6,
-       7,
-       8,
-       9
+       7
       ]
      ],
      "nums": [
@@ -858,13 +782,10 @@
       2,
       3,
       4,
-      5,
       6,
-      7,
-      8,
-      9
+      7
      ],
-     "syn_odds": 1.8,
+     "syn_odds": 2.1,
      "tag": "sanfuku",
      "trio_type": "formation"
     }
@@ -960,11 +881,11 @@
     ],
     "summary": {
      "axis": 2,
-     "payout_max": 10720,
+     "payout_max": 1410,
      "payout_min": 409,
      "quinella_syn_odds": 4.5,
-     "total_amount": 1200,
-     "total_points": 12,
+     "total_amount": 900,
+     "total_points": 9,
      "trio_legs": [
       [
        2
@@ -977,12 +898,11 @@
        1,
        3,
        4,
-       5,
        6
       ]
      ],
-     "trio_points": 7,
-     "trio_syn_odds": 1.6
+     "trio_points": 4,
+     "trio_syn_odds": 1.7
     },
     "trio": [
      {
@@ -1019,33 +939,6 @@
       "label": "三連複",
       "odds": 14.1,
       "prob": 0.05674,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.82,
-      "key": "2,3,6",
-      "label": "三連複",
-      "odds": 26.6,
-      "prob": 0.03079,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.88,
-      "key": "2,3,5",
-      "label": "三連複",
-      "odds": 62.8,
-      "prob": 0.01403,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.94,
-      "key": "2,5,6",
-      "label": "三連複",
-      "odds": 107.2,
-      "prob": 0.00875,
       "tag": "sanfuku"
      }
     ],
@@ -1135,18 +1028,15 @@
      "tag": "umaren"
     },
     {
-     "amt": "¥700",
+     "amt": "¥400",
      "combos": [
       "1-2-3",
       "1-2-6",
       "2-3-4",
-      "2-4-6",
-      "2-3-6",
-      "2-3-5",
-      "2-5-6"
+      "2-4-6"
      ],
-     "est": "¥409〜¥10,720",
-     "label": "三連複(7点)",
+     "est": "¥409〜¥1,410",
+     "label": "三連複(4点)",
      "legs": [
       [
        2
@@ -1159,7 +1049,6 @@
        1,
        3,
        4,
-       5,
        6
       ]
      ],
@@ -1168,10 +1057,9 @@
       2,
       3,
       4,
-      5,
       6
      ],
-     "syn_odds": 1.6,
+     "syn_odds": 1.7,
      "tag": "sanfuku",
      "trio_type": "formation"
     }
@@ -1971,11 +1859,11 @@
     ],
     "summary": {
      "axis": 2,
-     "payout_max": 6250,
+     "payout_max": 1230,
      "payout_min": 440,
      "quinella_syn_odds": 3.5,
-     "total_amount": 1400,
-     "total_points": 14,
+     "total_amount": 1100,
+     "total_points": 11,
      "trio_legs": [
       [
        2
@@ -1988,12 +1876,11 @@
        1,
        3,
        4,
-       5,
-       8
+       5
       ]
      ],
-     "trio_points": 7,
-     "trio_syn_odds": 1.5
+     "trio_points": 4,
+     "trio_syn_odds": 1.7
     },
     "trio": [
      {
@@ -2030,33 +1917,6 @@
       "label": "三連複",
       "odds": 12.3,
       "prob": 0.04975,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.62,
-      "key": "2,3,5",
-      "label": "三連複",
-      "odds": 19.9,
-      "prob": 0.03113,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.76,
-      "key": "2,5,8",
-      "label": "三連複",
-      "odds": 41.4,
-      "prob": 0.01828,
-      "tag": "sanfuku"
-     },
-     {
-      "amount": 100,
-      "ev": 0.78,
-      "key": "2,3,8",
-      "label": "三連複",
-      "odds": 62.5,
-      "prob": 0.01241,
       "tag": "sanfuku"
      }
     ],
@@ -2167,18 +2027,15 @@
      "tag": "umaren"
     },
     {
-     "amt": "¥700",
+     "amt": "¥400",
      "combos": [
       "2-4-5",
       "2-3-4",
       "1-2-5",
-      "1-2-3",
-      "2-3-5",
-      "2-5-8",
-      "2-3-8"
+      "1-2-3"
      ],
-     "est": "¥440〜¥6,250",
-     "label": "三連複(7点)",
+     "est": "¥440〜¥1,230",
+     "label": "三連複(4点)",
      "legs": [
       [
        2
@@ -2191,8 +2048,7 @@
        1,
        3,
        4,
-       5,
-       8
+       5
       ]
      ],
      "nums": [
@@ -2200,10 +2056,9 @@
       2,
       3,
       4,
-      5,
-      8
+      5
      ],
-     "syn_odds": 1.5,
+     "syn_odds": 1.7,
      "tag": "sanfuku",
      "trio_type": "formation"
     }
