@@ -329,11 +329,16 @@ def _shown_group(label, races):
         tp = sum(r['payout'] or 0 for rs in sub.values() for r in rs)
         th = sum(1 for rs in sub.values() if any(r['is_hit'] == 1 for r in rs))
         pts = sum(len(rs) for rs in sub.values())
+        # 🔴 回収率は必ず「3本抜き」と並べる（払戻の大きい3レースを除いた値）
+        tcut = sorted((sum(r['payout'] or 0 for r in rs) for rs in sub.values()),
+                      reverse=True)[3:]
         by_type.append({'type': jp, 'races': len(sub), 'hit': th,
                         'hit_rate': round(th / len(sub) * 100, 1),
                         'points_per_race': round(pts / len(sub), 1),
                         'invest': int(ti), 'payout': int(tp),
-                        'roi': round(tp / ti * 100, 1) if ti else None})
+                        'roi': round(tp / ti * 100, 1) if ti else None,
+                        'roi_cut3': (round(sum(tcut) / ti * 100, 1)
+                                     if ti and len(sub) > 3 else None)})
     return {'label': label, 'races': len(races), 'hit': hit,
             'hit_rate': round(hit / len(races) * 100, 1),
             'invest': int(inv), 'payout': int(pay),
@@ -726,6 +731,75 @@ def _venue_groups(rows, divs, is_rec=None):
     return out
 
 
+def _article_real_bets(conn, article_ids, today=None):
+    """記事の2コースで**実際に出した買い目**を、出した点数・金額どおりに決済する。
+
+    🔴 2026-12-20 ユーザー指示。それまで ③ も「AI上位の馬を各券種1点ずつ」の
+       参考値で作っていた。博士「え？推奨3レースあって、1レース三連複1点の
+       買い目なの？」——実際の記事の三連複は ◎からの流しで **1レース平均6.8点**
+       （阪神1R なら10点）であり、1点ではない。
+       記事レースは買い目が実在するので、③④は**本物で数える**。
+
+    ⚠ ①② の推奨レースは参考値のまま。推奨のうち記事に載らないぶんには
+      買い目そのものが無いので、原理的に参考値でしか出せない。
+
+    - `displayed_bets` の 'article_steady'（堅実＝単勝・複勝・ワイド）と
+      'article_aggr'（勝負＝馬連・三連複・三連単）。その日最初の版（keep_first）
+    - 決済が済んでいないレース（`is_hit=-1` が1行でもある）は数えない
+    - 的中はレース単位（そのレースで出した券種のどれか1点でも当たれば的中）
+    """
+    try:
+        rows = conn.execute(
+            "SELECT date, race_id, snapshot, bet_type, amount, is_hit, payout "
+            "FROM displayed_bets WHERE snapshot IN ('article_steady','article_aggr')"
+        ).fetchall()
+    except Exception:
+        return None
+    if not rows:
+        return None
+    by_race = defaultdict(list)
+    dates = {}
+    for r in rows:
+        if r['race_id'] not in article_ids:
+            continue
+        by_race[r['race_id']].append(r)
+        dates[r['race_id']] = r['date']
+    # 決済済みだけ
+    by_race = {k: v for k, v in by_race.items()
+               if all(x['is_hit'] in (0, 1) for x in v)}
+    if not by_race:
+        return None
+    todays = {k: v for k, v in by_race.items() if dates.get(k) == today}
+    return {
+        'today': _shown_group('本日', todays),
+        'cum':   _shown_group('累計', by_race),
+    }
+
+
+def _article_real_top_pay(conn, article_ids, today):
+    """本日の記事の買い目のうち、券種ごとにいちばん高かった的中1件。"""
+    try:
+        rows = conn.execute(
+            "SELECT race_id, racecourse, race_num, bet_type, combo, payout, is_hit "
+            "FROM displayed_bets WHERE snapshot IN ('article_steady','article_aggr') "
+            "AND date = ? AND is_hit = 1", (today,)
+        ).fetchall()
+    except Exception:
+        return None
+    best = {}
+    for r in rows:
+        if r['race_id'] not in article_ids:
+            continue
+        jp = _JP.get(r['bet_type'], r['bet_type'])
+        pay = int(float(r['payout'] or 0))
+        if jp not in best or pay > best[jp]['pay']:
+            best[jp] = {'type': jp, 'pay': pay, 'venue': r['racecourse'],
+                        'num': r['race_num'], 'combo': r['combo'],
+                        'race_id': r['race_id']}
+    order = ['単勝', '複勝', 'ワイド', '馬連', '三連複', '三連単']
+    return [best.get(k, {'type': k, 'pay': None}) for k in order]
+
+
 def calc_scoreboard(conn):
     """成績ページの見出しを4区分にまとめる（2026-12-16 ユーザー指示）。
 
@@ -813,6 +887,9 @@ def calc_scoreboard(conn):
                  for r in today_rows if _is_article(r)]
     art_moved_today = sum(1 for r in today_rows if _is_article(r)
                           and _as_article_row(r, article_axis)[1])
+    # ③④は実際に出した買い目で作る（取れなければ参考値に落ちる）
+    article_real = _article_real_bets(conn, article_ids, today)
+    article_top = _article_real_top_pay(conn, article_ids, today) if article_real else None
 
     def _settled(rs):
         return any(divs.get(r['race_id']) for r in rs)
@@ -822,6 +899,10 @@ def calc_scoreboard(conn):
                   '実際に出した買い目の実績ではありません'),
         'article_basis': ('記事レースは「朝の記事に出した版」の軸で数えています'
                           '（追い更新で軸が動いた日に、記事と別の馬で数えないため）'),
+        # ⚠ この文字列は HTML にそのまま入る。markdown の ** は効かないので使わない。
+        'article_basis_real': ('③④は<b>記事に実際に出した買い目</b>（堅実＝単勝・複勝・'
+                               'ワイド／勝負＝馬連・三連複・三連単）を、出した点数・'
+                               '金額どおりに決済した値です。①②の参考値とは別物'),
         'conf_strong': scope.FLAT_MIN_CONF,
         'bet_types': [lb for lb, _, _ in SHADOW_BETS],
         'period': {'from': day_dates[0] if day_dates else None, 'to': today},
@@ -846,14 +927,18 @@ def calc_scoreboard(conn):
             'cum':   _venue_groups(rec_all, divs),
         },
         # ③ 記事レース × 券種
-        'article_by_bet': {
+        #    🔴 2026-12-20 ユーザー指示で**実際に出した買い目**に差し替えた。
+        #    取れないとき（古い日・displayed_bets が無い）は参考値に落とす。
+        'article_by_bet': article_real or {
             'today': _group(art_today, divs, '本日'),
             'cum':   _group(art_all, divs, '累計'),
         },
+        'article_is_real_bets': bool(article_real),
         # ④ 本日の的中の最高払戻（券種別）。推奨・記事それぞれ
+        #    記事は③と揃えて**実際に出した買い目**から取る。
         'today_top_pay': {
             'rec':     _top_pays(rec_today, divs),
-            'article': _top_pays(art_today, divs),
+            'article': article_top or _top_pays(art_today, divs),
             'all':     _top_pays(today_rows, divs),
         },
     }
