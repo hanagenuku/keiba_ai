@@ -153,6 +153,7 @@ class TestJsConstantsMirrorPython:
         ('AX_TRIO_SECOND_LEG', lambda: AB.TRIO_SECOND_LEG),
         ('AX_TRIO_THIRD_LEG_RL_MAX', lambda: AB.TRIO_THIRD_LEG_RL_MAX),
         ('AX_QUINELLA_MIN_SYN_ODDS', lambda: AB.QUINELLA_MIN_SYNTHETIC_ODDS),
+        ('AX_TRIO_MIN_RETURN_ON_HIT', lambda: AB.TRIO_MIN_RETURN_ON_HIT),
         ('AX_UNIT', lambda: AB.UNIT),
     ]
 
@@ -277,6 +278,7 @@ class TestSelectionRulesUnchanged:
         assert AB.TRIO_SECOND_LEG == 2
         assert AB.TRIO_THIRD_LEG_RL_MAX == 9
         assert AB.QUINELLA_MIN_SYNTHETIC_ODDS == 3.0
+        assert AB.TRIO_MIN_RETURN_ON_HIT == 1.0
         assert AB.UNIT == 100
 
     def test_axis_is_still_rl1(self):
@@ -291,3 +293,92 @@ class TestSelectionRulesUnchanged:
         for bt, d in out.items():
             for key, o in d.items():
                 assert o >= 1.0, (bt, key, o)
+
+
+class TestTrioPointsAreNotFixedAt13:
+    """三連複の点数は「当たっても元本割れしない範囲」で決まる（2026-12-20）。
+
+    博士「三連複の買い目点数を13点にこだわる必要がないように変更してくれ。
+    払い戻しと出走頭数などを考慮して、レース毎最適な頭数になるようなロジックに」
+
+    g2(2頭) × g3(RL2..9＋中穴) は9頭を超えると常に13点前後になり、本番35レース
+    （2026-12-20）は **35/35 が13点**だった。1点100円で N 点買うと投資は
+    N×100 円なので、推定配当が N 倍を下回る組は当たっても元本割れする。
+    実測（`morning` 1,294レース）で的中361回中 **102回（28.3%）**がそれだった。
+
+    🔴 これは「算数の欠陥」を直すもので、**回収率の改善ではない**
+       （同じ1,288レースで 68.9% → 68.1%・的中率 28.0% → 25.2%）。
+    """
+
+    def _trio(self, ab):
+        return ab['trio']
+
+    def test_no_bought_point_pays_less_than_the_stake(self):
+        """🔴 本体。買った中の最低配当 × 100円 >= 点数 × 100円。"""
+        for n in (8, 10, 12, 14, 16, 18):
+            for seed in (1, 7, 20261220):
+                ab, _, _ = make_axis_bets(_field(n, seed), {'id': 'T'})
+                trio = self._trio(ab)
+                if not trio:
+                    continue
+                stake = len(trio) * AB.UNIT
+                worst = min(b['odds'] for b in trio) * AB.UNIT
+                assert worst >= stake, (
+                    f'{n}頭 seed{seed}: {len(trio)}点 投資¥{stake:.0f} なのに '
+                    f'最低払戻 ¥{worst:.0f}（当たっても元本割れ）')
+
+    def test_the_point_count_varies_with_the_race(self):
+        """13点に張り付かない。配当の低いレースほど点数が減る。"""
+        counts = set()
+        for n in (8, 10, 12, 14, 16, 18):
+            for seed in (1, 3, 7, 11, 20261220):
+                ab, _, _ = make_axis_bets(_field(n, seed), {'id': 'T'})
+                if ab['trio']:
+                    counts.add(len(ab['trio']))
+        assert len(counts) > 1, f'点数が1通りしかない: {counts}'
+
+    def test_the_summary_matches_the_points_actually_bought(self):
+        """画面の点数・投資額・列が、買った点だけから作られている。"""
+        ab, _, _ = make_axis_bets(_field(16, 20261220), {'id': 'T'})
+        trio = self._trio(ab)
+        s = ab['summary']
+        assert s['trio_points'] == len(trio)
+        legs = s['trio_legs']
+        used = {n for b in trio for n in b['key']}
+        assert set(legs[0]) | set(legs[1]) | set(legs[2]) == used, \
+            '買っていない馬が列に残っている'
+        assert s['payout_min'] == int(min(b['odds'] for b in trio) * AB.UNIT)
+
+    def test_a_low_payout_race_buys_fewer_points(self):
+        """推定配当を一律に下げると点数が減る（床が効いている証拠）。"""
+        field = _field(16, 20261220)
+        base, probs, odds = make_axis_bets(field, {'id': 'T'})
+        shrunk = {k: ({t: o / 10.0 for t, o in v.items()} if k == 'trio' else v)
+                  for k, v in odds.items()}
+        few = AB.build_axis_bets(field, probs, shrunk)
+        assert len(few['trio']) < len(base['trio']), (
+            f"配当を1/10にしても点数が減らない: {len(base['trio'])} → "
+            f"{len(few['trio'])}")
+
+    def test_turning_the_floor_off_restores_the_old_behaviour(self):
+        """床を0にすると従来どおり上限まで買う（差分が床のぶんだけと分かる）。"""
+        field = _field(16, 20261220)
+        _, probs, odds = make_axis_bets(field, {'id': 'T'})
+        on = AB.build_axis_bets(field, probs, odds)
+        off = AB.build_axis_bets(field, probs, odds, trio_min_return=0.0)
+        assert len(off['trio']) >= len(on['trio'])
+        assert [b['key'] for b in on['trio']] == \
+               [b['key'] for b in off['trio']][:len(on['trio'])], \
+            '床は先頭からの切り詰めであって、選び方そのものは変えていない'
+
+
+class TestTrioFloorIsMirroredInJs:
+    """🔴 二重実装。片方だけ変えると黙って食い違う（2026-08-09 の事故）。"""
+
+    def test_js_has_the_same_break_condition(self):
+        html = open(INDEX).read()
+        assert 'AX_TRIO_MIN_RETURN_ON_HIT' in html, \
+            'index.html に三連複の床が無い'
+        assert re.search(
+            r'nm\s*<\s*AX_TRIO_MIN_RETURN_ON_HIT\s*\*\s*\(out\.trio\.length\s*\+\s*1\)',
+            html), 'JS の打ち切り条件が Python と違う'

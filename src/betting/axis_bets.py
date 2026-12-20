@@ -23,7 +23,7 @@
     ① 単勝    軸(RL1)                          1点
     ② ワイド  軸 × 中穴（3着内確率順）             最大3点
     ③ 馬連    軸 × 中穴                          合成オッズ >= 3.0 を保つ範囲
-    ④ 三連複  A - 中穴2頭 - (RL2..6 ＋ 中穴)      最大24点
+    ④ 三連複  A - 中穴2頭 - (RL2..6 ＋ 中穴)      当たって元本割れしない範囲
 
 中穴 = 単勝 7〜30倍 のうち、3着内確率(`cal_prob`)が高い順。
 
@@ -85,6 +85,31 @@ TRIO_THIRD_LEG_RL_MAX = 9
 # 馬連は「合成オッズがこれを下回らない範囲で何点でも」（ユーザー指定）。
 # 合成オッズ = 1 / Σ(1/各オッズ)。当たっても投資割れする買い方（取りガミ）を防ぐ。
 QUINELLA_MIN_SYNTHETIC_ODDS = 3.0
+
+# ── 三連複の点数（2026-12-20 ユーザー指示） ──────────────────────────────
+# 博士「三連複の買い目点数を13点にこだわる必要がないように」。
+#
+# g2(2頭) × g3(RL2..9＋中穴) は出走頭数が9頭を超えると常に13点前後になり、
+# 本番35レース（12-20）は **35/35 が13点**だった。10頭立てでも18頭立てでも
+# 13点＝¥1,300 を買っていた。
+#
+# 🔴 直すのは「算数の欠陥」。1点100円を N 点買うと投資は N×100 円なので、
+#    **推定配当が N 倍を下回る組は、当たっても元本割れする**（取りガミ）。
+#    実測（`morning` スナップショット1,294レース）で、的中361回のうち
+#    **102回（28.3%）が当たったのに投資を下回っていた**。
+#    馬連には既に合成オッズ3.0の歯止めがあるが、三連複には無かった。
+#
+# ⚠ **回収率は上がらない。** 同じ1,288レースで置き換えて測ると
+#    68.9% → 68.1%（−0.8pt）・的中率 28.0% → 25.2%。点を削れば当たりも減る。
+#    これは North Star「配分で回収率は直せない／直してよいのは算数の欠陥だけ」
+#    のとおりの結果で、**この変更を回収率の改善として説明しない**。
+#    （復元に使った朝オッズは `race_predictions.tansho_odds` ＝その日の
+#      最後の refresh 時点。朝の版そのものではない・記述統計）
+#
+# 下限 1.0 ＝「当たったときの払戻 ÷ 投資額」。確率の高い順に足していき、
+# この比を割る組が出たらそこで打ち切る（馬連と同じ `break` の形）。
+# 結果として点数はレースごとに変わる（12-20 の実測で 4〜13点・平均11.3）。
+TRIO_MIN_RETURN_ON_HIT = 1.0
 
 UNIT = 100
 
@@ -155,7 +180,8 @@ def _entry(tag, label, key, prob, odds, amount=UNIT):
 
 def build_axis_bets(scored, probs, odds_map,
                     wide_points=WIDE_MAX_POINTS,
-                    trio_max_points=TRIO_MAX_POINTS):
+                    trio_max_points=TRIO_MAX_POINTS,
+                    trio_min_return=TRIO_MIN_RETURN_ON_HIT):
     """軸1頭ベースの買い目を組む。
 
     Parameters
@@ -246,10 +272,19 @@ def build_axis_bets(scored, probs, odds_map,
                 o = (odds_map.get('trio', {}) or {}).get(t)
                 combos.append((float(p or 0), float(o or 0), t))
         combos.sort(reverse=True)       # 当たりやすい順に上から採る
+        # 🔴 点数は上限ではなく「当たっても元本割れしない範囲」で決まる。
+        #    1点100円なので、N点買った時点の投資は N×100 円。買った中の
+        #    最低配当がそれを下回るなら、そこで打ち切る（2026-12-20）。
+        cur_min = None
         for p, o, t in combos[:trio_max_points]:
-            if p > 0 and o > 0:
-                out['trio'].append(_entry('sanfuku', '三連複', t,
-                                          round(p, 5), round(o, 1)))
+            if not (p > 0 and o > 0):
+                continue
+            nm = o if cur_min is None else min(cur_min, o)
+            if nm < trio_min_return * (len(out['trio']) + 1):
+                break
+            cur_min = nm
+            out['trio'].append(_entry('sanfuku', '三連複', t,
+                                      round(p, 5), round(o, 1)))
         if out['trio']:
             odds_l = [b['odds'] for b in out['trio']]
             # 実際に採用された点だけから列を復元する。
