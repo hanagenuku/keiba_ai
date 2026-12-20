@@ -2977,6 +2977,38 @@ function renderStats(S) {
       return t + '</table></div>';
     };
 
+    // 🔴 2026-12-20: ③④は**実際に出した買い目**。参考値（①②）と列が違う。
+    //    1レースあたりの点数を出さないと「三連複1点」と読まれる（博士の指摘）。
+    const _bReal = g => {
+      if (!g || !g.races) return '<div style="color:var(--sub);font-size:11px">対象レースなし</div>';
+      let t = '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">';
+      t += '<tr style="color:var(--sub)"><th style="text-align:left;padding:2px 4px">券種</th>'
+         + '<th style="padding:2px 4px">1R<br><span style="font-weight:400;font-size:9px">点数</span></th>'
+         + '<th style="padding:2px 4px">的中</th><th style="padding:2px 4px">的中率</th>'
+         + '<th style="padding:2px 4px">回収率</th><th style="padding:2px 4px">3本抜き</th>'
+         + '<th style="padding:2px 4px">回収/投資</th></tr>';
+      for (const b of (g.bets || [])) {
+        t += `<tr><td style="padding:3px 4px">${b.type}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${b.points_per_race}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${b.hit}/${b.races}</td>`
+           + `<td style="padding:3px 4px;text-align:center">${_bp(b.hit_rate)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(b.roi)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(b.roi_cut3, b.hit)}</td>`
+           + `<td style="padding:3px 4px;text-align:center;color:var(--sub);font-size:10px">`
+           + `${_byen(b.payout)}/${_byen(b.invest)}</td></tr>`;
+      }
+      t += '<tr style="border-top:1px solid #e5e0d6;font-weight:700">'
+         + '<td style="padding:3px 4px">2コース計</td>'
+         + '<td style="padding:3px 4px;text-align:center">—</td>'
+         + `<td style="padding:3px 4px;text-align:center">${g.hit}/${g.races}</td>`
+         + `<td style="padding:3px 4px;text-align:center">${_bp(g.hit_rate)}</td>`
+         + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bp(g.roi)}</td>`
+         + `<td style="padding:3px 4px;text-align:center;color:var(--sub)">${_bcut(g.roi_cut3, g.hit)}</td>`
+         + `<td style="padding:3px 4px;text-align:center;color:var(--sub);font-size:10px">`
+         + `${_byen(g.payout)}/${_byen(g.invest)}</td></tr>`;
+      return t + '</table></div>';
+    };
+
     const _sec = (n, title, body) =>
       `<div style="margin-top:12px"><div style="font-size:12px;font-weight:700;margin-bottom:5px">`
       + `${n} ${title}</div>${body}</div>`;
@@ -2989,7 +3021,9 @@ function renderStats(S) {
     h += '<div style="font-size:11px;color:var(--sub);line-height:1.6;margin-bottom:4px">'
        + `累計の期間は ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）<br>`
        + `推奨＝レース信頼度${bd.conf_strong}以上のすべて ／ 記事＝その日の規則で記事に載せたレース<br>`
-       + (bd.article_basis ? `③④: ${bd.article_basis}<br>` : '')
+       + (bd.article_basis_real && bd.article_is_real_bets
+          ? `🎫 ${bd.article_basis_real}<br>` : '')
+       + (bd.article_basis ? `③④の◎: ${bd.article_basis}<br>` : '')
        + ((td.article_axis_moved || 0) > 0
           ? `🔄 本日の記事レースのうち ${td.article_axis_moved}本 は、追い更新で◎が動きました`
             + '（この表は朝の記事に出した◎で数えています）<br>' : '')
@@ -3014,10 +3048,21 @@ function renderStats(S) {
               _pair(td.settled ? _bVenue(bd.rec_by_venue.today)
                                : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
                     _bVenue(bd.rec_by_venue.cum)));
-    h += _sec('③', `記事レースの券種別（本日 ${td.article_races}本）`,
-              _pair(td.settled ? _bBet(bd.article_by_bet.today, true)
+    const _real = bd.article_is_real_bets;
+    const _artT = g => (_real ? _bReal(g) : _bBet(g, true));
+    const _artC = g => (_real ? _bReal(g) : _bBet(g));
+    // 🔴 信頼度55未満のレースは記事に載っても買い目が無い（印だけ）。
+    //    実測ベースでは分母から落ちるので、見出しで本数のずれを明示する。
+    const _artN = ((bd.article_by_bet || {}).today || {}).races;
+    const _artHead = `記事レースの券種別（本日 ${td.article_races}本`
+      + (_real && _artN != null && _artN !== td.article_races
+         ? ` / 買い目あり ${_artN}本` : '') + '）';
+    h += _sec('③', _artHead
+                 + (_real ? '<span style="font-size:10px;font-weight:400;color:#117a65">'
+                            + '　実際に出した買い目</span>' : ''),
+              _pair(td.settled ? _artT(bd.article_by_bet.today)
                                : '<div style="color:var(--sub);font-size:11px">結果待ち</div>',
-                    _bBet(bd.article_by_bet.cum)));
+                    _artC(bd.article_by_bet.cum)));
 
     const tp = bd.today_top_pay || {};
     let topBody = '';

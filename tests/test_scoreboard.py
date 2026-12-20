@@ -421,3 +421,166 @@ def test_recommended_races_keep_the_final_version(conn, drifted):
     src = inspect.getsource(G.calc_scope_accuracy)
     i = src.index("rec  = [r for r in usable if _is_rec(r)]")
     assert '_as_article_row' not in src[:i], '推奨レースまで記事の版にしている'
+
+
+# ══════════════════════════════════════════════════════════════════════
+# ③④ は「実際に出した買い目」で数える（2026-12-20 ユーザー指示）
+#
+# 博士「え？推奨3レースあって、1レース三連複1点の買い目なの？」
+# ③ も ①② と同じ参考値（AI上位の馬を各券種**1点ずつ**）で作っていたので、
+# 記事の三連複が1点買いのように見えていた。実際の記事の三連複は ◎からの
+# 流しで1レース平均6.9点。記事レースは買い目が実在するので本物で数える。
+#
+# ⚠ ①② の推奨レースは参考値のまま。推奨のうち記事に載らないぶんには
+#   買い目そのものが存在しないので、原理的に参考値でしか出せない。
+# ══════════════════════════════════════════════════════════════════════
+from src.utils.db import save_displayed_bets, settle_displayed_bets  # noqa: E402
+from scripts.generate_stats import _article_real_bets                # noqa: E402
+
+# 記事の2コース。堅実＝単勝・複勝・ワイド／勝負＝馬連・三連複・三連単
+_STEADY = 'article_steady'
+_AGGR = 'article_aggr'
+
+
+def _hist_db(tmp_path, finishes):
+    """着順だけの history.db。`settle_displayed_bets` が参照する。
+
+    🔴 North Star #6: 決済は本番と同じ `settle_displayed_bets` に通す。
+       is_hit / payout を手で書いた行で代用しない（複勝の判定など、
+       本番の決済ロジックを素通りしてしまう）。
+    """
+    hp = str(tmp_path / 'h.db')
+    h = sqlite3.connect(hp)
+    h.execute('CREATE TABLE horse_history (race_id TEXT, horse_num INT, place INT)')
+    for rid, top3 in finishes.items():
+        for i, hn in enumerate(top3, 1):
+            h.execute('INSERT INTO horse_history VALUES (?,?,?)', (rid, hn, i))
+    h.commit()
+    h.close()
+    return hp
+
+
+def _bet(date, rid, venue, num, snapshot, bet_type, combos):
+    return [{'date': date, 'race_id': rid, 'racecourse': venue, 'race_num': num,
+             'snapshot': snapshot, 'bet_type': bet_type, 'combo': c, 'amount': 100}
+            for c in combos]
+
+
+@pytest.fixture()
+def real_bets(conn, db_path, tmp_path):
+    """本日2本の記事レースに、記事と同じ形の2コースを出した状態。
+
+    - 阪神11R: ◎1。着順 1-2-3 → 単勝・複勝・ワイド・馬連・三連複が的中
+    - 阪神5R:  ◎1。着順 4-1-6 → 複勝とワイドの1点だけ的中
+    - 中山11R: 記事レースだが **信頼度が低く印だけ**（買い目を出していない）
+    """
+    _add_race(conn, TODAY, '20261213_09_11', '阪神', 11, 70)
+    _pay(db_path, '20261213_09_11', TODAY,
+         [('tansho', [1], 300), ('fukusho', [1], 150),
+          ('wide', [1, 2], 400), ('wide', [1, 3], 500),
+          ('umaren', [1, 2], 900), ('sanrenpuku', [1, 2, 3], 5000)])
+    _add_race(conn, TODAY, '20261213_09_05', '阪神', 5, 68, finish=(4, 1, 6))
+    _pay(db_path, '20261213_09_05', TODAY,
+         [('tansho', [4], 800), ('fukusho', [1], 200), ('wide', [1, 4], 600)])
+    # 記事には載るが conf < 55 なので印だけ（買い目なし）
+    _add_race(conn, TODAY, '20261213_06_11', '中山', 11, 50,
+              finish=(9, 8, 7), grade='G3')
+    _pay(db_path, '20261213_06_11', TODAY, [('tansho', [9], 1200)])
+    conn.commit()
+
+    rows = []
+    for rid, venue, num in (('20261213_09_11', '阪神', 11), ('20261213_09_05', '阪神', 5)):
+        rows += _bet(TODAY, rid, venue, num, _STEADY, 'tansho', ['1'])
+        rows += _bet(TODAY, rid, venue, num, _STEADY, 'fukusho', ['1'])
+        rows += _bet(TODAY, rid, venue, num, _STEADY, 'wide', ['1-2', '1-3'])
+        rows += _bet(TODAY, rid, venue, num, _AGGR, 'umaren', ['1-2', '1-3'])
+        rows += _bet(TODAY, rid, venue, num, _AGGR, 'sanrenpuku',
+                     ['1-2-3', '1-2-4', '1-3-4', '1-2-5'])
+    save_displayed_bets(rows, db_path=db_path)
+    hp = _hist_db(tmp_path, {'20261213_09_11': [1, 2, 3],
+                             '20261213_09_05': [4, 1, 6]})
+    settle_displayed_bets(db_path=db_path, hist_db_path=hp)
+    return calc_scoreboard(conn)
+
+
+def test_section3_uses_the_real_bets_when_they_exist(real_bets):
+    assert real_bets['article_is_real_bets'] is True
+
+
+def test_section3_shows_how_many_points_per_race(real_bets):
+    """🔴 博士の指摘の本体。三連複は1点ではなく4点買っている。"""
+    bets = {b['type']: b for b in real_bets['article_by_bet']['today']['bets']}
+    assert bets['三連複']['points_per_race'] == 4.0
+    assert bets['ワイド']['points_per_race'] == 2.0
+    assert bets['単勝']['points_per_race'] == 1.0
+
+
+def test_section3_invests_the_real_stake(real_bets):
+    """投資額は点数 × 100円。1点買いの参考値とは分母が違う。"""
+    bets = {b['type']: b for b in real_bets['article_by_bet']['today']['bets']}
+    # 三連複 4点 × 2レース × 100円
+    assert bets['三連複']['invest'] == 800
+    assert bets['三連複']['payout'] == 5000
+    assert bets['三連複']['roi'] == 625.0
+    # 阪神11R だけ的中（阪神5Rは 4-1-6 なので 1-2-3 系は全滅）
+    assert bets['三連複']['hit'] == 1
+    assert bets['三連複']['races'] == 2
+
+
+def test_section3_total_is_the_two_courses_together(real_bets):
+    g = real_bets['article_by_bet']['today']
+    # 1R あたり: 単1 + 複1 + ワイド2 + 馬連2 + 三連複4 = 10点 = 1000円
+    assert g['invest'] == 2000
+    assert g['races'] == 2
+    assert g['hit'] == 2, 'どちらのレースも1点は当たっている'
+
+
+def test_a_marks_only_article_race_is_not_in_the_denominator(real_bets):
+    """🔴 信頼度55未満のレースは記事に載っても買い目が無い（印だけ）。
+
+    記事レースは3本だが、買い目を出したのは2本。実測ベースの分母は2。
+    （画面はこのずれを見出しに「買い目あり N本」と出す）
+    """
+    assert real_bets['today']['article_races'] == 3
+    assert real_bets['article_by_bet']['today']['races'] == 2
+
+
+def test_unsettled_races_are_left_out(conn, db_path, tmp_path):
+    """決済が済んでいないレース（is_hit=-1 が1行でもある）は数えない。"""
+    _add_race(conn, TODAY, '20261213_09_11', '阪神', 11, 70)
+    _pay(db_path, '20261213_09_11', TODAY, [('tansho', [1], 300)])
+    conn.commit()
+    save_displayed_bets(_bet(TODAY, '20261213_09_11', '阪神', 11,
+                             _STEADY, 'tansho', ['1']), db_path=db_path)
+    # 決済しないまま集計する
+    assert _article_real_bets(conn, {'20261213_09_11'}, TODAY) is None
+
+
+def test_it_falls_back_to_the_reference_value_without_displayed_bets(board):
+    """displayed_bets が無い古い日は参考値のまま出す（空欄にしない）。"""
+    assert board['article_is_real_bets'] is False
+    assert board['article_by_bet']['today']['total']['races'] >= 1
+
+
+def test_section4_article_top_pay_comes_from_the_real_bets(real_bets):
+    """④ の記事側も③と揃える。出していない券種は払戻なし。"""
+    top = {t['type']: t for t in real_bets['today_top_pay']['article']}
+    assert top['三連複']['pay'] == 5000
+    assert top['三連複']['combo'] == '1-2-3'
+    assert top['ワイド']['pay'] == 500, '1-3 の500円が1-2の400円より高い'
+    assert top['三連単']['pay'] is None, '三連単は出していない'
+
+
+def test_the_basis_line_says_which_one_it_is(real_bets):
+    """🔴 ①②（参考値）と③④（実測）が同じ画面に並ぶ。取り違えを防ぐ。"""
+    b = real_bets['article_basis_real']
+    assert '実際に出した買い目' in b
+    assert '参考値とは別物' in b
+    # ⚠ この文字列は HTML にそのまま入る。markdown の ** は効かない
+    assert '**' not in b
+
+
+def test_every_bet_type_carries_the_three_cut_roi(real_bets):
+    """🔴 回収率は必ず「3本抜き」と並べる（North Star・高配当1〜2本対策）。"""
+    for b in real_bets['article_by_bet']['cum']['bets']:
+        assert 'roi_cut3' in b, f"{b['type']} に3本抜きが無い"
