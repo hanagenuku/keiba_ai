@@ -84,6 +84,15 @@ def market_win_probs(odds_map, beta=DEFAULT_BETA):
        `odds_snapshots` の `is_scratched` は chokuzen では全行 0 なので
        （`xpool/INVENTORY.md` §2）、盤に無いことだけが取消の手がかりである。
 
+    ⚠ 2026-12-20: それでは足りないことが分かった。JRAのオッズページには
+      **取消馬の行がオッズ付きで残る**（中山12R の馬番2が単勝55.0倍、
+      中京2R の馬番13 は単勝7.2倍）。0以下ではないのでここで落ちず、
+      分母に入って全馬の市場勝率をわずかに歪める。実測で `auto` の
+      1,162行（72レース）が該当。`auto` の `is_scratched` は
+      `db.mark_scratched_from_results` が着順で付け直すようにしたので、
+      **呼び出し側でその列を見て落とすのが筋**。ここを変えると xpool Step 4 の
+      事前登録した測定の途中で数字が動くので、まだ変えていない。
+
     返り値: {馬番: 勝率}。入力が空なら {}。
     """
     pairs = [(int(n), float(o)) for n, o in odds_map.items()

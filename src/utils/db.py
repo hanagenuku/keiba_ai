@@ -1712,6 +1712,61 @@ def save_odds_snapshots(rows, base_dir=None, db_path=None):
     return n
 
 
+def mark_scratched_from_results(base_dir=None, db_path=None, hist_db_path=None):
+    """結果が出たレースについて `odds_snapshots.is_scratched` を着順で決め直す。
+
+    🔴 2026-12-20 に本番で見つけた欠陥の後始末。オッズページには**取消馬の行が
+       残る**（中山12R は出馬表15頭に対し盤が16頭を返し、取消の馬番2が
+       「単勝55.0倍・複勝なし」で載っていた）。収集側の判定が
+       「盤から消えたか」だけだったので一度も立たず、**195,135行すべてが
+       is_scratched=0** だった。収集側は出馬表で判定するよう直したが、
+       それだけでは過去分が直らない。
+
+    走った馬は `horse_history` に必ず1行ある。**結果こそが「誰が走ったか」の
+    最終的な典拠**なので、結果のあるレースはこれで上書きする:
+
+      - 盤に居るが `horse_history` に居ない → 取消（0→1）
+      - 走ったのに取消になっている         → 取り消す（1→0）
+
+    後者が要るのは、収集側の「その周回で盤から消えた」が**一時的な取得漏れ**でも
+    立つため（走った馬を取消にしてしまう偽陽性）。
+
+    ⚠ 結果がまだ入っていないレースには一切触らない（全頭が取消に見えるため）。
+    ⚠ 冪等。毎開催日 sunday-results.yml から呼ばれ、過去分もそこで直る。
+
+    返り値: {'on': 0→1 にした行数, 'off': 1→0 にした行数, 'races': 対象レース数}
+    """
+    path = db_path or get_db_path(base_dir)
+    hp = hist_db_path or get_history_db_path(base_dir)
+    if not os.path.exists(path) or not os.path.exists(hp):
+        return {'on': 0, 'off': 0, 'races': 0}
+    conn = _connect(path)
+    try:
+        conn.execute("ATTACH DATABASE ? AS hist", (hp,))
+    except sqlite3.Error:
+        conn.close()
+        return {'on': 0, 'off': 0, 'races': 0}
+    # 結果のあるレースだけを対象にする
+    has_result = ("EXISTS (SELECT 1 FROM hist.horse_history x "
+                  "WHERE x.race_id = odds_snapshots.race_id)")
+    ran = ("EXISTS (SELECT 1 FROM hist.horse_history x "
+           "WHERE x.race_id = odds_snapshots.race_id "
+           "AND x.horse_num = odds_snapshots.horse_num)")
+    cur = conn.execute(f"UPDATE odds_snapshots SET is_scratched = 1 "
+                       f"WHERE is_scratched = 0 AND {has_result} AND NOT {ran}")
+    on = cur.rowcount
+    cur = conn.execute(f"UPDATE odds_snapshots SET is_scratched = 0 "
+                       f"WHERE is_scratched = 1 AND {has_result} AND {ran}")
+    off = cur.rowcount
+    races = conn.execute(
+        "SELECT COUNT(DISTINCT race_id) FROM odds_snapshots "
+        "WHERE is_scratched = 1").fetchone()[0]
+    conn.commit()
+    conn.execute("DETACH DATABASE hist")
+    conn.close()
+    return {'on': on, 'off': off, 'races': races}
+
+
 def save_pool_snapshots(rows, base_dir=None, db_path=None):
     """他券種のオッズ盤を pool_snapshots に保存する。
 

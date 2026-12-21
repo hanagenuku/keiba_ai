@@ -22,8 +22,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src.utils.db import (init_db, save_odds_snapshots,  # noqa: E402
-                          save_pool_snapshots, save_race_schedule)
+from src.utils.db import (init_db, mark_scratched_from_results,  # noqa: E402
+                          save_odds_snapshots, save_pool_snapshots,
+                          save_race_schedule)
 
 TS_DIR = 'odds_ts'
 
@@ -74,6 +75,16 @@ def merge_odds_ts(base_dir='.', keep=False):
     print(f'📥 取り込み完了: {tot["files"]}ファイル / '
           f'オッズ新規 {tot["odds"]} / 発走時刻新規 {tot["schedule"]}'
           f' / 他券種新規 {tot["pool"]}')
+    # 🔴 取消の決め直し（2026-12-20）。この時点で sunday_results.py が
+    #    horse_history を書き終えているので、「誰が走ったか」で上書きできる。
+    #    収集側の判定だけでは過去分（195,135行すべて is_scratched=0）が直らない。
+    #    冪等なので毎回走らせてよい。
+    sc = mark_scratched_from_results(base_dir=base_dir)
+    tot['scratched_on'] = sc['on']
+    tot['scratched_off'] = sc['off']
+    if sc['on'] or sc['off']:
+        print(f'🏷 取消の決め直し: 取消にした {sc["on"]}行 / '
+              f'取り消した {sc["off"]}行 → 取消を含むレース {sc["races"]}')
     return tot
 
 
