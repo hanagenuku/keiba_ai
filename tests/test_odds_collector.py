@@ -17,7 +17,8 @@ import unittest
 import json
 import shutil
 
-from src.utils.db import init_db, save_odds_snapshots, save_race_schedule
+from src.utils.db import (init_db, mark_scratched_from_results,
+                          save_odds_snapshots, save_race_schedule)
 
 
 class TestRaceScheduleIsStored(unittest.TestCase):
@@ -446,3 +447,196 @@ class TestOddsPathActuallyRuns(unittest.TestCase):
                          'オッズR01の探索を二重に持っている')
         self.assertIn('_odds_cn', src,
                       'fetch_races_on_date が用意した座標を使っていない')
+
+
+class TestScratchedHorseOnTheOddsBoard(unittest.TestCase):
+    """🔴 オッズページには**取消馬の行が残る**（2026-12-20 に本番で発見）。
+
+    2026-12-20 中山12R は出馬表15頭に対しオッズ盤が16頭を返し、取消の馬番2が
+    「単勝55.0倍・複勝なし」で記録された。従来の判定
+    `is_scratched = 盤から消えたか` は盤に残っているので一度も立たず、
+    **その日の17,515行すべてが is_scratched=False** だった。
+
+    出馬表はこのシステムの他の場所すべてで「誰が走るか」の典拠なので、
+    ここでも出馬表に居ない馬番を取消として扱う。
+
+    ⚠ 残ったままだと `market_win_probs` が取消馬の単勝を分母に入れる
+      （`fair_price.py` は「オッズが0以下なら落とす」しか見ていない）。
+    """
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.d, 'data'), exist_ok=True)
+
+    def tearDown(self):
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def _run(self, entered_nums, board):
+        """出馬表 entered_nums 頭／オッズ盤 board で1周だけ回す。"""
+        import datetime as _dt
+        import scripts.collect_odds as co
+
+        now = _dt.datetime.now(co.JST)
+        post = (now + _dt.timedelta(minutes=30)).strftime('%H:%M')
+        date_str = now.strftime('%Y%m%d')
+
+        class FakeSession:
+            pass
+
+        def fake_races(sess, target_date, hist_db_path):
+            return ([{
+                'id': f'{date_str}_06_12', 'date': date_str, 'racecourse': '中山',
+                'race_num': 12, 'start_time': post,
+                # 本番の出馬表は 'num'（学習側の 'horse_num' ではない）
+                'horses': [{'num': n} for n in entered_nums],
+                '_odds_cn': {'base': 'pw01dde0106' + date_str, 'date_str': date_str,
+                             'sx': 0x12, 'race_num': 12, 'odds_r01': 0x70},
+            }], [])
+
+        orig = (co.get_kaisai_on_date, co.fetch_races_on_date,
+                co.fetch_odds_for_race, co.create_session)
+        co.get_kaisai_on_date = lambda d, s, calendar=None: {'pw01dde0106' + d: d}
+        co.fetch_races_on_date = fake_races
+        co.fetch_odds_for_race = lambda *a, **k: board
+        co.create_session = lambda *a, **k: FakeSession()
+        try:
+            co.collect(self.d, date_str=date_str, max_minutes=5,
+                       interval_sec=1, max_requests=1, out_dir=None, pools=False)
+        finally:
+            (co.get_kaisai_on_date, co.fetch_races_on_date,
+             co.fetch_odds_for_race, co.create_session) = orig
+
+        p = os.path.join(self.d, 'data', 'odds_ts', f'{date_str}.jsonl')
+        rows = [json.loads(x) for x in open(p, encoding='utf-8')]
+        return rows, {r['horse_num']: r for r in rows if r['kind'] == 'odds'}
+
+    # 2026-12-20 中山12R の形。馬番2が取消で、盤には単勝だけ残っている
+    BOARD_1220 = {1: {'tansho': 4.8, 'fukusho': 2.0},
+                  2: {'tansho': 55.0, 'fukusho': None},
+                  3: {'tansho': 7.1, 'fukusho': 2.5}}
+
+    def test_a_horse_missing_from_the_entry_list_is_scratched(self):
+        _, odds = self._run([1, 3], self.BOARD_1220)
+        self.assertEqual(odds[2]['is_scratched'], True,
+                         '🔴 出馬表に居ない馬番2が取消になっていない'
+                         '（2026-12-20 はこれで全行 False だった）')
+        self.assertEqual(odds[1]['is_scratched'], False)
+        self.assertEqual(odds[3]['is_scratched'], False)
+
+    def test_the_runners_are_still_recorded_normally(self):
+        """取消を見つけても、走る馬の行は1行も落とさない。"""
+        _, odds = self._run([1, 3], self.BOARD_1220)
+        self.assertEqual(sorted(odds), [1, 2, 3], '盤に出た馬は全部残す')
+        self.assertEqual(odds[1]['tansho'], 4.8)
+        self.assertEqual(odds[3]['fukusho'], 2.5)
+
+    def test_nothing_is_scratched_when_the_board_matches_the_entry_list(self):
+        """普通の日に取消を増やさない（この判定の偽陽性がいちばん怖い）。"""
+        _, odds = self._run([1, 2, 3], self.BOARD_1220)
+        self.assertEqual([odds[n]['is_scratched'] for n in (1, 2, 3)],
+                         [False, False, False])
+
+    def test_a_horse_that_vanishes_from_the_board_is_still_scratched(self):
+        """従来の手がかり（盤から消えた）も残す。2つの OR で判定する。"""
+        import scripts.collect_odds as co
+        src = open(co.__file__, encoding='utf-8').read()
+        line = [x for x in src.splitlines() if "'is_scratched':" in x]
+        self.assertTrue(line, "is_scratched を組み立てている行が無い")
+        self.assertIn('(o is None) or', ' '.join(line),
+                      f'盤から消えた馬の判定を落としている: {line}')
+
+    def test_the_entry_list_is_not_written_to_the_jsonl(self):
+        """🔴 schedule 行の形を変えない。
+
+        `merge_stage_odds.sh` は**行のテキスト一致**で重複を潰すので、
+        形を変えると午前と午後の回で同じレースが2行残る。
+        """
+        rows, _ = self._run([1, 3], self.BOARD_1220)
+        sched = [r for r in rows if r['kind'] == 'schedule'][0]
+        self.assertNotIn('_entered', sched)
+        self.assertNotIn('_cn', sched)
+        self.assertEqual(sorted(sched), ['date', 'kind', 'n_horses', 'post_time',
+                                         'race_id', 'race_num', 'racecourse'])
+
+
+class TestScratchIsReconciledFromResults(unittest.TestCase):
+    """結果が出たら `is_scratched` を着順で決め直す（2026-12-20）。
+
+    収集側を直しても**過去分は直らない**。実測では `odds_snapshots`
+    195,135行すべてが is_scratched=0 で、うち 1,162行（72レース）は
+    走らなかった馬のものだった。走った馬は `horse_history` に必ず1行あるので、
+    結果を典拠に両方向で決め直す。
+
+    ⚠ 結果がまだ入っていないレースには触らない（全頭が取消に見える）。
+    """
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.d, 'data'), exist_ok=True)
+        init_db(self.d)
+        h = sqlite3.connect(os.path.join(self.d, 'data', 'history.db'))
+        h.execute('CREATE TABLE horse_history '
+                  '(race_id TEXT, horse_num INT, place INT)')
+        # 結果あり: 馬番 1,3 が走った（2は取消）
+        for n, pl in ((1, 1), (3, 2)):
+            h.execute('INSERT INTO horse_history VALUES (?,?,?)', ('DONE', n, pl))
+        h.commit()
+        h.close()
+
+    def tearDown(self):
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def _save(self, race_id, rows):
+        save_odds_snapshots(
+            [{'race_id': race_id, 'horse_num': n, 'tansho': t,
+              'captured_at': f'2026-12-20 16:1{i}:00', 'source': 'auto',
+              'is_scratched': sc}
+             for i, (n, t, sc) in enumerate(rows)], base_dir=self.d)
+
+    def _flags(self, race_id):
+        c = sqlite3.connect(os.path.join(self.d, 'data', 'keiba.db'))
+        c.row_factory = sqlite3.Row
+        return {r['horse_num']: r['is_scratched'] for r in c.execute(
+            'SELECT horse_num, is_scratched FROM odds_snapshots '
+            'WHERE race_id = ?', (race_id,))}
+
+    def test_a_horse_that_did_not_run_becomes_scratched(self):
+        self._save('DONE', [(1, 4.8, False), (2, 55.0, False), (3, 7.1, False)])
+        out = mark_scratched_from_results(base_dir=self.d)
+        self.assertEqual(out['on'], 1)
+        self.assertEqual(self._flags('DONE'), {1: 0, 2: 1, 3: 0})
+
+    def test_a_horse_that_ran_is_un_scratched(self):
+        """🔴 偽陽性も直す。収集側の「その周回で盤から消えた」は取得漏れでも立つ。"""
+        self._save('DONE', [(1, 4.8, True), (3, 7.1, False)])
+        out = mark_scratched_from_results(base_dir=self.d)
+        self.assertEqual(out['off'], 1)
+        self.assertEqual(self._flags('DONE')[1], 0)
+
+    def test_races_without_results_are_left_alone(self):
+        """⚠ 結果が無いレースを触ると全頭が取消になる。"""
+        self._save('PENDING', [(1, 4.8, False), (2, 55.0, False)])
+        mark_scratched_from_results(base_dir=self.d)
+        self.assertEqual(self._flags('PENDING'), {1: 0, 2: 0})
+
+    def test_it_is_idempotent(self):
+        self._save('DONE', [(1, 4.8, False), (2, 55.0, False)])
+        first = mark_scratched_from_results(base_dir=self.d)
+        second = mark_scratched_from_results(base_dir=self.d)
+        self.assertEqual(first['on'], 1)
+        self.assertEqual((second['on'], second['off']), (0, 0))
+
+    def test_merge_runs_the_reconciliation(self):
+        """🔴 取り込みの経路に組み込む（手で1回流して終わりにしない）。"""
+        from scripts.merge_odds_ts import merge_odds_ts
+        from scripts.collect_odds import _append, _ts_path
+        p = _ts_path(self.d, '20261220')
+        _append(p, 'odds', [{'race_id': 'DONE', 'horse_num': 2, 'tansho': 55.0,
+                             'captured_at': '2026-12-20 16:14:00',
+                             'minutes_to_post': 1.0, 'n_captured': 3,
+                             'n_expected': 2, 'is_scratched': False,
+                             'source': 'auto'}])
+        out = merge_odds_ts(self.d)
+        self.assertEqual(out['scratched_on'], 1,
+                         '取り込みのあとに取消の決め直しが走っていない')
+        self.assertEqual(self._flags('DONE')[2], 1)

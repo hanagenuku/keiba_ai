@@ -36,6 +36,9 @@ from src.scraper.jra_scraper import (                          # noqa: E402
     get_kaisai_on_date, fetch_odds_for_race, fetch_races_on_date,
     _to_odds_base, calc_suffix, discover_pool_links, fetch_pool_board,
 )
+# 🔴 馬番のキーは経路で違う（出馬表は 'num'/'post_position'、学習は 'horse_num'）。
+#    片方だけ読むと黙って None になるので、必ずこのヘルパを通す。
+from src.features.web_signals import horse_number               # noqa: E402
 JST = timezone(timedelta(hours=9))
 
 # 🔴 収集は keiba.db に直接書かない。
@@ -144,6 +147,19 @@ def build_schedule(sess, date_str, base_dir, out_dir=None):
     #      ・base はそのままでは使えず _to_odds_base() で変換が要る
     #    5.5時間回して0行。同じ探索を二重に持つのをやめる。
     cn_map = {r.get('id'): r.get('_odds_cn') for r in races}
+    # 🔴 出走する馬番の集合（2026-12-20）。オッズページには**取消馬の行が残る**。
+    #    2026-12-20 中山12R は出馬表15頭に対しオッズページが16頭を返し、
+    #    取消の馬番2が「単勝55.0倍・複勝なし」で記録された。従来の
+    #    `is_scratched = 盤から消えたか` では消えないので一度も立たず、
+    #    その日の17,515行すべてが is_scratched=False だった。
+    #    出馬表はこのシステムの他の場所すべてで「誰が走るか」の典拠なので、
+    #    ここでも出馬表に居ない馬番を取消として扱う。
+    #    ⚠ ファイルに書く schedule 行の形は変えない（merge_stage_odds.sh が
+    #      **行のテキスト一致**で重複を潰すので、形を変えると午前/午後の回で
+    #      別の行として両方残る）。メモリ上の meta にだけ付ける。
+    entered_map = {r.get('id'): {n for n in
+                                 (horse_number(h) for h in (r.get('horses') or []))
+                                 if n} for r in races}
     saved = _append(_ts_path(base_dir, date_str, out_dir), 'schedule', rows)
     n_with_time = sum(1 for x in rows if x['post_time'])
     print(f'📅 出馬表 {len(rows)}レース（発走時刻あり {n_with_time}）'
@@ -157,6 +173,7 @@ def build_schedule(sess, date_str, base_dir, out_dir=None):
         print('🔴 オッズページの座標が1件も取れていない。オッズ未発売の可能性。')
     for x in rows:
         x['_cn'] = cn_map.get(x['race_id'])
+        x['_entered'] = entered_map.get(x['race_id']) or set()
     return rows
 
 
@@ -191,6 +208,7 @@ def collect(base_dir, date_str=None, max_minutes=330,
     pool_saved = 0
     pool_bad = 0
     pool_structured = set()   # 構造をログに出し終えた券種（1券種1回だけ）
+    scratched_logged = set()  # 取消を報告し終えたレース（1レース1回だけ）
 
     while datetime.now(JST) < deadline and req < max_requests:
         rounds += 1
@@ -240,9 +258,16 @@ def collect(base_dir, date_str=None, max_minutes=330,
             if not omap:
                 continue
             expected = meta.get('n_horses') or 0
+            entered = meta.get('_entered') or set()
             prev = seen_horses.setdefault(rid, set())
             prev |= set(omap.keys())
             captured_at = tick.strftime('%Y-%m-%d %H:%M:%S')
+            # 取消を見つけたら1レース1回だけ出す。黙って落とさない
+            extra = sorted(prev - entered) if entered else []
+            if extra and rid not in scratched_logged:
+                scratched_logged.add(rid)
+                print(f'  ℹ {rid} 出馬表{len(entered)}頭 / オッズ盤{len(prev)}頭'
+                      f' → 取消とみなす馬番 {extra}')
             rows = []
             for num in sorted(prev):
                 o = omap.get(num)
@@ -256,8 +281,11 @@ def collect(base_dir, date_str=None, max_minutes=330,
                     'minutes_to_post': round(mtp, 2),
                     'n_captured': len(omap),
                     'n_expected': expected,
-                    # 一度見えた馬が今回消えた = 取消・除外の可能性
-                    'is_scratched': o is None,
+                    # 取消の手がかりは2つ。どちらかに当たれば取消とする:
+                    #   ① 一度見えた馬が今回の盤から消えた（従来）
+                    #   ② 出馬表に居ない（盤には残るが走らない・2026-12-20）
+                    'is_scratched': (o is None) or (bool(entered)
+                                                    and num not in entered),
                     'source': 'auto',
                 })
             if dry_run:
