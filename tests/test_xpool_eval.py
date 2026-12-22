@@ -208,3 +208,101 @@ def test_sanrenpuku_is_not_in_scope():
     assert 'sanrenpuku' not in EV.BET_TYPES
     assert 'sanrentan' not in EV.BET_TYPES
     assert 'sanrenpuku' not in po.SUPPORTED
+
+
+# ── 非出走馬（2026-12-22） ──────────────────────────────────────────────
+# 🔴 JRAのオッズページには取消馬の行が**オッズ付きで残る**（2026-12-20 に本番で
+#    発見）。最初は「分母に入って歪むから盤から外す」つもりだったが、**測ったら
+#    間違いだった**:
+#
+#        単勝Σ（72レース）  込み 1.2687 → 外すと 1.2467（中央値）
+#        最悪の1レース        1.2690 → 0.9565（Σ<1 はありえない）
+#
+#    込みの 1.2687 は控除20%の正常な値そのもの。あのオッズは「その馬を含む
+#    プール」が付けた値なので、外して正規化すると存在しなかった盤の確率になる。
+#    **盤はそのまま使う。**
+#
+#    本当の欠陥は決済のほうで、非出走馬を含む馬券は JRA では**返還**される。
+#    `race_dividends` に行が無いので 0円＝全損として数えていた。
+
+def _scr_race(bt, combos, pay, scr):
+    r = race(bt, combos, pay)
+    r['scr'] = set(scr)
+    return r
+
+
+def test_a_bet_with_a_non_runner_is_refunded_not_lost():
+    """🔴 本体。元本100円がそのまま戻る（0円＝全損にしない）。"""
+    combos = fair_board('umaren', mult=2.0)
+    c = po.combo_key((1, 2))
+    r = _scr_race('umaren', {c: combos[c]}, pay={}, scr={2})
+    ret, stake, picks = EV.bet_race(r, 1.5)
+    assert picks == [c]
+    assert stake == 100.0
+    assert ret == 100.0, '返還なのに全損として数えている'
+
+
+def test_a_real_loss_is_still_a_loss():
+    """⚠ 返還と外れを取り違えない。非出走馬を含まない外れは0円のまま。"""
+    combos = fair_board('umaren', mult=2.0)
+    c = po.combo_key((1, 2))
+    r = _scr_race('umaren', {c: combos[c]}, pay={}, scr={5})
+    ret, stake, _ = EV.bet_race(r, 1.5)
+    assert (ret, stake) == (0.0, 100.0)
+
+
+def test_a_hit_that_also_contains_a_non_runner_cannot_happen_but_refunds():
+    """非出走馬を含む組に払戻が付いていても、返還を優先する。
+
+    ⚠ 実際には起きない（走っていない馬が3着内に入ることはない）が、
+      払戻表の取り違えで値が入っていたときに静かに的中として数えない。
+    """
+    combos = fair_board('umaren', mult=2.0)
+    c = po.combo_key((1, 2))
+    r = _scr_race('umaren', {c: combos[c]}, pay={c: 9999.0}, scr={2})
+    ret, _, _ = EV.bet_race(r, 1.5)
+    assert ret == 100.0
+
+
+def test_the_injection_control_does_not_boost_a_refund():
+    """🔴 対照群B（注入の復元）は返還に乗せない。乗せると復元量がずれる。"""
+    combos = fair_board('umaren', mult=2.0)
+    c = po.combo_key((1, 2))
+    r = _scr_race('umaren', {c: combos[c]}, pay={c: 1000.0}, scr={2})
+    ret, _, _ = EV.bet_race(r, 1.5, boost={c})
+    assert ret == 100.0, '返還に注入がかかっている'
+
+
+def test_races_without_non_runners_are_untouched():
+    """普通のレースの決済を1円も変えない。"""
+    combos = fair_board('umaren', mult=2.0)
+    c = po.combo_key((1, 2))
+    plain = race('umaren', {c: combos[c]}, pay={c: 1200.0})
+    assert EV.bet_race(plain, 1.5)[0] == 1200.0
+    assert EV.bet_race(_scr_race('umaren', {c: combos[c]},
+                                 pay={c: 1200.0}, scr=set()), 1.5)[0] == 1200.0
+
+
+def test_the_board_itself_keeps_the_non_runner():
+    """🔴 盤から外さない。外すと単勝Σが壊れる（実測で最悪 0.9565）。
+
+    `load()` の SQL が `is_scratched` で**絞っていない**ことをソースで固定する。
+    絞ると「取消馬を含むプールが付けたオッズ」を、その馬がいない前提で
+    正規化することになる。
+    """
+    src = open(os.path.join(ROOT, 'xpool', 'eval_xpool.py'), encoding='utf-8').read()
+    i = src.index('def load(')
+    j = src.index('def ratios(')
+    body = src[i:j]
+    k = body.index("from odds_snapshots where tansho > 0")
+    line = body[body.rindex('\n', 0, k) + 1:body.index('\n', k)]
+    assert 'is_scratched' not in line, (
+        f'単勝盤から取消馬を外している（単勝Σが壊れる）: {line.strip()}')
+
+
+def test_market_win_probs_does_not_take_a_scratched_filter():
+    """同じ間違いを `fair_price` 側でもやらない。"""
+    import inspect
+    sig = inspect.signature(fp.market_win_probs)
+    assert 'scratched' not in sig.parameters, (
+        '盤から取消馬を外す入口を作らない（単勝Σが壊れる）')

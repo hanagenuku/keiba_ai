@@ -69,6 +69,15 @@ def load():
             b['fuku'][n] = float(r['fukusho'])
         if r['fukusho_min'] and r['fukusho_min'] > 0:
             b['fmin'][n] = float(r['fukusho_min'])
+
+    # 🔴 出走しなかった馬（2026-12-20）。オッズページには取消馬の行が**オッズ付きで
+    #    残る**。⚠ 盤から外さないこと（外すと単勝Σが壊れる。72レースの中央値
+    #    1.2687 → 1.2467、最悪の1レースは 0.9565＝ありえない値）。直すのは決済で、
+    #    非出走馬の馬券は JRA では**返還**される（元本が戻る）。
+    scr = {}
+    for r in c.execute("select race_id, horse_num from odds_snapshots "
+                       "where is_scratched = 1 group by 1, 2"):
+        scr.setdefault(r['race_id'], set()).add(int(r['horse_num']))
     c.close()
 
     rows = []
@@ -104,6 +113,7 @@ def load():
             continue
         rows.append({'id': rid, 'src': b['src'], 'ym': b['ym'],
                      'tan': tan, 'fuku': fuku, 'fmin': b['fmin'],
+                     'scr': scr.get(rid, set()),
                      'pay': p, 'n': n, 'tan_book': tb, 'fuku_book': fb})
     return rows, drop
 
@@ -128,6 +138,11 @@ def bet_race(r, k, side='mid', boost=None):
         return 0.0, 0.0, []
     ret = 0.0
     for n in picks:
+        # 🔴 非出走馬の馬券は返還される（2026-12-20）。`pay` に行が無いので
+        #    0円＝全損として数えていた。注入（対照群B）も返還にはかけない。
+        if n in r.get('scr', ()):
+            ret += 100.0
+            continue
         v = r['pay'].get(n, 0.0)
         if boost and n in boost:
             v *= (1.0 + INJECT)
