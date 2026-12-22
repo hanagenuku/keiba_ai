@@ -88,6 +88,19 @@ def load():
         tan.setdefault(r['race_id'], {}).setdefault(
             r['captured_at'], {})[int(r['horse_num'])] = float(r['tansho'])
 
+    # 🔴 出走しなかった馬（2026-12-20）。JRAのオッズページには取消馬の行が
+    #    **オッズ付きで残り**、締切1〜2分前まで載ったままになる。
+    #    ⚠ **盤から外してはいけない。** 外すと単勝Σが壊れる（実測: 72レースの
+    #      中央値 1.2687 → 1.2467、最悪の1レースは **0.9565**＝物理的にありえない）。
+    #      あのオッズは「その馬を含むプール」が付けた値なので、抜いて正規化すると
+    #      存在しなかった盤の確率になる。盤はそのまま使う。
+    #    🔴 直すのは**決済のほう**。非出走馬を含む買い目は JRA では**返還**される。
+    #      `pay` に行が無いので従来は0円＝全損として数えていた（ROIを下振れさせる）。
+    scr = {}
+    for r in c.execute("select race_id, horse_num from odds_snapshots "
+                       "where is_scratched = 1 group by 1, 2"):
+        scr.setdefault(r['race_id'], set()).add(int(r['horse_num']))
+
     pay = {}
     for r in c.execute("select race_id, bet_type, combo, payout from race_dividends"):
         pay.setdefault((r['race_id'], r['bet_type']), {})[r['combo']] = float(r['payout'])
@@ -125,6 +138,7 @@ def load():
         if any((v[0] or 0) < 1.0 for v in p['combos'].values()):
             bump('オッズ1.0未満'); continue
         out.append({'id': rid, 'cap': cap, 'bt': bt, 'tan': tb_map,
+                    'scr': scr.get(rid, set()),
                     'combos': p['combos'], 'pay': pk,
                     'mtp': m['minutes_to_post'], 'n_horses': m['n_horses'],
                     'date': rid[:8], 'tan_book': tb})
@@ -149,12 +163,29 @@ def ratios(r, side='min'):
     return out
 
 
+def _refunded(r, combo):
+    """非出走馬を含む買い目か。JRAはこの馬券を**返還**する（元本が戻る）。"""
+    if not r.get('scr'):
+        return False
+    try:
+        nums = {int(x) for x in str(combo).split('-')}
+    except ValueError:
+        return False
+    return bool(nums & r['scr'])
+
+
 def bet_race(r, k, side='min', boost=None):
     picks = [c for c, v in ratios(r, side).items() if v >= k]
     if not picks:
         return 0.0, 0.0, []
     ret = 0.0
     for c in picks:
+        # 🔴 返還は「外れ」ではない。元本100円がそのまま戻る（2026-12-20）。
+        #    `pay` に行が無いので 0円＝全損として数えていた（ROI が下振れする）。
+        #    注入（対照群B）も返還にはかけない。
+        if _refunded(r, c):
+            ret += 100.0
+            continue
         v = r['pay'].get(c, 0.0)
         if boost and c in boost:
             v *= (1.0 + INJECT)
