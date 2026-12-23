@@ -37,20 +37,26 @@ START = (2024 - 2023) * 12 + 3
 SPLIT = (2025 - 2023) * 12 + 9
 
 
-def flags(u):
+_c = X.tocsc()
+ROWS = [np.flatnonzero(m == t) for t in range(nm_)]
+XM = [_c[:, r].tocsr() for r in ROWS]
+
+
+def flags(u, lists=tuple(LP), start=START):
     U = (X @ sp.csr_matrix((u, (np.arange(len(e)), m)), shape=(len(e), nm_))).toarray()
     sd = u[pool].std()
     out = {k: np.zeros(len(e), np.int8) for k in LP}
-    for t in range(START, nm_):
+    for t in range(start, nm_):
         n, s = N[:, t - 12:t].sum(1), U[:, t - 12:t].sum(1)
         # 期間の水準差を引く
         w = pool & (m >= t - 12) & (m < t)
         s = s - n * u[w].mean()
-        rows = np.flatnonzero(m == t)
-        for k, (kk, mt) in LP.items():
+        rows = ROWS[t]
+        for k in lists:
+            kk, mt = LP[k]
             up, dn, _ = Y.pick_lists(names, n, s, sd, kk, mt)
-            a = np.asarray(X[up][:, rows].sum(0)).ravel() > 0 if up else np.zeros(len(rows), bool)
-            b = np.asarray(X[dn][:, rows].sum(0)).ravel() > 0 if dn else np.zeros(len(rows), bool)
+            a = np.asarray(XM[t][up].sum(0)).ravel() > 0 if up else np.zeros(len(rows), bool)
+            b = np.asarray(XM[t][dn].sum(0)).ravel() > 0 if dn else np.zeros(len(rows), bool)
             out[k][rows] = a.astype(int) - b.astype(int)
     return out
 
@@ -106,7 +112,7 @@ for _ in range(200):
     q = np.lexsort((rng.random(len(e)), cell))
     pi = np.empty(len(e), int)
     pi[order] = q
-    s = choose(key(flags(u[pi])[best[0]], best[1]))
+    s = choose(key(flags(u[pi], (best[0],), SPLIT)[best[0]], best[1]))
     null.append(stats(s, SPLIT, nm_, pay[pi])[0] - stats(base, SPLIT, nm_, pay[pi])[0])
 null = np.array(null)
 P = (1 + (null >= d_pay).sum()) / 201
