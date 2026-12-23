@@ -98,10 +98,48 @@ def test_attach_only_adds_yugami(hist_path, tmp_path, monkeypatch):
     before = copy.deepcopy(app)
     assert Y.attach_to_app(app, cards, str(tmp_path), hist_path) > 0
     y = app.pop('yugami')
-    rows = [z for r in app['races']['東京'] for z in r.pop('yugami')]
+    rows = [z for r in app['races']['東京'] for z in r.pop('yugami')['horses']]
     assert app == before and y['note'] and y['month'] == '2026-02'
     assert all(Y.POP_LO <= z['n'] <= Y.POP_HI and z['side'] in ('up', 'down') and z['why'] for z in rows)
     json.dumps(y)
+
+
+def _hs(odds):
+    return [{'n': i + 1, 'name': f'馬{i + 1}', 'pop': i + 1, 'odds': o, 'rl_rank': i + 1} for i, o in enumerate(odds)]
+
+
+def test_watch_rules():
+    odds = [2.0, 5.0, 6.0, 9.0, 10.0, 20.0, 30.0, 50.0, 60.0]
+    lab = {n: ('良い',) if n in (3, 5, 9) else ('悪い',) for n in range(1, 10)}
+    t = ({'良い': 1., '悪い': -1.}, {'悪い': -2., '良い': 1.}, -1.5)
+    ab = {n: n for n in range(1, 10)}
+    z = Y.watch_race(_hs(odds), lab, t, ab)
+    assert z['fav'] == {'n': 1, 'name': '馬1', 'why': ['悪い'], 'honmei': True}
+    assert [(p['low'], p['high']) for p in z['pairs']] == [(2, 3), (4, 5)]     # 9番人気は使わない
+    assert Y.watch_race(_hs(odds), lab, t, {**ab, 5: 6})['pairs'] == z['pairs'][:1]      # 能力6位は外す
+    assert Y.watch_race(_hs([2., 5., 6.6] + odds[3:]), lab, t, ab)['pairs'] == z['pairs'][1:]   # 1.3倍を超えたら外す
+    assert Y.watch_race(_hs(odds[:7]), lab, t, ab) == {'fav': None, 'pairs': []}
+    assert Y.watch_race(_hs([0] * 9), lab, t, ab) == {'fav': None, 'pairs': []}   # オッズ未取得
+
+
+def test_watch_record_keeps_first_version_and_is_scored(hist_path, tmp_path, monkeypatch):
+    for k, v in (('MIN_N', 60), ('FAV_MIN_N', 10)):
+        monkeypatch.setattr(Y, k, v)
+    (tmp_path / 'data').mkdir()
+    hist = Y.load_history(hist_path)
+    rids = [r for r in hist.race_id.unique() if r.startswith('20260228')]
+    cards = [_card(hist, r) for r in rids]
+    mk = lambda f: {'races': {'東京': [{'race_id': c['id'], 'horses': [
+        {'n': h['num'], 'name': h['name'], 'pop': f(h['num']), 'odds': 1.5 + f(h['num']), 'rl_rank': f(h['num'])} for h in c['horses']]} for c in cards]}}
+    b = str(tmp_path)
+    Y.attach_to_app(mk(lambda n: n), cards, b, hist_path, skip_ids={rids[2]})
+    w = copy.deepcopy(Y.load_log(b)['watch'])
+    assert set(w) == set(rids[:2]) and all(z['fav_n'] == 1 for z in w.values())
+    Y.attach_to_app(mk(lambda n: 13 - n), cards, b, hist_path, skip_ids={rids[2]})
+    assert Y.load_log(b)['watch'] == w
+    log = Y.update_log(b, hist_path, '2026-02')
+    t = log['watch_total']
+    assert t['weak']['n'] + t['other']['n'] == 2 and all('res' in z for z in log['watch'].values())
 
 
 def test_bets_do_not_read_yugami():

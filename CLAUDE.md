@@ -119,7 +119,7 @@
 
 ### 📡 ゆがみレーダー（2026-12-24）
 
-直近12か月で「同じ人気の馬より複勝回収率が高い／低い」条件を毎月10個ずつ選び、出走表の下に出す（`src/features/yugami.py`・`data/yugami_log.json`）。一覧は月ごとに固定し、夜の結果取得で採点する。🔴 **印・rl_rank・確率・買い目には使わない**（相手の並べ替えは測って不合格・`yugami/RESULTS.md`。`tests/test_yugami.py` が固定）。
+直近12か月で「同じ人気の馬より複勝回収率が高い／低い」条件を毎月10個ずつ選び、出走表の下に出す（`src/features/yugami.py`・`data/yugami_log.json`）。一覧は月ごとに固定し、夜の結果取得で採点する。同じ枠に **◎注意**（1番人気が期待外れになりやすい条件・`RESULTS_WEAKFAV.md`）と **拮抗**（オッズ1.3倍以内で能力上位・`RESULTS_BALANCED.md`）も出し、その日最初の版を `watch` に残して夜に採点する。🔴 **印・rl_rank・確率・買い目には使わない**（3案とも測って不合格・`yugami/RESULTS*.md`。`tests/test_yugami.py` が固定）。
 
 ### 未解決の欠陥（知ったうえで触る）
 

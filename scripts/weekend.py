@@ -424,7 +424,8 @@ def refresh_today(sess, hist_path, avg_bias, jst_now):
     # ゆがみレーダー（2026-12-24・表示と記録だけ。印と買い目は変えない）。失敗しても予想は止めない。
     try:
         from src.features.yugami import attach_to_app
-        print(f'📡 ゆがみレーダー: 該当 {attach_to_app(app_data, races, ROOT, hist_path)}頭')
+        _done = {r['id'] for r in started} | {r['id'] for r in unknown}
+        print(f'📡 ゆがみレーダー: 該当 {attach_to_app(app_data, races, ROOT, hist_path, skip_ids=_done)}頭')
     except Exception as e:
         print(f'⚠ ゆがみレーダーの付与に失敗（予想には影響なし）: {e}')
 

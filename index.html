@@ -137,6 +137,7 @@ body{font-family:-apple-system,'Hiragino Sans',sans-serif;background:var(--bg);c
 .yug summary{cursor:pointer;font-size:11px}
 .yug .up{color:#1e7e34;font-weight:700}
 .yug .dn{color:#b03a2e;font-weight:700}
+.yug .eq{color:#1f5f99;font-weight:700}
 .yug small{color:#5b6b76;font-size:10px}
 .mk-star{background:#f1c40f;color:#5a4300}
 .star-note{margin:6px 14px 2px;padding:6px 8px;background:#fff8dc;border-left:3px solid #f1c40f;border-radius:3px;font-size:10px;line-height:1.5;color:#5a4300}
@@ -1318,22 +1319,33 @@ function _axEntry(tag, label, key, prob, odds) {
 
 // 📡 ゆがみレーダーの表示。文面・判定はサーバ（src/features/yugami.py）が決め、ここは並べるだけ。
 function yugamiRaceHtml(race, y) {
-  if (!y || !Array.isArray(race.yugami)) return '';
+  const z = race.yugami;
+  if (!y || !z || !Array.isArray(z.horses)) return '';
+  const sg = v => (v > 0 ? '+' : '') + v + 'pt';
   const line = r => '<div><span class="' + (r.side === 'up' ? 'up">おいしい傾向' : 'dn">売れすぎ傾向') + '</span> '
     + r.n + '番 ' + r.name + '<br><small>' + r.why + '</small></div>';
   const list = (t, a) => '<div style="margin-top:4px"><b>' + t + '</b><br>'
-    + (a || []).map(r => r.name + '（' + (r.diff > 0 ? '+' : '') + r.diff + 'pt）').join('<br>') + '</div>';
-  const f = y.faded || {}, s = y.last_score;
+    + (a || []).map(r => r.name + '（' + sg(r.diff) + '）').join('<br>') + '</div>';
+  const fv = z.fav ? '<div><span class="dn">' + (z.fav.honmei ? '◎注意' : '1番人気注意') + '</span> ' + z.fav.n + '番 ' + z.fav.name
+    + '<br><small>' + z.fav.why.join('／') + '</small></div>' : '';
+  const pr = (z.pairs || []).map(p => '<div><span class="eq">拮抗</span> ' + p.low + '番 ' + p.low_name + ' と ' + p.high + '番 ' + p.high_name
+    + '<br><small>条件はオッズの高い ' + p.high + '番が有利</small></div>').join('');
+  const f = y.faded || {}, s = y.last_score, w = y.watch_total;
   const fd = (f.up || []).concat(f.down || []);
   const sc = s && s.up && s.down && s.up.diff != null && s.down.diff != null
-    ? '<div style="margin-top:4px"><b>' + s.month + ' の採点</b><br>おいしい ' + (s.up.diff > 0 ? '+' : '') + s.up.diff
-      + 'pt／売れすぎ ' + (s.down.diff > 0 ? '+' : '') + s.down.diff + 'pt</div>' : '';
-  return '<div class="yug"><b>📡 ゆがみレーダー</b>'
-    + (race.yugami.length ? race.yugami.map(line).join('') : '<div>該当する馬はいません</div>')
-    + '<small>' + y.note + '</small>'
-    + '<details><summary>今月の条件一覧と採点</summary><small>数字は直前12か月の回収率の差です。差が大きい条件を選んでいるので、実力より大きめに出ます。</small>' + list('おいしい', y.up) + list('売れすぎ', y.down)
+    ? '<div style="margin-top:4px"><b>' + s.month + ' の採点</b><br>おいしい ' + sg(s.up.diff) + '／売れすぎ ' + sg(s.down.diff) + '</div>' : '';
+  const g = (t, a) => t + ' ' + a.n + '頭: 3着内 ' + a.top3 + '%・複勝回収 ' + a.roi + '%';
+  const wt = w ? [['◎注意の1番人気', w.weak], ['それ以外の1番人気', w.other], ['拮抗のオッズ高い側', w.pair_high], ['拮抗のオッズ低い側', w.pair_low]]
+    .filter(a => a[1] && a[1].n > 0).map(a => g(a[0], a[1])).join('<br>') : '';
+  const any = fv || pr || z.horses.length;
+  return '<div class="yug"><b>📡 ゆがみレーダー</b>' + fv + pr + z.horses.map(line).join('')
+    + (any ? '' : '<div>該当する馬はいません</div>')
+    + (fv ? '<small>' + y.watch_note.fav + '</small><br>' : '') + (pr ? '<small>' + y.watch_note.pair + '</small><br>' : '')
+    + (z.horses.length ? '<small>' + y.note + '</small>' : '')
+    + '<details><summary>今月の条件一覧と採点</summary><small>数字は直前12か月の回収率の差です。差が大きい条件を選んでいるので、実力より大きめに出ます。</small>'
+    + list('おいしい', y.up) + list('売れすぎ', y.down)
     + (fd.length ? '<div style="margin-top:4px"><b>一覧から消えた条件</b><br>' + fd.join('<br>') + '</div>' : '')
-    + sc + '</details></div>';
+    + sc + (wt ? '<div style="margin-top:4px"><b>記録開始からの成績</b><br>' + wt + '</div>' : '') + '</details></div>';
 }
 
 function buildAxisBetsJS(horses, probs, oddsMap) {
