@@ -133,6 +133,11 @@ body{font-family:-apple-system,'Hiragino Sans',sans-serif;background:var(--bg);c
 .mk-推{background:#8e44ad;color:#fff}
 .mk-高{background:#27ae60;color:#fff}
 .mk-穴{background:#e67e22;color:#fff}
+.yug{margin:6px 14px 2px;padding:6px 8px;background:#eef6fb;border-left:3px solid #2980b9;border-radius:3px;font-size:11px;line-height:1.6;color:#1f3a4d}
+.yug summary{cursor:pointer;font-size:11px}
+.yug .up{color:#1e7e34;font-weight:700}
+.yug .dn{color:#b03a2e;font-weight:700}
+.yug small{color:#5b6b76;font-size:10px}
 .mk-star{background:#f1c40f;color:#5a4300}
 .star-note{margin:6px 14px 2px;padding:6px 8px;background:#fff8dc;border-left:3px solid #f1c40f;border-radius:3px;font-size:10px;line-height:1.5;color:#5a4300}
 .htbl td.col-name .mk-star{margin-right:2px}
@@ -1311,6 +1316,26 @@ function _axEntry(tag, label, key, prob, odds) {
            ev: odds ? _axRound(prob * odds, 2) : 0.0 };
 }
 
+// 📡 ゆがみレーダーの表示。文面・判定はサーバ（src/features/yugami.py）が決め、ここは並べるだけ。
+function yugamiRaceHtml(race, y) {
+  if (!y || !Array.isArray(race.yugami)) return '';
+  const line = r => '<div><span class="' + (r.side === 'up' ? 'up">おいしい傾向' : 'dn">売れすぎ傾向') + '</span> '
+    + r.n + '番 ' + r.name + '<br><small>' + r.why + '</small></div>';
+  const list = (t, a) => '<div style="margin-top:4px"><b>' + t + '</b><br>'
+    + (a || []).map(r => r.name + '（' + (r.diff > 0 ? '+' : '') + r.diff + 'pt）').join('<br>') + '</div>';
+  const f = y.faded || {}, s = y.last_score;
+  const fd = (f.up || []).concat(f.down || []);
+  const sc = s && s.up && s.down && s.up.diff != null && s.down.diff != null
+    ? '<div style="margin-top:4px"><b>' + s.month + ' の採点</b><br>おいしい ' + (s.up.diff > 0 ? '+' : '') + s.up.diff
+      + 'pt／売れすぎ ' + (s.down.diff > 0 ? '+' : '') + s.down.diff + 'pt</div>' : '';
+  return '<div class="yug"><b>📡 ゆがみレーダー</b>'
+    + (race.yugami.length ? race.yugami.map(line).join('') : '<div>該当する馬はいません</div>')
+    + '<small>' + y.note + '</small>'
+    + '<details><summary>今月の条件一覧と採点</summary><small>数字は直前12か月の回収率の差です。差が大きい条件を選んでいるので、実力より大きめに出ます。</small>' + list('おいしい', y.up) + list('売れすぎ', y.down)
+    + (fd.length ? '<div style="margin-top:4px"><b>一覧から消えた条件</b><br>' + fd.join('<br>') + '</div>' : '')
+    + sc + '</details></div>';
+}
+
 function buildAxisBetsJS(horses, probs, oddsMap) {
   const out = { win: [], wide: [], quinella: [], trio: [], summary: {} };
   const axis = horses.find(h => h.rl_rank === 1);
@@ -2163,6 +2188,8 @@ function render() {
         html += '<div class="star-note"><span class="mk mk-star">☆</span> '
               + race.star.n + '番 ' + (race.star.name || '') + '：' + _starTitle + '</div>';
       }
+      // 📡 ゆがみレーダー（2026-12-24・参考表示）。サーバが付けた結果をそのまま出す。印と買い目は変えない。
+      html += yugamiRaceHtml(race, D && D.yugami);
       if (race.race_id) {
         html += '<div style="padding:6px 14px;text-align:center">';
         html += '<button class="odds-btn" onclick="fetchFreshOdds(\''+k+'\', this)">🔄 直前オッズ取得</button>';

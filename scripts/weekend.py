@@ -421,6 +421,13 @@ def refresh_today(sess, hist_path, avg_bias, jst_now):
                            odds_updated_count=n_odds, parse_failures=parse_failures,
                            same_day=True)
 
+    # ゆがみレーダー（2026-12-24・表示と記録だけ。印と買い目は変えない）。失敗しても予想は止めない。
+    try:
+        from src.features.yugami import attach_to_app
+        print(f'📡 ゆがみレーダー: 該当 {attach_to_app(app_data, races, ROOT, hist_path)}頭')
+    except Exception as e:
+        print(f'⚠ ゆがみレーダーの付与に失敗（予想には影響なし）: {e}')
+
     # 発走済みレースは「その時に何を推奨したか」の記録なので、当日の後続runで
     # 書き換えない（latest.json のgit履歴が実際の推奨と食い違うのを防ぐ）。
     started_ids = {r['id'] for r in started} | {r['id'] for r in unknown}

@@ -23,7 +23,7 @@ JOCKEY_PRIOR_N, JOCKEY_PRIOR_P = 50, 0.21
 LOCAL = ('札幌', '函館', '福島', '新潟', '小倉')
 LEFT = ('東京', '中京', '新潟')
 _CLASS = (('新馬', 0), ('未勝利', 0), ('1勝', 1), ('2勝', 2), ('3勝', 3), ('OP', 4), ('オープン', 4),
-          ('G1', 4), ('G2', 4), ('G3', 4), ('リステッド', 4))
+          ('G1', 4), ('G2', 4), ('G3', 4), ('リステッド', 4), ('重賞', 4))
 COLS = ['race_id', 'date', 'racecourse', 'distance', 'surface', 'horse_num', 'horse_name', 'jockey',
         'weight_load', 'sex', 'age', 'corner_all', 'agari_rank', 'time_diff_sec', 'place', 'popularity',
         'fukusho_payout', 'race_class']
@@ -185,3 +185,182 @@ def horse_labels(x):
 
 def match(labels, names):
     return [nm for nm in names if all(p in labels for p in nm.split(' × '))]
+
+
+# ── 毎月の一覧と採点 ────────────────────────────────────────────────────────
+# 🔴 買い目の順番には使わない（2026-12-24 に測って不合格・`yugami/RESULTS.md`）。表示と記録だけ。
+TOP_K = 10
+KEEP_MONTHS = 24
+NOTE = ('直近12か月で、同じ人気の馬より複勝回収率が高かった／低かった条件です。'
+        '過去の検証では、これで相手を選んでも成績は良くなりませんでした。'
+        '参考表示で、印と買い目には使っていません。')
+
+
+def log_path(base_dir):
+    return os.path.join(base_dir, 'data', 'yugami_log.json')
+
+
+def load_log(base_dir):
+    try:
+        with open(log_path(base_dir), encoding='utf-8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {'months': {}}
+
+
+def _save_log(base_dir, log):
+    keep = sorted(log['months'])[-KEEP_MONTHS:]
+    log['months'] = {k: log['months'][k] for k in keep}
+    path = log_path(base_dir)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(log, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def _prepare(tagged):
+    e = tagged[eligible(tagged)].reset_index(drop=True)
+    u, v = residuals(e)
+    return e, u, v, e.popularity.between(POP_LO, POP_HI).to_numpy()
+
+
+def build_month(prep, month):
+    """`month`('YYYY-MM') の一覧。**その月より前の12か月だけ**で作る。"""
+    e, u, v, pool = prep
+    start = pd.Timestamp(month + '-01')
+    w = pool & (e.date < start).to_numpy() & (e.date >= start - pd.DateOffset(months=WINDOW_MONTHS)).to_numpy()
+    if w.sum() < MIN_N:
+        return None
+    x = e[w].reset_index(drop=True)
+    uu, vv = u[w] - u[w].mean(), v[w] - v[w].mean()
+    names, idx = [], []
+    for nm, i in signal_masks(x):
+        if len(i) >= MIN_N:
+            names.append(nm)
+            idx.append(i)
+    n = np.array([len(i) for i in idx])
+    s = np.array([uu[i].sum() for i in idx])
+    up, dn, _ = pick_lists(names, n, s, u[pool].std(), TOP_K, 0.)
+    row = lambda i: {'name': names[i], 'n': int(n[i]), 'diff': round(float(vv[idx[i]].mean()), 1)}
+    return {'up': [row(i) for i in up], 'down': [row(i) for i in dn], 'rows': int(w.sum())}
+
+
+def score_month(prep, month, entry):
+    """その月の実績で採点する（一覧は変えない）。該当馬が無ければ None。"""
+    e, _u, v, pool = prep
+    m = pool & (e.date.dt.strftime('%Y-%m') == month).to_numpy()
+    if not m.any():
+        return None
+    x = e[m].reset_index(drop=True)
+    vv = v[m] - v[m].mean()
+    pay = x.fukusho_payout.where(x.place <= 3, 0.).fillna(0.).to_numpy(float)
+    labels = horse_labels(x)
+    out = {}
+    for side in ('up', 'down'):
+        nm = [r['name'] for r in entry[side]]
+        i = np.array([bool(match(l, nm)) for l in labels])
+        out[side] = ({'n': int(i.sum()), 'roi': round(float(pay[i].mean()), 1), 'diff': round(float(vv[i].mean()), 1)}
+                     if i.any() else {'n': 0, 'roi': None, 'diff': None})
+    return out
+
+
+def update_log(base_dir, hist_path, month, score_back=2, tagged=None):
+    """無い月の一覧を作り、直近の月を採点して保存する。既にある一覧は書き換えない。"""
+    log = load_log(base_dir)
+    prep = _prepare(tagged if tagged is not None else tag_frame(load_history(hist_path)))
+    if month not in log['months']:
+        entry = build_month(prep, month)
+        if entry:
+            log['months'][month] = entry
+    for k in sorted(log['months'])[-(score_back + 1):]:
+        sc = score_month(prep, k, log['months'][k])
+        if sc:
+            log['months'][k]['score'] = sc
+    _save_log(base_dir, log)
+    return log
+
+
+def faded(log, month, back=6):
+    """直近6か月の一覧に2回以上入ったのに、今月は消えた条件。"""
+    ks = [k for k in sorted(log['months']) if k < month][-back:]
+    out = {}
+    for side in ('up', 'down'):
+        now = {r['name'] for r in log['months'][month][side]}
+        cnt = {}
+        for k in ks:
+            for r in log['months'][k][side]:
+                cnt[r['name']] = cnt.get(r['name'], 0) + 1
+        out[side] = [n for n, c in sorted(cnt.items(), key=lambda z: -z[1]) if c >= 2 and n not in now][:5]
+    return out
+
+
+# ── 当日の馬への当てはめ ────────────────────────────────────────────────────
+def _iso(d):
+    s = str(d).replace('-', '')
+    return f'{s[:4]}-{s[4:6]}-{s[6:8]}'
+
+
+def races_to_rows(races):
+    """出馬表（本番の race dict）を `load_history` と同じ列の行にする。結果の列は空。"""
+    rows = []
+    for r in races:
+        for h in r.get('horses') or []:
+            num = h.get('num', h.get('post_position'))
+            if num is None:
+                continue
+            rows.append({'race_id': r['id'], 'date': _iso(r['date']), 'racecourse': r.get('racecourse'),
+                         'distance': r.get('distance'), 'surface': r.get('surface'), 'horse_num': num,
+                         'horse_name': h.get('name'), 'jockey': h.get('jockey'), 'weight_load': h.get('weight_load'),
+                         'sex': h.get('sex'), 'age': h.get('age'),
+                         'race_class': r.get('race_class') or r.get('class')})
+    return pd.DataFrame(rows, columns=COLS)
+
+
+def tag_races(races, hist):
+    """当日のレースに条件を付ける。返り値 {(race_id, 馬番): 水準名の集合}。"""
+    rows = races_to_rows(races)
+    if rows.empty:
+        return {}
+    first = rows.date.min()
+    past = hist[hist.date.astype(str) < first]           # 当日以降の行は使わない
+    x = tag_frame(pd.concat([past.astype(object), rows.astype(object)], ignore_index=True))
+    x = x[x.race_id.isin(set(rows.race_id)) & (x.date >= pd.Timestamp(first))]
+    return dict(zip(zip(x.race_id, x.horse_num.astype(int)), horse_labels(x)))
+
+
+def attach_to_app(app_data, races, base_dir, hist_path):
+    """latest.json に、その月の一覧（`yugami`）と各レースの該当馬（`race['yugami']`）を足す。
+
+    🔴 印・rl_rank・確率・買い目には触らない（`tests/test_yugami.py` が固定）。
+    """
+    if not races:
+        return 0
+    hist = load_history(hist_path)
+    month = _iso(races[0]['date'])[:7]
+    log = load_log(base_dir)
+    if month not in log['months']:
+        log = update_log(base_dir, hist_path, month, tagged=tag_frame(hist))
+    entry = log['months'].get(month)
+    if not entry:
+        return 0
+    up, dn = [r['name'] for r in entry['up']], [r['name'] for r in entry['down']]
+    tags = tag_races(races, hist)
+    hit = 0
+    for lst in (app_data.get('races') or {}).values():
+        for r in lst:
+            rows = []
+            for h in r.get('horses') or []:
+                pop = h.get('pop')
+                if not isinstance(pop, int) or not POP_LO <= pop <= POP_HI:
+                    continue
+                lab = tags.get((r.get('race_id'), h.get('n')), frozenset())
+                a, b = match(lab, up), match(lab, dn)
+                if bool(a) != bool(b):                    # 両方に当たる馬は中立
+                    rows.append({'n': h['n'], 'name': h['name'], 'side': 'up' if a else 'down', 'why': (a or b)[0]})
+            r['yugami'] = rows
+            hit += len(rows)
+    prev = [k for k in sorted(log['months']) if k < month and log['months'][k].get('score')][-1:]
+    app_data['yugami'] = {'month': month, 'up': entry['up'], 'down': entry['down'], 'faded': faded(log, month),
+                          'last_score': dict(log['months'][prev[0]]['score'], month=prev[0]) if prev else None,
+                          'note': NOTE}
+    return hit
