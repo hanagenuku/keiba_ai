@@ -128,6 +128,7 @@
 | `spaia/` | SPAIA 順番待ちスコア | 不採用 |
 | `betting/` | Betting Policy Gate 0・Step 1 | Step 1 で閉じた |
 | `mispricing/` | 市場の過大評価（②-A・P3-01） | 不採用 |
+| `yugami/` | ゆがみレーダー（条件ごとの直近12か月の回収率のずれ）で中穴の相手を並べ替える | 不採用。表示と記録だけ本番（`src/features/yugami.py`・`data/yugami_log.json`） |
 | `noryoku/` | 能力軸の分解（Phase 2） | 診断 |
 | `tenkai/` / `pace/` / `fpace/` / `lead/` | 展開・ペース・逃げの予測、コースの外挿 | 外挿は否定。展開は本番に接続済み |
 | `zansa/` | 市場残差の発走地点ずれ | 採用も棄却もできない（計測器の限界） |
