@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T09:04:31.070905+09:00",
+ "updated_at": "2026-12-26T12:03:26.350476+09:00",
  "entries": [
   {
    "date": "2026-10-10",
@@ -4712,6 +4712,27 @@
    "snapshot": "2026-12-26T08:51:59.946306+09:00",
    "odds_coverage": 0.955,
    "recorded_at": "2026-12-26T09:04:31.070745+09:00",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "race_id": "20261226_06_12",
+   "venue": "中山",
+   "race_num": 12,
+   "race_name": "グレイトフルステークス",
+   "num": 3,
+   "name": "ショウナンハヤナミ",
+   "pop": 1,
+   "solo_rank": 6,
+   "rl_rank": 1,
+   "odds": 3.1,
+   "conf": 51,
+   "verdict": "skip",
+   "in_scope": false,
+   "scope_reason": "平場でレース信頼度51（66未満）",
+   "snapshot": "2026-12-26T11:47:55.716566+09:00",
+   "odds_coverage": 0.955,
+   "recorded_at": "2026-12-26T12:03:26.350273+09:00",
    "result": null
   },
   {
