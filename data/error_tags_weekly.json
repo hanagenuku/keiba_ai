@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:46",
+  "updated_at": "2026-12-26 18:43",
   "entries": [
     {
       "race_id": "20260725_04_01",
@@ -39082,6 +39082,628 @@
           "prev_jockey": "小崎 綾也"
         }
       }
+    },
+    {
+      "race_id": "20261226_06_01",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1200,
+      "track_condition": "重",
+      "condition_key": "中山_ダート_short_重",
+      "tags": [
+        "position_bias",
+        "jockey_switch_win",
+        "escape_win"
+      ],
+      "details": {
+        "escape_win": {
+          "winner_num": 1
+        },
+        "position_bias": {
+          "bias": "outer",
+          "outer_count": 2
+        },
+        "jockey_switch_win": {
+          "horse_num": 1,
+          "new_jockey": "岩田 望来",
+          "prev_jockey": "△ 石田 拓郎"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_02",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1800,
+      "track_condition": "重",
+      "condition_key": "中山_ダート_mile_重",
+      "tags": [
+        "heavy_upset",
+        "mare_upset",
+        "style_miss",
+        "dist_ext_win"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 8,
+          "style": "追込",
+          "rl_rank": 11
+        },
+        "dist_ext_win": {
+          "horse_num": 10,
+          "prev": 1600,
+          "current": 1800,
+          "diff": 200
+        },
+        "heavy_upset": {
+          "horse_num": 8,
+          "popularity": 11
+        },
+        "mare_upset": {
+          "horse_num": 8,
+          "rl_rank": 11
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_03",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1200,
+      "track_condition": "重",
+      "condition_key": "中山_ダート_short_重",
+      "tags": [
+        "jockey_switch_win"
+      ],
+      "details": {
+        "jockey_switch_win": {
+          "horse_num": 10,
+          "new_jockey": "野中 悠太郎",
+          "prev_jockey": "大野 拓弥"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_04",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 2000,
+      "track_condition": "重",
+      "condition_key": "中山_芝_middle_重",
+      "tags": [
+        "class_miss",
+        "jockey_switch_win",
+        "style_miss",
+        "dist_ext_win"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 11,
+          "style": "先行",
+          "rl_rank": 6
+        },
+        "dist_ext_win": {
+          "horse_num": 11,
+          "prev": 1800,
+          "current": 2000,
+          "diff": 200
+        },
+        "jockey_switch_win": {
+          "horse_num": 11,
+          "new_jockey": "横山 武史",
+          "prev_jockey": "三浦 皇成"
+        },
+        "class_miss": {
+          "horse_num": 11,
+          "prev_class": "新馬",
+          "current_class": "未勝利",
+          "type": "promotion"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_01",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1200,
+      "track_condition": "重",
+      "condition_key": "阪神_ダート_short_重",
+      "tags": [
+        "escape_win"
+      ],
+      "details": {
+        "escape_win": {
+          "winner_num": 14
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_02",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1600,
+      "track_condition": "稍重",
+      "condition_key": "阪神_芝_mile_稍重",
+      "tags": [
+        "position_bias",
+        "jockey_switch_win",
+        "style_miss",
+        "dist_ext_win"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "inner",
+          "inner_count": 2
+        },
+        "style_miss": {
+          "horse_num": 15,
+          "style": "追込",
+          "rl_rank": 8
+        },
+        "dist_ext_win": {
+          "horse_num": 15,
+          "prev": 1400,
+          "current": 1600,
+          "diff": 200
+        },
+        "jockey_switch_win": {
+          "horse_num": 15,
+          "new_jockey": "幸 英明",
+          "prev_jockey": "田口 貫太"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_05",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 1600,
+      "track_condition": "重",
+      "condition_key": "中山_芝_mile_重",
+      "tags": [
+        "position_bias",
+        "mare_upset",
+        "style_miss",
+        "escape_win"
+      ],
+      "details": {
+        "escape_win": {
+          "winner_num": 3
+        },
+        "position_bias": {
+          "bias": "inner",
+          "inner_count": 2
+        },
+        "style_miss": {
+          "horse_num": 3,
+          "style": "逃げ",
+          "rl_rank": 6
+        },
+        "mare_upset": {
+          "horse_num": 3,
+          "rl_rank": 6
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_06",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1200,
+      "track_condition": "重",
+      "condition_key": "中山_ダート_short_重",
+      "tags": [
+        "position_bias"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "outer",
+          "outer_count": 2
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_07",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 2200,
+      "track_condition": "重",
+      "condition_key": "中山_芝_middle_重",
+      "tags": [
+        "position_bias",
+        "heavy_upset",
+        "jockey_switch_win",
+        "style_miss",
+        "dist_ext_win"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "outer",
+          "outer_count": 2
+        },
+        "style_miss": {
+          "horse_num": 4,
+          "style": "追込",
+          "rl_rank": 12
+        },
+        "dist_ext_win": {
+          "horse_num": 4,
+          "prev": 2000,
+          "current": 2200,
+          "diff": 200
+        },
+        "heavy_upset": {
+          "horse_num": 4,
+          "popularity": 12
+        },
+        "jockey_switch_win": {
+          "horse_num": 4,
+          "new_jockey": "菅原 明良",
+          "prev_jockey": "原 優介"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_08",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1800,
+      "track_condition": "重",
+      "condition_key": "中山_ダート_mile_重",
+      "tags": [
+        "class_miss",
+        "position_bias",
+        "mare_upset",
+        "jockey_switch_win",
+        "young_upset",
+        "style_miss"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "inner",
+          "inner_count": 2
+        },
+        "style_miss": {
+          "horse_num": 7,
+          "style": "先行",
+          "rl_rank": 7
+        },
+        "mare_upset": {
+          "horse_num": 7,
+          "rl_rank": 7
+        },
+        "young_upset": {
+          "horse_num": 7,
+          "rl_rank": 7
+        },
+        "jockey_switch_win": {
+          "horse_num": 7,
+          "new_jockey": "A.プーシャン",
+          "prev_jockey": "武藤 雅"
+        },
+        "class_miss": {
+          "horse_num": 4,
+          "prev_class": "未勝利",
+          "current_class": "1勝",
+          "type": "promotion"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_09",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 1200,
+      "track_condition": "稍重",
+      "condition_key": "中山_芝_short_稍重",
+      "tags": [
+        "dist_short_win",
+        "young_upset",
+        "style_miss"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 14,
+          "style": "追込",
+          "rl_rank": 12
+        },
+        "dist_short_win": {
+          "horse_num": 14,
+          "prev": 1600,
+          "current": 1200,
+          "diff": -400
+        },
+        "young_upset": {
+          "horse_num": 5,
+          "rl_rank": 7
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_11",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 2000,
+      "track_condition": "稍重",
+      "condition_key": "中山_芝_middle_稍重",
+      "tags": [
+        "style_miss",
+        "dist_ext_win"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 13,
+          "style": "追込",
+          "rl_rank": 7
+        },
+        "dist_ext_win": {
+          "horse_num": 13,
+          "prev": 1600,
+          "current": 2000,
+          "diff": 400
+        }
+      }
+    },
+    {
+      "race_id": "20261226_06_12",
+      "date": "2026-12-26",
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 2500,
+      "track_condition": "稍重",
+      "condition_key": "中山_芝_long_稍重",
+      "tags": [
+        "dist_short_win",
+        "mare_upset",
+        "jockey_switch_win",
+        "escape_win",
+        "young_upset",
+        "style_miss",
+        "dist_ext_win"
+      ],
+      "details": {
+        "escape_win": {
+          "winner_num": 1
+        },
+        "style_miss": {
+          "horse_num": 1,
+          "style": "逃げ",
+          "rl_rank": 9
+        },
+        "dist_short_win": {
+          "horse_num": 1,
+          "prev": 3000,
+          "current": 2500,
+          "diff": -500
+        },
+        "dist_ext_win": {
+          "horse_num": 7,
+          "prev": 1800,
+          "current": 2500,
+          "diff": 700
+        },
+        "mare_upset": {
+          "horse_num": 13,
+          "rl_rank": 7
+        },
+        "young_upset": {
+          "horse_num": 1,
+          "rl_rank": 9
+        },
+        "jockey_switch_win": {
+          "horse_num": 7,
+          "new_jockey": "大野 拓弥",
+          "prev_jockey": "横山 武史"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_06",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1400,
+      "track_condition": "重",
+      "condition_key": "阪神_ダート_short_重",
+      "tags": [
+        "position_bias"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "inner",
+          "inner_count": 2
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_07",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1800,
+      "track_condition": "重",
+      "condition_key": "阪神_ダート_mile_重",
+      "tags": [
+        "position_bias"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "outer",
+          "outer_count": 2
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_08",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1400,
+      "track_condition": "稍重",
+      "condition_key": "阪神_芝_short_稍重",
+      "tags": [
+        "class_miss",
+        "jockey_switch_win",
+        "dist_short_win",
+        "style_miss"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 7,
+          "style": "先行",
+          "rl_rank": 6
+        },
+        "dist_short_win": {
+          "horse_num": 4,
+          "prev": 1600,
+          "current": 1400,
+          "diff": -200
+        },
+        "jockey_switch_win": {
+          "horse_num": 7,
+          "new_jockey": "荻野 極",
+          "prev_jockey": "横山 武史"
+        },
+        "class_miss": {
+          "horse_num": 7,
+          "prev_class": "未勝利",
+          "current_class": "1勝",
+          "type": "promotion"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_09",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1400,
+      "track_condition": "重",
+      "condition_key": "阪神_ダート_short_重",
+      "tags": [
+        "position_bias",
+        "young_upset",
+        "style_miss"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "outer",
+          "outer_count": 2
+        },
+        "style_miss": {
+          "horse_num": 9,
+          "style": "差し",
+          "rl_rank": 6
+        },
+        "young_upset": {
+          "horse_num": 9,
+          "rl_rank": 6
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_10",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1800,
+      "track_condition": "重",
+      "condition_key": "阪神_ダート_mile_重",
+      "tags": [
+        "position_bias",
+        "style_miss",
+        "jockey_switch_win"
+      ],
+      "details": {
+        "position_bias": {
+          "bias": "inner",
+          "inner_count": 2
+        },
+        "style_miss": {
+          "horse_num": 2,
+          "style": "差し",
+          "rl_rank": 7
+        },
+        "jockey_switch_win": {
+          "horse_num": 2,
+          "new_jockey": "田山 旺佑",
+          "prev_jockey": "武 豊"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_11",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1400,
+      "track_condition": "稍重",
+      "condition_key": "阪神_芝_short_稍重",
+      "tags": [
+        "jockey_switch_win",
+        "dist_short_win",
+        "style_miss"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 6,
+          "style": "差し",
+          "rl_rank": 8
+        },
+        "dist_short_win": {
+          "horse_num": 6,
+          "prev": 2000,
+          "current": 1400,
+          "diff": -600
+        },
+        "jockey_switch_win": {
+          "horse_num": 6,
+          "new_jockey": "田口 貫太",
+          "prev_jockey": "横山 武史"
+        }
+      }
+    },
+    {
+      "race_id": "20261226_09_12",
+      "date": "2026-12-26",
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1800,
+      "track_condition": "稍重",
+      "condition_key": "阪神_芝_mile_稍重",
+      "tags": [
+        "jockey_switch_win",
+        "mare_upset",
+        "style_miss"
+      ],
+      "details": {
+        "style_miss": {
+          "horse_num": 13,
+          "style": "追込",
+          "rl_rank": 10
+        },
+        "mare_upset": {
+          "horse_num": 13,
+          "rl_rank": 10
+        },
+        "jockey_switch_win": {
+          "horse_num": 13,
+          "new_jockey": "角田 大和",
+          "prev_jockey": "武 豊"
+        }
+      }
     }
   ],
   "corrections": {
@@ -39113,7 +39735,7 @@
       "active_adjustments": []
     },
     "新潟_芝_short_良": {
-      "factor": 1.0932,
+      "factor": 1.0937,
       "n": 26,
       "top_tags": [
         {
@@ -39142,7 +39764,7 @@
           "tag": "mare_upset",
           "count": 15,
           "local_rate": 0.577,
-          "base_rate": 0.362
+          "base_rate": 0.36
         },
         {
           "tag": "dist_ext_win",
@@ -39180,7 +39802,7 @@
       "active_adjustments": []
     },
     "中京_芝_short_良": {
-      "factor": 1.0525,
+      "factor": 1.0533,
       "n": 29,
       "top_tags": [
         {
@@ -39209,12 +39831,12 @@
           "tag": "mare_upset",
           "count": 16,
           "local_rate": 0.552,
-          "base_rate": 0.362
+          "base_rate": 0.36
         }
       ]
     },
     "中京_芝_middle_良": {
-      "factor": 1.099,
+      "factor": 1.0985,
       "n": 33,
       "top_tags": [
         {
@@ -39248,7 +39870,7 @@
       ]
     },
     "中京_ダート_mile_良": {
-      "factor": 1.0504,
+      "factor": 1.0496,
       "n": 22,
       "top_tags": [
         {
@@ -39277,7 +39899,7 @@
           "tag": "young_upset",
           "count": 5,
           "local_rate": 0.227,
-          "base_rate": 0.151
+          "base_rate": 0.152
         }
       ]
     },
@@ -39311,7 +39933,7 @@
           "tag": "position_bias",
           "count": 14,
           "local_rate": 0.636,
-          "base_rate": 0.478
+          "base_rate": 0.479
         }
       ]
     },
@@ -39370,7 +39992,7 @@
       "active_adjustments": []
     },
     "新潟_ダート_mile_良": {
-      "factor": 1.0324,
+      "factor": 1.0327,
       "n": 22,
       "top_tags": [
         {
@@ -39404,7 +40026,7 @@
       ]
     },
     "新潟_ダート_short_良": {
-      "factor": 1.1393,
+      "factor": 1.1405,
       "n": 20,
       "top_tags": [
         {
@@ -39433,7 +40055,7 @@
           "tag": "mare_upset",
           "count": 11,
           "local_rate": 0.55,
-          "base_rate": 0.362
+          "base_rate": 0.36
         },
         {
           "tag": "dist_short_win",
@@ -39444,7 +40066,7 @@
       ]
     },
     "阪神_ダート_short_良": {
-      "factor": 1.0628,
+      "factor": 1.0632,
       "n": 23,
       "top_tags": [
         {
@@ -39478,7 +40100,7 @@
       ]
     },
     "阪神_ダート_mile_良": {
-      "factor": 1.0575,
+      "factor": 1.0567,
       "n": 21,
       "top_tags": [
         {
@@ -39507,12 +40129,12 @@
           "tag": "young_upset",
           "count": 5,
           "local_rate": 0.238,
-          "base_rate": 0.151
+          "base_rate": 0.152
         }
       ]
     },
     "阪神_芝_mile_良": {
-      "factor": 1.0541,
+      "factor": 1.0545,
       "n": 27,
       "top_tags": [
         {
@@ -39573,7 +40195,7 @@
       "active_adjustments": []
     },
     "東京_芝_middle_良": {
-      "factor": 1.0701,
+      "factor": 1.0704,
       "n": 21,
       "top_tags": [
         {
@@ -39634,7 +40256,7 @@
       "active_adjustments": []
     },
     "京都_芝_mile_良": {
-      "factor": 1.0735,
+      "factor": 1.0731,
       "n": 22,
       "top_tags": [
         {
@@ -39663,7 +40285,7 @@
           "tag": "position_bias",
           "count": 14,
           "local_rate": 0.636,
-          "base_rate": 0.478
+          "base_rate": 0.479
         },
         {
           "tag": "dist_ext_win",
@@ -39674,7 +40296,7 @@
       ]
     },
     "東京_芝_short_良": {
-      "factor": 1.1531,
+      "factor": 1.1544,
       "n": 20,
       "top_tags": [
         {
@@ -39703,7 +40325,7 @@
           "tag": "mare_upset",
           "count": 12,
           "local_rate": 0.6,
-          "base_rate": 0.362
+          "base_rate": 0.36
         },
         {
           "tag": "dist_short_win",
@@ -39714,7 +40336,7 @@
       ]
     },
     "東京_芝_mile_良": {
-      "factor": 1.0451,
+      "factor": 1.0455,
       "n": 43,
       "top_tags": [
         {
@@ -39775,7 +40397,7 @@
       "active_adjustments": []
     },
     "京都_ダート_mile_良": {
-      "factor": 1.0623,
+      "factor": 1.0626,
       "n": 33,
       "top_tags": [
         {
@@ -39809,7 +40431,7 @@
       ]
     },
     "京都_芝_short_良": {
-      "factor": 1.052,
+      "factor": 1.0528,
       "n": 20,
       "top_tags": [
         {
@@ -39838,7 +40460,7 @@
           "tag": "mare_upset",
           "count": 11,
           "local_rate": 0.55,
-          "base_rate": 0.362
+          "base_rate": 0.36
         }
       ]
     }
