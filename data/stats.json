@@ -65,19 +65,19 @@
     }
   ],
   "results_status": {
-    "last_date": "2026-12-26",
+    "last_date": "2026-12-27",
     "races": 23,
     "venues": [
       {
-        "name": "阪神",
+        "name": "中山",
         "races": 12
       },
       {
-        "name": "中山",
+        "name": "阪神",
         "races": 11
       }
     ],
-    "workflow_run_at": "2026-12-27T02:27:23Z",
+    "workflow_run_at": "2026-12-27T09:21:50Z",
     "workflow_result": "success"
   },
   "web_sources": {
@@ -438,11 +438,11 @@
     ]
   },
   "model_kpi": {
-    "total_races": 1663,
-    "total_horses": 22090,
-    "ai_logloss": 0.2281,
+    "total_races": 1686,
+    "total_horses": 22423,
+    "ai_logloss": 0.2279,
     "mkt_logloss": 0.2174,
-    "delta": 0.0107,
+    "delta": 0.0106,
     "verdict": "市場優位",
     "weekly": [
       {
@@ -900,6 +900,14 @@
         "ai_logloss": 0.203,
         "mkt_logloss": 0.1876,
         "delta": 0.0154
+      },
+      {
+        "date": "2026-12-27",
+        "races": 23,
+        "horses": 333,
+        "ai_logloss": 0.2189,
+        "mkt_logloss": 0.2173,
+        "delta": 0.0016
       }
     ]
   },
@@ -919,9 +927,9 @@
     ],
     "period": {
       "from": "2026-06-27",
-      "to": "2026-12-26"
+      "to": "2026-12-27"
     },
-    "races": 1630,
+    "races": 1653,
     "excluded": {
       "no_axis": 44,
       "no_conf": 2
@@ -930,84 +938,84 @@
     "groups": [
       {
         "label": "記事に載せたレース（その日の規則で判定）",
-        "races": 589,
+        "races": 590,
         "bets": [
           {
             "type": "単勝",
-            "races": 589,
-            "hit": 177,
-            "hit_rate": 30.1,
-            "roi": 79.1,
-            "roi_cut1": 76.0,
-            "roi_cut3": 70.1,
+            "races": 590,
+            "hit": 178,
+            "hit_rate": 30.2,
+            "roi": 79.6,
+            "roi_cut1": 76.6,
+            "roi_cut3": 70.7,
             "na": 0,
             "top_pay": 1790,
-            "stake": 58900,
-            "pay": 46580
+            "stake": 59000,
+            "pay": 46980
           },
           {
             "type": "複勝",
-            "races": 589,
-            "hit": 346,
-            "hit_rate": 58.7,
-            "roi": 79.5,
-            "roi_cut1": 78.7,
-            "roi_cut3": 77.3,
+            "races": 590,
+            "hit": 347,
+            "hit_rate": 58.8,
+            "roi": 79.6,
+            "roi_cut1": 78.8,
+            "roi_cut3": 77.4,
             "na": 0,
             "top_pay": 460,
-            "stake": 58900,
-            "pay": 46810
+            "stake": 59000,
+            "pay": 46980
           },
           {
             "type": "馬連",
-            "races": 589,
+            "races": 590,
             "hit": 78,
             "hit_rate": 13.2,
-            "roi": 80.7,
-            "roi_cut1": 70.1,
-            "roi_cut3": 59.4,
+            "roi": 80.6,
+            "roi_cut1": 70.0,
+            "roi_cut3": 59.3,
             "na": 0,
             "top_pay": 6250,
-            "stake": 58900,
+            "stake": 59000,
             "pay": 47540
           },
           {
             "type": "ワイド",
-            "races": 574,
-            "hit": 166,
-            "hit_rate": 28.9,
-            "roi": 86.0,
-            "roi_cut1": 77.1,
-            "roi_cut3": 70.4,
+            "races": 575,
+            "hit": 167,
+            "hit_rate": 29.0,
+            "roi": 86.6,
+            "roi_cut1": 77.6,
+            "roi_cut3": 70.9,
             "na": 15,
             "top_pay": 5160,
-            "stake": 57400,
-            "pay": 49390
+            "stake": 57500,
+            "pay": 49770
           },
           {
             "type": "三連複",
-            "races": 589,
+            "races": 590,
             "hit": 59,
             "hit_rate": 10.0,
-            "roi": 127.6,
-            "roi_cut1": 95.0,
-            "roi_cut3": 71.6,
+            "roi": 127.4,
+            "roi_cut1": 94.8,
+            "roi_cut3": 71.5,
             "na": 0,
             "top_pay": 19250,
-            "stake": 58900,
+            "stake": 59000,
             "pay": 75180
           }
         ],
         "total": {
           "type": "累計（全券種）",
-          "races": 2930,
-          "hit": 826,
+          "races": 2935,
+          "hit": 829,
           "hit_rate": 28.2,
-          "roi": 90.6,
-          "roi_cut1": 84.0,
-          "roi_cut3": 78.3,
-          "stake": 293000,
-          "pay": 265500
+          "roi": 90.8,
+          "roi_cut1": 84.2,
+          "roi_cut3": 78.5,
+          "stake": 293500,
+          "pay": 266450
         }
       },
       {
@@ -1258,166 +1266,166 @@
       },
       {
         "label": "9〜11R の推奨漏れ",
-        "races": 333,
+        "races": 339,
         "bets": [
           {
             "type": "単勝",
-            "races": 333,
-            "hit": 82,
-            "hit_rate": 24.6,
-            "roi": 66.5,
-            "roi_cut1": 64.0,
-            "roi_cut3": 60.7,
+            "races": 339,
+            "hit": 84,
+            "hit_rate": 24.8,
+            "roi": 67.6,
+            "roi_cut1": 65.2,
+            "roi_cut3": 61.9,
             "na": 0,
             "top_pay": 830,
-            "stake": 33300,
-            "pay": 22140
+            "stake": 33900,
+            "pay": 22920
           },
           {
             "type": "複勝",
-            "races": 333,
-            "hit": 176,
-            "hit_rate": 52.9,
-            "roi": 76.3,
-            "roi_cut1": 75.2,
-            "roi_cut3": 73.5,
+            "races": 339,
+            "hit": 180,
+            "hit_rate": 53.1,
+            "roi": 76.8,
+            "roi_cut1": 75.8,
+            "roi_cut3": 74.1,
             "na": 0,
             "top_pay": 360,
-            "stake": 33300,
-            "pay": 25400
+            "stake": 33900,
+            "pay": 26040
           },
           {
             "type": "馬連",
-            "races": 333,
-            "hit": 26,
-            "hit_rate": 7.8,
-            "roi": 49.2,
-            "roi_cut1": 43.8,
-            "roi_cut3": 37.0,
+            "races": 339,
+            "hit": 27,
+            "hit_rate": 8.0,
+            "roi": 49.5,
+            "roi_cut1": 44.3,
+            "roi_cut3": 37.6,
             "na": 0,
             "top_pay": 1770,
-            "stake": 33300,
-            "pay": 16370
+            "stake": 33900,
+            "pay": 16790
           },
           {
             "type": "ワイド",
-            "races": 321,
-            "hit": 65,
-            "hit_rate": 20.2,
-            "roi": 61.2,
-            "roi_cut1": 59.3,
-            "roi_cut3": 55.5,
+            "races": 327,
+            "hit": 67,
+            "hit_rate": 20.5,
+            "roi": 62.0,
+            "roi_cut1": 60.0,
+            "roi_cut3": 56.3,
             "na": 12,
             "top_pay": 640,
-            "stake": 32100,
-            "pay": 19660
+            "stake": 32700,
+            "pay": 20260
           },
           {
             "type": "三連複",
-            "races": 333,
+            "races": 339,
             "hit": 16,
-            "hit_rate": 4.8,
-            "roi": 73.4,
-            "roi_cut1": 63.6,
-            "roi_cut3": 47.3,
+            "hit_rate": 4.7,
+            "roi": 72.1,
+            "roi_cut1": 62.5,
+            "roi_cut3": 46.5,
             "na": 0,
             "top_pay": 3240,
-            "stake": 33300,
+            "stake": 33900,
             "pay": 24430
           }
         ],
         "total": {
           "type": "累計（全券種）",
-          "races": 1653,
-          "hit": 365,
-          "hit_rate": 22.1,
-          "roi": 65.3,
-          "roi_cut1": 63.4,
-          "roi_cut3": 60.1,
-          "stake": 165300,
-          "pay": 108000
+          "races": 1683,
+          "hit": 374,
+          "hit_rate": 22.2,
+          "roi": 65.6,
+          "roi_cut1": 63.7,
+          "roi_cut3": 60.5,
+          "stake": 168300,
+          "pay": 110440
         }
       },
       {
         "label": "全レース",
-        "races": 1630,
+        "races": 1653,
         "bets": [
           {
             "type": "単勝",
-            "races": 1629,
-            "hit": 532,
-            "hit_rate": 32.7,
-            "roi": 87.5,
+            "races": 1652,
+            "hit": 538,
+            "hit_rate": 32.6,
+            "roi": 87.4,
             "roi_cut1": 85.3,
             "roi_cut3": 83.1,
             "na": 1,
             "top_pay": 3460,
-            "stake": 162900,
-            "pay": 142480
+            "stake": 165200,
+            "pay": 144340
           },
           {
             "type": "複勝",
-            "races": 1629,
-            "hit": 993,
-            "hit_rate": 61.0,
-            "roi": 84.2,
-            "roi_cut1": 83.7,
-            "roi_cut3": 83.0,
+            "races": 1652,
+            "hit": 1004,
+            "hit_rate": 60.8,
+            "roi": 84.0,
+            "roi_cut1": 83.5,
+            "roi_cut3": 82.8,
             "na": 1,
             "top_pay": 840,
-            "stake": 162900,
-            "pay": 137160
+            "stake": 165200,
+            "pay": 138730
           },
           {
             "type": "馬連",
-            "races": 1629,
-            "hit": 227,
+            "races": 1652,
+            "hit": 230,
             "hit_rate": 13.9,
-            "roi": 90.4,
-            "roi_cut1": 86.6,
-            "roi_cut3": 81.3,
+            "roi": 89.9,
+            "roi_cut1": 86.1,
+            "roi_cut3": 81.0,
             "na": 1,
             "top_pay": 6250,
-            "stake": 162900,
-            "pay": 147270
+            "stake": 165200,
+            "pay": 148560
           },
           {
             "type": "ワイド",
-            "races": 1592,
-            "hit": 456,
-            "hit_rate": 28.6,
-            "roi": 87.4,
-            "roi_cut1": 84.2,
-            "roi_cut3": 81.8,
+            "races": 1615,
+            "hit": 461,
+            "hit_rate": 28.5,
+            "roi": 87.0,
+            "roi_cut1": 83.9,
+            "roi_cut3": 81.5,
             "na": 38,
             "top_pay": 5160,
-            "stake": 159200,
-            "pay": 139180
+            "stake": 161500,
+            "pay": 140580
           },
           {
             "type": "三連複",
-            "races": 1629,
+            "races": 1652,
             "hit": 117,
-            "hit_rate": 7.2,
-            "roi": 86.3,
-            "roi_cut1": 74.5,
-            "roi_cut3": 63.7,
+            "hit_rate": 7.1,
+            "roi": 85.1,
+            "roi_cut1": 73.4,
+            "roi_cut3": 62.8,
             "na": 1,
             "top_pay": 19250,
-            "stake": 162900,
+            "stake": 165200,
             "pay": 140530
           }
         ],
         "total": {
           "type": "累計（全券種）",
-          "races": 8108,
-          "hit": 2325,
-          "hit_rate": 28.7,
-          "roi": 87.2,
-          "roi_cut1": 84.8,
-          "roi_cut3": 82.6,
-          "stake": 810800,
-          "pay": 706620
+          "races": 8223,
+          "hit": 2350,
+          "hit_rate": 28.6,
+          "roi": 86.7,
+          "roi_cut1": 84.3,
+          "roi_cut3": 82.2,
+          "stake": 822300,
+          "pay": 712740
         }
       }
     ],
@@ -1631,6 +1639,214 @@
         ]
       },
       {
+        "label": "中山",
+        "races": 50,
+        "bets": [
+          {
+            "type": "単勝",
+            "races": 50,
+            "hit": 8,
+            "hit_rate": 16.0,
+            "roi": 37.0,
+            "roi_cut1": 29.0,
+            "roi_cut3": 18.0,
+            "na": 0,
+            "top_pay": 400,
+            "stake": 5000,
+            "pay": 1850
+          },
+          {
+            "type": "複勝",
+            "races": 50,
+            "hit": 24,
+            "hit_rate": 48.0,
+            "roi": 64.2,
+            "roi_cut1": 59.6,
+            "roi_cut3": 52.8,
+            "na": 0,
+            "top_pay": 230,
+            "stake": 5000,
+            "pay": 3210
+          },
+          {
+            "type": "馬連",
+            "races": 50,
+            "hit": 10,
+            "hit_rate": 20.0,
+            "roi": 82.0,
+            "roi_cut1": 64.8,
+            "roi_cut3": 41.8,
+            "na": 0,
+            "top_pay": 860,
+            "stake": 5000,
+            "pay": 4100
+          },
+          {
+            "type": "ワイド",
+            "races": 46,
+            "hit": 16,
+            "hit_rate": 34.8,
+            "roi": 80.9,
+            "roi_cut1": 72.6,
+            "roi_cut3": 57.0,
+            "na": 4,
+            "top_pay": 380,
+            "stake": 4600,
+            "pay": 3720
+          },
+          {
+            "type": "三連複",
+            "races": 50,
+            "hit": 5,
+            "hit_rate": 10.0,
+            "roi": 77.2,
+            "roi_cut1": 46.6,
+            "roi_cut3": 21.4,
+            "na": 0,
+            "top_pay": 1530,
+            "stake": 5000,
+            "pay": 3860
+          }
+        ],
+        "total": {
+          "type": "累計（全券種）",
+          "races": 246,
+          "hit": 63,
+          "hit_rate": 25.6,
+          "roi": 68.0,
+          "roi_cut1": 61.8,
+          "roi_cut3": 55.6,
+          "stake": 24600,
+          "pay": 16740
+        },
+        "venue": "中山",
+        "rec_races": 9,
+        "by_num": [
+          {
+            "num": 9,
+            "races": 17,
+            "rec": 5,
+            "hit": 7
+          },
+          {
+            "num": 10,
+            "races": 16,
+            "rec": 4,
+            "hit": 10
+          },
+          {
+            "num": 11,
+            "races": 17,
+            "rec": 0,
+            "hit": 7
+          }
+        ]
+      },
+      {
+        "label": "阪神",
+        "races": 49,
+        "bets": [
+          {
+            "type": "単勝",
+            "races": 49,
+            "hit": 15,
+            "hit_rate": 30.6,
+            "roi": 75.7,
+            "roi_cut1": 65.5,
+            "roi_cut3": 51.4,
+            "na": 0,
+            "top_pay": 500,
+            "stake": 4900,
+            "pay": 3710
+          },
+          {
+            "type": "複勝",
+            "races": 49,
+            "hit": 25,
+            "hit_rate": 51.0,
+            "roi": 70.2,
+            "roi_cut1": 65.1,
+            "roi_cut3": 58.0,
+            "na": 0,
+            "top_pay": 250,
+            "stake": 4900,
+            "pay": 3440
+          },
+          {
+            "type": "馬連",
+            "races": 49,
+            "hit": 1,
+            "hit_rate": 2.0,
+            "roi": 12.0,
+            "roi_cut1": 0.0,
+            "roi_cut3": 0.0,
+            "na": 0,
+            "top_pay": 590,
+            "stake": 4900,
+            "pay": 590
+          },
+          {
+            "type": "ワイド",
+            "races": 49,
+            "hit": 12,
+            "hit_rate": 24.5,
+            "roi": 54.3,
+            "roi_cut1": 48.2,
+            "roi_cut3": 37.1,
+            "na": 0,
+            "top_pay": 300,
+            "stake": 4900,
+            "pay": 2660
+          },
+          {
+            "type": "三連複",
+            "races": 49,
+            "hit": 5,
+            "hit_rate": 10.2,
+            "roi": 133.5,
+            "roi_cut1": 77.8,
+            "roi_cut3": 28.8,
+            "na": 0,
+            "top_pay": 2730,
+            "stake": 4900,
+            "pay": 6540
+          }
+        ],
+        "total": {
+          "type": "累計（全券種）",
+          "races": 245,
+          "hit": 58,
+          "hit_rate": 23.7,
+          "roi": 69.1,
+          "roi_cut1": 58.0,
+          "roi_cut3": 48.2,
+          "stake": 24500,
+          "pay": 16940
+        },
+        "venue": "阪神",
+        "rec_races": 7,
+        "by_num": [
+          {
+            "num": 9,
+            "races": 15,
+            "rec": 4,
+            "hit": 10
+          },
+          {
+            "num": 10,
+            "races": 17,
+            "rec": 3,
+            "hit": 6
+          },
+          {
+            "num": 11,
+            "races": 17,
+            "rec": 0,
+            "hit": 9
+          }
+        ]
+      },
+      {
         "label": "中京",
         "races": 47,
         "bets": [
@@ -1731,214 +1947,6 @@
             "races": 17,
             "rec": 2,
             "hit": 9
-          }
-        ]
-      },
-      {
-        "label": "中山",
-        "races": 47,
-        "bets": [
-          {
-            "type": "単勝",
-            "races": 47,
-            "hit": 7,
-            "hit_rate": 14.9,
-            "roi": 30.9,
-            "roi_cut1": 23.6,
-            "roi_cut3": 15.1,
-            "na": 0,
-            "top_pay": 340,
-            "stake": 4700,
-            "pay": 1450
-          },
-          {
-            "type": "複勝",
-            "races": 47,
-            "hit": 22,
-            "hit_rate": 46.8,
-            "roi": 62.1,
-            "roi_cut1": 57.2,
-            "roi_cut3": 50.0,
-            "na": 0,
-            "top_pay": 230,
-            "stake": 4700,
-            "pay": 2920
-          },
-          {
-            "type": "馬連",
-            "races": 47,
-            "hit": 9,
-            "hit_rate": 19.1,
-            "roi": 78.3,
-            "roi_cut1": 60.0,
-            "roi_cut3": 35.5,
-            "na": 0,
-            "top_pay": 860,
-            "stake": 4700,
-            "pay": 3680
-          },
-          {
-            "type": "ワイド",
-            "races": 43,
-            "hit": 14,
-            "hit_rate": 32.6,
-            "roi": 72.6,
-            "roi_cut1": 64.0,
-            "roi_cut3": 48.6,
-            "na": 4,
-            "top_pay": 370,
-            "stake": 4300,
-            "pay": 3120
-          },
-          {
-            "type": "三連複",
-            "races": 47,
-            "hit": 5,
-            "hit_rate": 10.6,
-            "roi": 82.1,
-            "roi_cut1": 49.6,
-            "roi_cut3": 22.8,
-            "na": 0,
-            "top_pay": 1530,
-            "stake": 4700,
-            "pay": 3860
-          }
-        ],
-        "total": {
-          "type": "累計（全券種）",
-          "races": 231,
-          "hit": 57,
-          "hit_rate": 24.7,
-          "roi": 65.1,
-          "roi_cut1": 58.4,
-          "roi_cut3": 51.8,
-          "stake": 23100,
-          "pay": 15030
-        },
-        "venue": "中山",
-        "rec_races": 9,
-        "by_num": [
-          {
-            "num": 9,
-            "races": 16,
-            "rec": 5,
-            "hit": 7
-          },
-          {
-            "num": 10,
-            "races": 15,
-            "rec": 4,
-            "hit": 9
-          },
-          {
-            "num": 11,
-            "races": 16,
-            "rec": 0,
-            "hit": 6
-          }
-        ]
-      },
-      {
-        "label": "阪神",
-        "races": 46,
-        "bets": [
-          {
-            "type": "単勝",
-            "races": 46,
-            "hit": 14,
-            "hit_rate": 30.4,
-            "roi": 72.4,
-            "roi_cut1": 61.5,
-            "roi_cut3": 48.7,
-            "na": 0,
-            "top_pay": 500,
-            "stake": 4600,
-            "pay": 3330
-          },
-          {
-            "type": "複勝",
-            "races": 46,
-            "hit": 23,
-            "hit_rate": 50.0,
-            "roi": 67.2,
-            "roi_cut1": 61.7,
-            "roi_cut3": 54.8,
-            "na": 0,
-            "top_pay": 250,
-            "stake": 4600,
-            "pay": 3090
-          },
-          {
-            "type": "馬連",
-            "races": 46,
-            "hit": 1,
-            "hit_rate": 2.2,
-            "roi": 12.8,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
-            "na": 0,
-            "top_pay": 590,
-            "stake": 4600,
-            "pay": 590
-          },
-          {
-            "type": "ワイド",
-            "races": 46,
-            "hit": 12,
-            "hit_rate": 26.1,
-            "roi": 57.8,
-            "roi_cut1": 51.3,
-            "roi_cut3": 39.6,
-            "na": 0,
-            "top_pay": 300,
-            "stake": 4600,
-            "pay": 2660
-          },
-          {
-            "type": "三連複",
-            "races": 46,
-            "hit": 5,
-            "hit_rate": 10.9,
-            "roi": 142.2,
-            "roi_cut1": 82.8,
-            "roi_cut3": 30.7,
-            "na": 0,
-            "top_pay": 2730,
-            "stake": 4600,
-            "pay": 6540
-          }
-        ],
-        "total": {
-          "type": "累計（全券種）",
-          "races": 230,
-          "hit": 55,
-          "hit_rate": 23.9,
-          "roi": 70.5,
-          "roi_cut1": 58.6,
-          "roi_cut3": 48.2,
-          "stake": 23000,
-          "pay": 16210
-        },
-        "venue": "阪神",
-        "rec_races": 7,
-        "by_num": [
-          {
-            "num": 9,
-            "races": 14,
-            "rec": 4,
-            "hit": 9
-          },
-          {
-            "num": 10,
-            "races": 16,
-            "rec": 3,
-            "hit": 6
-          },
-          {
-            "num": 11,
-            "races": 16,
-            "rec": 0,
-            "hit": 8
           }
         ]
       },
@@ -2538,60 +2546,60 @@
       },
       {
         "month": "2026-12",
-        "races": 227,
-        "bets": 1128,
-        "hit": 302,
-        "hit_rate": 26.8,
-        "roi": 71.1,
-        "cum_bets": 8108,
-        "cum_hit": 2325,
-        "cum_rate": 28.7,
-        "cum_roi": 87.2
+        "races": 250,
+        "bets": 1243,
+        "hit": 327,
+        "hit_rate": 26.3,
+        "roi": 69.4,
+        "cum_bets": 8223,
+        "cum_hit": 2350,
+        "cum_rate": 28.6,
+        "cum_roi": 86.7
       }
     ],
     "latest_day": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "venues": [
         "中山",
         "阪神"
       ],
       "races": 23,
-      "scope_races": 3,
+      "scope_races": 1,
       "settled": true,
       "groups": [
         {
           "label": "記事に載せたレース",
-          "races": 3,
+          "races": 1,
           "bets": [
             {
               "type": "単勝",
-              "races": 3,
+              "races": 1,
               "hit": 1,
-              "hit_rate": 33.3,
-              "roi": 73.3,
+              "hit_rate": 100.0,
+              "roi": 400.0,
               "roi_cut1": 0.0,
               "roi_cut3": 0.0,
               "na": 0,
-              "top_pay": 220,
-              "stake": 300,
-              "pay": 220
+              "top_pay": 400,
+              "stake": 100,
+              "pay": 400
             },
             {
               "type": "複勝",
-              "races": 3,
+              "races": 1,
               "hit": 1,
-              "hit_rate": 33.3,
-              "roi": 36.7,
+              "hit_rate": 100.0,
+              "roi": 170.0,
               "roi_cut1": 0.0,
               "roi_cut3": 0.0,
               "na": 0,
-              "top_pay": 110,
-              "stake": 300,
-              "pay": 110
+              "top_pay": 170,
+              "stake": 100,
+              "pay": 170
             },
             {
               "type": "馬連",
-              "races": 3,
+              "races": 1,
               "hit": 0,
               "hit_rate": 0.0,
               "roi": 0.0,
@@ -2599,25 +2607,25 @@
               "roi_cut3": 0.0,
               "na": 0,
               "top_pay": null,
-              "stake": 300,
+              "stake": 100,
               "pay": 0
             },
             {
               "type": "ワイド",
-              "races": 3,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "roi": 0.0,
+              "races": 1,
+              "hit": 1,
+              "hit_rate": 100.0,
+              "roi": 380.0,
               "roi_cut1": 0.0,
               "roi_cut3": 0.0,
               "na": 0,
-              "top_pay": null,
-              "stake": 300,
-              "pay": 0
+              "top_pay": 380,
+              "stake": 100,
+              "pay": 380
             },
             {
               "type": "三連複",
-              "races": 3,
+              "races": 1,
               "hit": 0,
               "hit_rate": 0.0,
               "roi": 0.0,
@@ -2625,20 +2633,20 @@
               "roi_cut3": 0.0,
               "na": 0,
               "top_pay": null,
-              "stake": 300,
+              "stake": 100,
               "pay": 0
             }
           ],
           "total": {
             "type": "累計（全券種）",
-            "races": 15,
-            "hit": 2,
-            "hit_rate": 13.3,
-            "roi": 22.0,
-            "roi_cut1": 7.3,
+            "races": 5,
+            "hit": 3,
+            "hit_rate": 60.0,
+            "roi": 190.0,
+            "roi_cut1": 110.0,
             "roi_cut3": 0.0,
-            "stake": 1500,
-            "pay": 330
+            "stake": 500,
+            "pay": 950
           }
         },
         {
@@ -2648,185 +2656,133 @@
             {
               "type": "単勝",
               "races": 23,
-              "hit": 10,
-              "hit_rate": 43.5,
-              "roi": 109.6,
-              "roi_cut1": 88.3,
-              "roi_cut3": 59.1,
+              "hit": 6,
+              "hit_rate": 26.1,
+              "roi": 80.9,
+              "roi_cut1": 63.5,
+              "roi_cut3": 31.7,
               "na": 0,
-              "top_pay": 490,
+              "top_pay": 400,
               "stake": 2300,
-              "pay": 2520
+              "pay": 1860
             },
             {
               "type": "複勝",
               "races": 23,
-              "hit": 17,
-              "hit_rate": 73.9,
-              "roi": 100.9,
-              "roi_cut1": 90.9,
-              "roi_cut3": 74.8,
+              "hit": 11,
+              "hit_rate": 47.8,
+              "roi": 68.3,
+              "roi_cut1": 60.4,
+              "roi_cut3": 45.7,
               "na": 0,
-              "top_pay": 230,
+              "top_pay": 180,
               "stake": 2300,
-              "pay": 2320
+              "pay": 1570
             },
             {
               "type": "馬連",
               "races": 23,
-              "hit": 2,
-              "hit_rate": 8.7,
-              "roi": 31.7,
-              "roi_cut1": 13.0,
+              "hit": 3,
+              "hit_rate": 13.0,
+              "roi": 56.1,
+              "roi_cut1": 37.0,
               "roi_cut3": 0.0,
               "na": 0,
-              "top_pay": 430,
+              "top_pay": 440,
               "stake": 2300,
-              "pay": 730
+              "pay": 1290
             },
             {
               "type": "ワイド",
-              "races": 22,
-              "hit": 8,
-              "hit_rate": 36.4,
-              "roi": 106.8,
-              "roi_cut1": 72.7,
-              "roi_cut3": 45.9,
-              "na": 1,
-              "top_pay": 750,
-              "stake": 2200,
-              "pay": 2350
+              "races": 23,
+              "hit": 5,
+              "hit_rate": 21.7,
+              "roi": 60.9,
+              "roi_cut1": 44.3,
+              "roi_cut3": 18.7,
+              "na": 0,
+              "top_pay": 380,
+              "stake": 2300,
+              "pay": 1400
             },
             {
               "type": "三連複",
               "races": 23,
-              "hit": 2,
-              "hit_rate": 8.7,
-              "roi": 65.7,
-              "roi_cut1": 21.3,
+              "hit": 0,
+              "hit_rate": 0.0,
+              "roi": 0.0,
+              "roi_cut1": 0.0,
               "roi_cut3": 0.0,
               "na": 0,
-              "top_pay": 1020,
+              "top_pay": null,
               "stake": 2300,
-              "pay": 1510
+              "pay": 0
             }
           ],
           "total": {
             "type": "累計（全券種）",
-            "races": 114,
-            "hit": 39,
-            "hit_rate": 34.2,
-            "roi": 82.7,
-            "roi_cut1": 73.8,
-            "roi_cut3": 62.9,
-            "stake": 11400,
-            "pay": 9430
+            "races": 115,
+            "hit": 25,
+            "hit_rate": 21.7,
+            "roi": 53.2,
+            "roi_cut1": 49.4,
+            "roi_cut3": 42.0,
+            "stake": 11500,
+            "pay": 6120
           }
         }
       ],
       "race_list": [
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "venue": "中山",
           "num": 11,
           "cls": "OP",
-          "conf": 51,
+          "conf": 54,
           "rec": 0,
           "main": 1,
           "axis_moved": 0,
           "rl": [
-            4,
+            1,
             2,
-            15
+            10
           ],
           "axis": {
-            "num": 4,
-            "name": "ショウナンガレオン",
-            "pop": 1,
-            "place": 4
-          },
-          "result": [
-            11,
-            13,
-            2
-          ],
-          "pays": {
-            "単勝": 0,
-            "複勝": 0,
-            "馬連": 0,
-            "ワイド": 0,
-            "三連複": 0
-          }
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "阪神",
-          "num": 8,
-          "cls": "1勝",
-          "conf": 74,
-          "rec": 1,
-          "main": 0,
-          "axis_moved": 0,
-          "rl": [
-            6,
-            5,
-            1
-          ],
-          "axis": {
-            "num": 6,
-            "name": "マーゴットプレ",
-            "pop": 1,
-            "place": 4
-          },
-          "result": [
-            5,
-            4,
-            7
-          ],
-          "pays": {
-            "単勝": 0,
-            "複勝": 0,
-            "馬連": 0,
-            "ワイド": 0,
-            "三連複": 0
-          }
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "阪神",
-          "num": 11,
-          "cls": "OP",
-          "conf": 59,
-          "rec": 0,
-          "main": 1,
-          "axis_moved": 0,
-          "rl": [
-            5,
-            7,
-            1
-          ],
-          "axis": {
-            "num": 5,
-            "name": "ダイヤモンドノット",
+            "num": 1,
+            "name": "クロワデュノール",
             "pop": 1,
             "place": 1
           },
           "result": [
-            5,
-            6,
-            1
+            1,
+            15,
+            2
           ],
           "pays": {
-            "単勝": 220,
-            "複勝": 110,
+            "単勝": 400,
+            "複勝": 170,
             "馬連": 0,
-            "ワイド": 0,
+            "ワイド": 380,
             "三連複": 0
           }
         }
       ]
     },
     "daily": [
+      {
+        "date": "2026-12-27",
+        "venues": [
+          "中山",
+          "阪神"
+        ],
+        "races": 23,
+        "scope_races": 1,
+        "bets": 115,
+        "hit": 25,
+        "hit_rate": 21.7,
+        "roi": 53.2,
+        "settled": true
+      },
       {
         "date": "2026-12-26",
         "venues": [
@@ -2985,23 +2941,42 @@
         "hit_rate": 29.8,
         "roi": 72.1,
         "settled": true
-      },
-      {
-        "date": "2026-11-22",
-        "venues": [
-          "京都",
-          "東京"
-        ],
-        "races": 24,
-        "scope_races": 6,
-        "bets": 120,
-        "hit": 43,
-        "hit_rate": 35.8,
-        "roi": 105.0,
-        "settled": true
       }
     ],
     "recent": [
+      {
+        "date": "2026-12-27",
+        "venue": "中山",
+        "num": 11,
+        "cls": "OP",
+        "conf": 54,
+        "rec": 0,
+        "main": 1,
+        "axis_moved": 0,
+        "rl": [
+          1,
+          2,
+          10
+        ],
+        "axis": {
+          "num": 1,
+          "name": "クロワデュノール",
+          "pop": 1,
+          "place": 1
+        },
+        "result": [
+          1,
+          15,
+          2
+        ],
+        "pays": {
+          "単勝": 400,
+          "複勝": 170,
+          "馬連": 0,
+          "ワイド": 380,
+          "三連複": 0
+        }
+      },
       {
         "date": "2026-12-26",
         "venue": "阪神",
@@ -4288,48 +4263,15 @@
           "ワイド": 0,
           "三連複": 0
         }
-      },
-      {
-        "date": "2026-11-29",
-        "venue": "京都",
-        "num": 12,
-        "cls": "OP",
-        "conf": 52,
-        "rec": 0,
-        "main": 0,
-        "axis_moved": 0,
-        "rl": [
-          7,
-          5,
-          18
-        ],
-        "axis": {
-          "num": 7,
-          "name": "リリージョワ",
-          "pop": 1,
-          "place": 3
-        },
-        "result": [
-          5,
-          3,
-          7
-        ],
-        "pays": {
-          "単勝": 0,
-          "複勝": 150,
-          "馬連": 0,
-          "ワイド": 360,
-          "三連複": 0
-        }
       }
     ]
   },
   "shown_bets": {
     "period": {
       "from": "2026-07-26",
-      "to": "2026-12-26"
+      "to": "2026-12-27"
     },
-    "days": 48,
+    "days": 49,
     "sources": [
       {
         "key": "morning",
@@ -4337,24 +4279,24 @@
         "groups": [
           {
             "label": "全レース",
-            "races": 1362,
-            "hit": 691,
-            "hit_rate": 50.7,
-            "invest": 2815900,
-            "payout": 1973410,
-            "roi": 70.1,
-            "roi_cut3": 67.3,
+            "races": 1385,
+            "hit": 701,
+            "hit_rate": 50.6,
+            "invest": 2867800,
+            "payout": 1995880,
+            "roi": 69.6,
+            "roi_cut3": 66.9,
             "bets": [
               {
                 "type": "単勝",
-                "races": 1249,
-                "hit": 415,
-                "hit_rate": 33.2,
+                "races": 1272,
+                "hit": 420,
+                "hit_rate": 33.0,
                 "points_per_race": 1.0,
-                "invest": 124900,
-                "payout": 107000,
-                "roi": 85.7,
-                "roi_cut3": 82.8
+                "invest": 127200,
+                "payout": 108590,
+                "roi": 85.4,
+                "roi_cut3": 82.5
               },
               {
                 "type": "複勝",
@@ -4369,59 +4311,59 @@
               },
               {
                 "type": "ワイド",
-                "races": 1219,
-                "hit": 478,
-                "hit_rate": 39.2,
-                "points_per_race": 2.9,
-                "invest": 359500,
-                "payout": 258070,
-                "roi": 71.8,
-                "roi_cut3": 69.7
+                "races": 1242,
+                "hit": 485,
+                "hit_rate": 39.0,
+                "points_per_race": 3.0,
+                "invest": 366400,
+                "payout": 264070,
+                "roi": 72.1,
+                "roi_cut3": 70.1
               },
               {
                 "type": "馬連",
-                "races": 1216,
-                "hit": 265,
-                "hit_rate": 21.8,
+                "races": 1239,
+                "hit": 268,
+                "hit_rate": 21.6,
                 "points_per_race": 5.3,
-                "invest": 639900,
-                "payout": 466390,
+                "invest": 654400,
+                "payout": 476950,
                 "roi": 72.9,
-                "roi_cut3": 68.0
+                "roi_cut3": 68.1
               },
               {
                 "type": "三連複",
-                "races": 1351,
-                "hit": 375,
-                "hit_rate": 27.8,
+                "races": 1374,
+                "hit": 376,
+                "hit_rate": 27.4,
                 "points_per_race": 12.5,
-                "invest": 1686400,
-                "payout": 1139550,
-                "roi": 67.6,
-                "roi_cut3": 63.4
+                "invest": 1714600,
+                "payout": 1143870,
+                "roi": 66.7,
+                "roi_cut3": 62.6
               }
             ]
           },
           {
             "label": "記事に載せたレース（その日の規則で判定）",
-            "races": 470,
-            "hit": 230,
-            "hit_rate": 48.9,
-            "invest": 920600,
-            "payout": 602270,
-            "roi": 65.4,
-            "roi_cut3": 58.8,
+            "races": 471,
+            "hit": 231,
+            "hit_rate": 49.0,
+            "invest": 922900,
+            "payout": 606100,
+            "roi": 65.7,
+            "roi_cut3": 59.1,
             "bets": [
               {
                 "type": "単勝",
-                "races": 421,
-                "hit": 126,
-                "hit_rate": 29.9,
+                "races": 422,
+                "hit": 127,
+                "hit_rate": 30.1,
                 "points_per_race": 1.0,
-                "invest": 42100,
-                "payout": 29970,
-                "roi": 71.2,
-                "roi_cut3": 66.5
+                "invest": 42200,
+                "payout": 30370,
+                "roi": 72.0,
+                "roi_cut3": 67.3
               },
               {
                 "type": "複勝",
@@ -4436,36 +4378,36 @@
               },
               {
                 "type": "ワイド",
-                "races": 409,
+                "races": 410,
                 "hit": 154,
-                "hit_rate": 37.7,
+                "hit_rate": 37.6,
                 "points_per_race": 2.9,
-                "invest": 118300,
+                "invest": 118600,
                 "payout": 73670,
-                "roi": 62.3,
-                "roi_cut3": 58.1
+                "roi": 62.1,
+                "roi_cut3": 58.0
               },
               {
                 "type": "馬連",
-                "races": 406,
-                "hit": 81,
-                "hit_rate": 20.0,
+                "races": 407,
+                "hit": 82,
+                "hit_rate": 20.1,
                 "points_per_race": 4.9,
-                "invest": 197900,
-                "payout": 158300,
-                "roi": 80.0,
-                "roi_cut3": 67.0
+                "invest": 198500,
+                "payout": 161730,
+                "roi": 81.5,
+                "roi_cut3": 68.5
               },
               {
                 "type": "三連複",
-                "races": 461,
+                "races": 462,
                 "hit": 134,
-                "hit_rate": 29.1,
+                "hit_rate": 29.0,
                 "points_per_race": 12.1,
-                "invest": 559500,
+                "invest": 560800,
                 "payout": 338410,
-                "roi": 60.5,
-                "roi_cut3": 51.7
+                "roi": 60.3,
+                "roi_cut3": 51.6
               }
             ]
           }
@@ -4477,46 +4419,46 @@
         "groups": [
           {
             "label": "全レース",
-            "races": 1070,
-            "hit": 701,
-            "hit_rate": 65.5,
-            "invest": 427800,
-            "payout": 338360,
-            "roi": 79.1,
-            "roi_cut3": 77.6,
+            "races": 1085,
+            "hit": 708,
+            "hit_rate": 65.3,
+            "invest": 433800,
+            "payout": 341620,
+            "roi": 78.8,
+            "roi_cut3": 77.3,
             "bets": [
               {
                 "type": "単勝",
-                "races": 1070,
-                "hit": 376,
-                "hit_rate": 35.1,
+                "races": 1085,
+                "hit": 379,
+                "hit_rate": 34.9,
                 "points_per_race": 1.0,
-                "invest": 107000,
-                "payout": 87190,
-                "roi": 81.5,
-                "roi_cut3": 79.6
+                "invest": 108500,
+                "payout": 88000,
+                "roi": 81.1,
+                "roi_cut3": 79.2
               },
               {
                 "type": "複勝",
-                "races": 1070,
-                "hit": 695,
-                "hit_rate": 65.0,
+                "races": 1085,
+                "hit": 702,
+                "hit_rate": 64.7,
                 "points_per_race": 1.0,
-                "invest": 107000,
-                "payout": 90070,
-                "roi": 84.2,
-                "roi_cut3": 83.0
+                "invest": 108500,
+                "payout": 91080,
+                "roi": 83.9,
+                "roi_cut3": 82.8
               },
               {
                 "type": "ワイド",
-                "races": 1069,
-                "hit": 459,
-                "hit_rate": 42.9,
+                "races": 1084,
+                "hit": 464,
+                "hit_rate": 42.8,
                 "points_per_race": 2.0,
-                "invest": 213800,
-                "payout": 161100,
-                "roi": 75.4,
-                "roi_cut3": 72.9
+                "invest": 216800,
+                "payout": 162540,
+                "roi": 75.0,
+                "roi_cut3": 72.6
               }
             ]
           },
@@ -4573,35 +4515,35 @@
         "groups": [
           {
             "label": "全レース",
-            "races": 1069,
-            "hit": 422,
-            "hit_rate": 39.5,
-            "invest": 1531500,
-            "payout": 972660,
-            "roi": 63.5,
-            "roi_cut3": 58.9,
+            "races": 1084,
+            "hit": 425,
+            "hit_rate": 39.2,
+            "invest": 1540500,
+            "payout": 973950,
+            "roi": 63.2,
+            "roi_cut3": 58.6,
             "bets": [
               {
                 "type": "馬連",
-                "races": 1069,
-                "hit": 369,
-                "hit_rate": 34.5,
+                "races": 1084,
+                "hit": 372,
+                "hit_rate": 34.3,
                 "points_per_race": 3.6,
-                "invest": 381600,
-                "payout": 285650,
-                "roi": 74.9,
-                "roi_cut3": 69.4
+                "invest": 386100,
+                "payout": 286940,
+                "roi": 74.3,
+                "roi_cut3": 68.9
               },
               {
                 "type": "三連複",
-                "races": 1069,
+                "races": 1084,
                 "hit": 250,
-                "hit_rate": 23.4,
+                "hit_rate": 23.1,
                 "points_per_race": 5.0,
-                "invest": 532700,
+                "invest": 537200,
                 "payout": 342020,
-                "roi": 64.2,
-                "roi_cut3": 60.7
+                "roi": 63.7,
+                "roi_cut3": 60.2
               },
               {
                 "type": "三連単",
@@ -4665,7 +4607,7 @@
       }
     ],
     "latest_day": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "sources": [
         {
           "key": "morning",
@@ -4674,109 +4616,109 @@
             {
               "label": "全レース",
               "races": 23,
-              "hit": 13,
-              "hit_rate": 56.5,
-              "invest": 46300,
-              "payout": 25830,
-              "roi": 55.8,
-              "roi_cut3": 28.6,
+              "hit": 10,
+              "hit_rate": 43.5,
+              "invest": 51900,
+              "payout": 22470,
+              "roi": 43.3,
+              "roi_cut3": 15.9,
               "bets": [
                 {
                   "type": "単勝",
                   "races": 23,
-                  "hit": 10,
-                  "hit_rate": 43.5,
+                  "hit": 5,
+                  "hit_rate": 21.7,
                   "points_per_race": 1.0,
                   "invest": 2300,
-                  "payout": 2520,
-                  "roi": 109.6,
-                  "roi_cut3": 59.1
+                  "payout": 1590,
+                  "roi": 69.1,
+                  "roi_cut3": 20.0
                 },
                 {
                   "type": "ワイド",
-                  "races": 22,
-                  "hit": 8,
-                  "hit_rate": 36.4,
+                  "races": 23,
+                  "hit": 7,
+                  "hit_rate": 30.4,
                   "points_per_race": 3.0,
-                  "invest": 6500,
-                  "payout": 4410,
-                  "roi": 67.8,
-                  "roi_cut3": 31.1
+                  "invest": 6900,
+                  "payout": 6000,
+                  "roi": 87.0,
+                  "roi_cut3": 37.1
                 },
                 {
                   "type": "馬連",
-                  "races": 22,
-                  "hit": 6,
-                  "hit_rate": 27.3,
-                  "points_per_race": 5.4,
-                  "invest": 11800,
-                  "payout": 9540,
-                  "roi": 80.8,
-                  "roi_cut3": 15.1
+                  "races": 23,
+                  "hit": 3,
+                  "hit_rate": 13.0,
+                  "points_per_race": 6.3,
+                  "invest": 14500,
+                  "payout": 10560,
+                  "roi": 72.8,
+                  "roi_cut3": 0.0
                 },
                 {
                   "type": "三連複",
-                  "races": 22,
-                  "hit": 6,
-                  "hit_rate": 27.3,
-                  "points_per_race": 11.7,
-                  "invest": 25700,
-                  "payout": 9360,
-                  "roi": 36.4,
-                  "roi_cut3": 10.5
+                  "races": 23,
+                  "hit": 1,
+                  "hit_rate": 4.3,
+                  "points_per_race": 12.3,
+                  "invest": 28200,
+                  "payout": 4320,
+                  "roi": 15.3,
+                  "roi_cut3": 0.0
                 }
               ]
             },
             {
               "label": "記事に載せたレース（その日の規則で判定）",
-              "races": 3,
+              "races": 1,
               "hit": 1,
-              "hit_rate": 33.3,
-              "invest": 4000,
-              "payout": 3270,
-              "roi": 81.8,
+              "hit_rate": 100.0,
+              "invest": 2300,
+              "payout": 3830,
+              "roi": 166.5,
               "roi_cut3": null,
               "bets": [
                 {
                   "type": "単勝",
-                  "races": 3,
+                  "races": 1,
                   "hit": 1,
-                  "hit_rate": 33.3,
+                  "hit_rate": 100.0,
                   "points_per_race": 1.0,
-                  "invest": 300,
-                  "payout": 220,
-                  "roi": 73.3,
+                  "invest": 100,
+                  "payout": 400,
+                  "roi": 400.0,
                   "roi_cut3": null
                 },
                 {
                   "type": "ワイド",
-                  "races": 2,
+                  "races": 1,
                   "hit": 0,
                   "hit_rate": 0.0,
                   "points_per_race": 3.0,
-                  "invest": 600,
+                  "invest": 300,
                   "payout": 0,
                   "roi": 0.0,
                   "roi_cut3": null
                 },
                 {
                   "type": "馬連",
-                  "races": 2,
+                  "races": 1,
                   "hit": 1,
-                  "hit_rate": 50.0,
-                  "points_per_race": 5.5,
-                  "invest": 1100,
-                  "payout": 3050,
-                  "roi": 277.3,
+                  "hit_rate": 100.0,
+                  "points_per_race": 6.0,
+                  "invest": 600,
+                  "payout": 3430,
+                  "roi": 571.7,
                   "roi_cut3": null
                 },
                 {
                   "type": "三連複",
-                  "races": 2,
+                  "races": 1,
                   "hit": 0,
                   "hit_rate": 0.0,
-                  "points_per_race": 10.0,
-                  "invest": 2000,
+                  "points_per_race": 13.0,
+                  "invest": 1300,
                   "payout": 0,
                   "roi": 0.0,
                   "roi_cut3": null
@@ -4791,93 +4733,52 @@
           "groups": [
             {
               "label": "全レース",
-              "races": 13,
-              "hit": 10,
-              "hit_rate": 76.9,
-              "invest": 5200,
-              "payout": 3550,
-              "roi": 68.3,
-              "roi_cut3": 38.1,
+              "races": 15,
+              "hit": 7,
+              "hit_rate": 46.7,
+              "invest": 6000,
+              "payout": 3260,
+              "roi": 54.3,
+              "roi_cut3": 23.5,
               "bets": [
                 {
                   "type": "単勝",
-                  "races": 13,
-                  "hit": 6,
-                  "hit_rate": 46.2,
+                  "races": 15,
+                  "hit": 3,
+                  "hit_rate": 20.0,
                   "points_per_race": 1.0,
-                  "invest": 1300,
-                  "payout": 1170,
-                  "roi": 90.0,
-                  "roi_cut3": 34.6
+                  "invest": 1500,
+                  "payout": 810,
+                  "roi": 54.0,
+                  "roi_cut3": 0.0
                 },
                 {
                   "type": "複勝",
-                  "races": 13,
-                  "hit": 10,
-                  "hit_rate": 76.9,
+                  "races": 15,
+                  "hit": 7,
+                  "hit_rate": 46.7,
                   "points_per_race": 1.0,
-                  "invest": 1300,
-                  "payout": 1170,
-                  "roi": 90.0,
-                  "roi_cut3": 58.5
+                  "invest": 1500,
+                  "payout": 1010,
+                  "roi": 67.3,
+                  "roi_cut3": 34.0
                 },
                 {
                   "type": "ワイド",
-                  "races": 13,
+                  "races": 15,
                   "hit": 5,
-                  "hit_rate": 38.5,
+                  "hit_rate": 33.3,
                   "points_per_race": 2.0,
-                  "invest": 2600,
-                  "payout": 1210,
-                  "roi": 46.5,
-                  "roi_cut3": 15.8
+                  "invest": 3000,
+                  "payout": 1440,
+                  "roi": 48.0,
+                  "roi_cut3": 14.3
                 }
               ]
             },
             {
               "label": "記事に載せたレース（その日の規則で判定）",
-              "races": 2,
-              "hit": 1,
-              "hit_rate": 50.0,
-              "invest": 800,
-              "payout": 330,
-              "roi": 41.2,
-              "roi_cut3": null,
-              "bets": [
-                {
-                  "type": "単勝",
-                  "races": 2,
-                  "hit": 1,
-                  "hit_rate": 50.0,
-                  "points_per_race": 1.0,
-                  "invest": 200,
-                  "payout": 220,
-                  "roi": 110.0,
-                  "roi_cut3": null
-                },
-                {
-                  "type": "複勝",
-                  "races": 2,
-                  "hit": 1,
-                  "hit_rate": 50.0,
-                  "points_per_race": 1.0,
-                  "invest": 200,
-                  "payout": 110,
-                  "roi": 55.0,
-                  "roi_cut3": null
-                },
-                {
-                  "type": "ワイド",
-                  "races": 2,
-                  "hit": 0,
-                  "hit_rate": 0.0,
-                  "points_per_race": 2.0,
-                  "invest": 400,
-                  "payout": 0,
-                  "roi": 0.0,
-                  "roi_cut3": null
-                }
-              ]
+              "races": 0
             }
           ]
         },
@@ -4887,93 +4788,41 @@
           "groups": [
             {
               "label": "全レース",
-              "races": 13,
-              "hit": 5,
-              "hit_rate": 38.5,
-              "invest": 10700,
-              "payout": 6220,
-              "roi": 58.1,
-              "roi_cut3": 10.2,
+              "races": 15,
+              "hit": 3,
+              "hit_rate": 20.0,
+              "invest": 9000,
+              "payout": 1290,
+              "roi": 14.3,
+              "roi_cut3": 0.0,
               "bets": [
                 {
                   "type": "馬連",
-                  "races": 13,
-                  "hit": 5,
-                  "hit_rate": 38.5,
-                  "points_per_race": 3.2,
-                  "invest": 4100,
-                  "payout": 2940,
-                  "roi": 71.7,
-                  "roi_cut3": 20.7
-                },
-                {
-                  "type": "三連複",
-                  "races": 13,
+                  "races": 15,
                   "hit": 3,
-                  "hit_rate": 23.1,
-                  "points_per_race": 3.5,
-                  "invest": 4600,
-                  "payout": 3280,
-                  "roi": 71.3,
+                  "hit_rate": 20.0,
+                  "points_per_race": 3.0,
+                  "invest": 4500,
+                  "payout": 1290,
+                  "roi": 28.7,
                   "roi_cut3": 0.0
                 },
                 {
-                  "type": "三連単",
-                  "races": 1,
+                  "type": "三連複",
+                  "races": 15,
                   "hit": 0,
                   "hit_rate": 0.0,
-                  "points_per_race": 20.0,
-                  "invest": 2000,
+                  "points_per_race": 3.0,
+                  "invest": 4500,
                   "payout": 0,
                   "roi": 0.0,
-                  "roi_cut3": null
+                  "roi_cut3": 0.0
                 }
               ]
             },
             {
               "label": "記事に載せたレース（その日の規則で判定）",
-              "races": 2,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "invest": 4100,
-              "payout": 0,
-              "roi": 0.0,
-              "roi_cut3": null,
-              "bets": [
-                {
-                  "type": "馬連",
-                  "races": 2,
-                  "hit": 0,
-                  "hit_rate": 0.0,
-                  "points_per_race": 4.0,
-                  "invest": 800,
-                  "payout": 0,
-                  "roi": 0.0,
-                  "roi_cut3": null
-                },
-                {
-                  "type": "三連複",
-                  "races": 2,
-                  "hit": 0,
-                  "hit_rate": 0.0,
-                  "points_per_race": 6.5,
-                  "invest": 1300,
-                  "payout": 0,
-                  "roi": 0.0,
-                  "roi_cut3": null
-                },
-                {
-                  "type": "三連単",
-                  "races": 1,
-                  "hit": 0,
-                  "hit_rate": 0.0,
-                  "points_per_race": 20.0,
-                  "invest": 2000,
-                  "payout": 0,
-                  "roi": 0.0,
-                  "roi_cut3": null
-                }
-              ]
+              "races": 0
             }
           ]
         }
@@ -4994,15 +4843,15 @@
     ],
     "period": {
       "from": "2026-06-27",
-      "to": "2026-12-26"
+      "to": "2026-12-27"
     },
-    "days": 57,
+    "days": 58,
     "today": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "settled": true,
       "races": 23,
-      "rec_races": 1,
-      "article_races": 3,
+      "rec_races": 0,
+      "article_races": 1,
       "article_axis_moved": 0,
       "venues": [
         "中山",
@@ -5012,83 +4861,83 @@
     "rec_by_bet": {
       "today": {
         "label": "本日",
-        "races": 1,
+        "races": 0,
         "bets": [
           {
             "type": "単勝",
-            "races": 1,
+            "races": 0,
             "hit": 0,
-            "hit_rate": 0.0,
-            "roi": 0.0,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
+            "hit_rate": null,
+            "roi": null,
+            "roi_cut1": null,
+            "roi_cut3": null,
             "na": 0,
             "top_pay": null,
-            "stake": 100,
+            "stake": 0,
             "pay": 0
           },
           {
             "type": "複勝",
-            "races": 1,
+            "races": 0,
             "hit": 0,
-            "hit_rate": 0.0,
-            "roi": 0.0,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
+            "hit_rate": null,
+            "roi": null,
+            "roi_cut1": null,
+            "roi_cut3": null,
             "na": 0,
             "top_pay": null,
-            "stake": 100,
+            "stake": 0,
             "pay": 0
           },
           {
             "type": "馬連",
-            "races": 1,
+            "races": 0,
             "hit": 0,
-            "hit_rate": 0.0,
-            "roi": 0.0,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
+            "hit_rate": null,
+            "roi": null,
+            "roi_cut1": null,
+            "roi_cut3": null,
             "na": 0,
             "top_pay": null,
-            "stake": 100,
+            "stake": 0,
             "pay": 0
           },
           {
             "type": "ワイド",
-            "races": 1,
+            "races": 0,
             "hit": 0,
-            "hit_rate": 0.0,
-            "roi": 0.0,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
+            "hit_rate": null,
+            "roi": null,
+            "roi_cut1": null,
+            "roi_cut3": null,
             "na": 0,
             "top_pay": null,
-            "stake": 100,
+            "stake": 0,
             "pay": 0
           },
           {
             "type": "三連複",
-            "races": 1,
+            "races": 0,
             "hit": 0,
-            "hit_rate": 0.0,
-            "roi": 0.0,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
+            "hit_rate": null,
+            "roi": null,
+            "roi_cut1": null,
+            "roi_cut3": null,
             "na": 0,
             "top_pay": null,
-            "stake": 100,
+            "stake": 0,
             "pay": 0
           }
         ],
         "total": {
           "type": "累計（全券種）",
-          "races": 5,
+          "races": 0,
           "hit": 0,
-          "hit_rate": 0.0,
-          "roi": 0.0,
-          "roi_cut1": 0.0,
-          "roi_cut3": 0.0,
-          "stake": 500,
+          "hit_rate": null,
+          "roi": null,
+          "roi_cut1": null,
+          "roi_cut3": null,
+          "stake": 0,
           "pay": 0
         }
       },
@@ -5176,91 +5025,7 @@
       }
     },
     "rec_by_venue": {
-      "today": [
-        {
-          "label": "阪神",
-          "races": 1,
-          "bets": [
-            {
-              "type": "単勝",
-              "races": 1,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "roi": 0.0,
-              "roi_cut1": 0.0,
-              "roi_cut3": 0.0,
-              "na": 0,
-              "top_pay": null,
-              "stake": 100,
-              "pay": 0
-            },
-            {
-              "type": "複勝",
-              "races": 1,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "roi": 0.0,
-              "roi_cut1": 0.0,
-              "roi_cut3": 0.0,
-              "na": 0,
-              "top_pay": null,
-              "stake": 100,
-              "pay": 0
-            },
-            {
-              "type": "馬連",
-              "races": 1,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "roi": 0.0,
-              "roi_cut1": 0.0,
-              "roi_cut3": 0.0,
-              "na": 0,
-              "top_pay": null,
-              "stake": 100,
-              "pay": 0
-            },
-            {
-              "type": "ワイド",
-              "races": 1,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "roi": 0.0,
-              "roi_cut1": 0.0,
-              "roi_cut3": 0.0,
-              "na": 0,
-              "top_pay": null,
-              "stake": 100,
-              "pay": 0
-            },
-            {
-              "type": "三連複",
-              "races": 1,
-              "hit": 0,
-              "hit_rate": 0.0,
-              "roi": 0.0,
-              "roi_cut1": 0.0,
-              "roi_cut3": 0.0,
-              "na": 0,
-              "top_pay": null,
-              "stake": 100,
-              "pay": 0
-            }
-          ],
-          "total": {
-            "type": "累計（全券種）",
-            "races": 5,
-            "hit": 0,
-            "hit_rate": 0.0,
-            "roi": 0.0,
-            "roi_cut1": 0.0,
-            "roi_cut3": 0.0,
-            "stake": 500,
-            "pay": 0
-          },
-          "venue": "阪神"
-        }
-      ],
+      "today": [],
       "cum": [
         {
           "label": "札幌",
@@ -6097,81 +5862,7 @@
     "article_by_bet": {
       "today": {
         "label": "本日",
-        "races": 2,
-        "hit": 1,
-        "hit_rate": 50.0,
-        "invest": 4900,
-        "payout": 330,
-        "roi": 6.7,
-        "roi_cut3": null,
-        "bets": [
-          {
-            "type": "単勝",
-            "races": 2,
-            "hit": 1,
-            "hit_rate": 50.0,
-            "points_per_race": 1.0,
-            "invest": 200,
-            "payout": 220,
-            "roi": 110.0,
-            "roi_cut3": null
-          },
-          {
-            "type": "複勝",
-            "races": 2,
-            "hit": 1,
-            "hit_rate": 50.0,
-            "points_per_race": 1.0,
-            "invest": 200,
-            "payout": 110,
-            "roi": 55.0,
-            "roi_cut3": null
-          },
-          {
-            "type": "ワイド",
-            "races": 2,
-            "hit": 0,
-            "hit_rate": 0.0,
-            "points_per_race": 2.0,
-            "invest": 400,
-            "payout": 0,
-            "roi": 0.0,
-            "roi_cut3": null
-          },
-          {
-            "type": "馬連",
-            "races": 2,
-            "hit": 0,
-            "hit_rate": 0.0,
-            "points_per_race": 4.0,
-            "invest": 800,
-            "payout": 0,
-            "roi": 0.0,
-            "roi_cut3": null
-          },
-          {
-            "type": "三連複",
-            "races": 2,
-            "hit": 0,
-            "hit_rate": 0.0,
-            "points_per_race": 6.5,
-            "invest": 1300,
-            "payout": 0,
-            "roi": 0.0,
-            "roi_cut3": null
-          },
-          {
-            "type": "三連単",
-            "races": 1,
-            "hit": 0,
-            "hit_rate": 0.0,
-            "points_per_race": 20.0,
-            "invest": 2000,
-            "payout": 0,
-            "roi": 0.0,
-            "roi_cut3": null
-          }
-        ]
+        "races": 0
       },
       "cum": {
         "label": "累計",
@@ -6279,19 +5970,11 @@
       "article": [
         {
           "type": "単勝",
-          "pay": 220,
-          "venue": "阪神",
-          "num": 11,
-          "combo": "5",
-          "race_id": "20261226_09_11"
+          "pay": null
         },
         {
           "type": "複勝",
-          "pay": 110,
-          "venue": "阪神",
-          "num": 11,
-          "combo": "5",
-          "race_id": "20261226_09_11"
+          "pay": null
         },
         {
           "type": "ワイド",
@@ -6313,54 +5996,49 @@
       "all": [
         {
           "type": "単勝",
-          "pay": 490,
-          "venue": "阪神",
-          "num": 4,
-          "combo": "8",
-          "horse": "ジーティーギャング",
-          "race_id": "20261226_09_04"
+          "pay": 400,
+          "venue": "中山",
+          "num": 11,
+          "combo": "1",
+          "horse": "クロワデュノール",
+          "race_id": "20261227_06_11"
         },
         {
           "type": "複勝",
-          "pay": 230,
-          "venue": "中山",
-          "num": 9,
-          "combo": "8",
-          "horse": "ガラベイヤ",
-          "race_id": "20261226_06_09"
+          "pay": 180,
+          "venue": "阪神",
+          "num": 11,
+          "combo": "10",
+          "horse": "ヨリノレジェンド",
+          "race_id": "20261227_09_11"
         },
         {
           "type": "馬連",
-          "pay": 430,
-          "venue": "阪神",
-          "num": 6,
-          "combo": "3-7",
-          "horse": "ネフライトカラー",
-          "race_id": "20261226_09_06"
+          "pay": 440,
+          "venue": "中山",
+          "num": 3,
+          "combo": "4-14",
+          "horse": "ジョワリヴレ",
+          "race_id": "20261227_06_03"
         },
         {
           "type": "ワイド",
-          "pay": 750,
-          "venue": "阪神",
-          "num": 12,
-          "combo": "10-11",
-          "horse": "マイリトルヒーロー",
-          "race_id": "20261226_09_12"
+          "pay": 380,
+          "venue": "中山",
+          "num": 11,
+          "combo": "1-2",
+          "horse": "クロワデュノール",
+          "race_id": "20261227_06_11"
         },
         {
           "type": "三連複",
-          "pay": 1020,
-          "venue": "阪神",
-          "num": 4,
-          "combo": "6-8-10",
-          "horse": "ジーティーギャング",
-          "race_id": "20261226_09_04"
+          "pay": null
         }
       ]
     }
   },
   "odds_movement": {
-    "total_horses": 12357,
+    "total_horses": 12484,
     "bucket_stats": [
       {
         "bucket": "急騰(↓30%+)",
@@ -6371,45 +6049,45 @@
       },
       {
         "bucket": "急騰相当(バッジ対象外)",
-        "count": 329,
-        "win_rate": 28.9,
-        "top3_rate": 60.2,
-        "avg_change_pct": -37.3
+        "count": 332,
+        "win_rate": 28.6,
+        "top3_rate": 59.9,
+        "avg_change_pct": -37.2
       },
       {
         "bucket": "上昇(↓15-30%)",
-        "count": 470,
-        "win_rate": 4.9,
+        "count": 475,
+        "win_rate": 4.8,
         "top3_rate": 23.2,
         "avg_change_pct": -25.2
       },
       {
         "bucket": "上昇相当(バッジ対象外)",
-        "count": 828,
+        "count": 843,
         "win_rate": 17.4,
-        "top3_rate": 44.8,
+        "top3_rate": 44.7,
         "avg_change_pct": -20.5
       },
       {
         "bucket": "横ばい(±15%)",
-        "count": 3497,
-        "win_rate": 11.2,
+        "count": 3527,
+        "win_rate": 11.1,
         "top3_rate": 30.3,
         "avg_change_pct": -0.2
       },
       {
         "bucket": "下降(↑15-30%)",
-        "count": 1249,
+        "count": 1266,
         "win_rate": 5.9,
-        "top3_rate": 21.5,
+        "top3_rate": 21.3,
         "avg_change_pct": 22.3
       },
       {
         "bucket": "急落(↑30%+)",
-        "count": 5112,
+        "count": 5169,
         "win_rate": 2.5,
         "top3_rate": 10.3,
-        "avg_change_pct": 179.1
+        "avg_change_pct": 178.0
       }
     ],
     "big_risers": [
@@ -6617,13 +6295,13 @@
       }
     ],
     "ai_agrees_rising": {
-      "count": 337,
-      "top3_rate": 44.8
+      "count": 339,
+      "top3_rate": 44.5
     },
     "ai_ignores_rising": {
-      "count": 798,
+      "count": 800,
       "top3_rate": 17.8
     }
   },
-  "generated_at": "2026-12-27 09:21"
+  "generated_at": "2026-12-27 09:44"
 }
