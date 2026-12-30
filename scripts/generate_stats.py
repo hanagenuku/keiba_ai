@@ -25,6 +25,24 @@ SHADOW_BETS = (
 )
 
 
+def _stats_epoch():
+    """成績ページの累計の起点（`scope.STATS_EPOCH`）。読めなければ None。
+
+    🔴 **これは「商品の成績」だけにかける。** AI研究側の測定
+    （`calc_divergence_analysis` / `calc_odds_movement_analysis` / `calc_model_kpi`）
+    には絶対にかけないこと。あちらは AUC・log-loss・乖離の測定で、数日分に
+    切ると何も測れなくなる（North Star #1 の「2本立てを混ぜない」）。
+
+    None を返すのは `src/product/scope.py` を読めない環境だけで、そのときは
+    従来どおり全期間を数える（＝クリア前と同じ挙動に落ちる）。
+    """
+    try:
+        from src.product import scope
+        return getattr(scope, 'STATS_EPOCH', None)
+    except Exception:
+        return None
+
+
 def _dividend_map(conn):
     """race_id → 券種 → {組番: 払戻} を作る。
 
@@ -366,9 +384,14 @@ def calc_shown_bets(conn):
     except Exception:
         scope = None
     try:
+        # 🔴 累計の起点より前は数えない（2026-12-31 ユーザー指示「累計は一旦クリア」）。
+        #    行は消していない。下限を上げているだけ。
+        _ep = _stats_epoch()
         rows = conn.execute(
             "SELECT date, race_id, racecourse, race_num, snapshot, bet_type, amount, is_hit, payout "
             "FROM displayed_bets WHERE snapshot IN ('morning','article_steady','article_aggr')"
+            + (" AND date >= ?" if _ep else ""),
+            ((_ep,) if _ep else ())
         ).fetchall()
     except Exception:
         return None
@@ -473,7 +496,10 @@ def calc_scope_accuracy(conn):
         '''SELECT date, race_id, racecourse, race_num, race_class,
                   rl1_num, rl1_name, rl2_num, rl3_num,
                   winner_num, second_num, third_num
-           FROM shadow_bets ORDER BY date'''
+           FROM shadow_bets'''
+        + (' WHERE date >= ?' if _stats_epoch() else '')
+        + ' ORDER BY date',
+        ((_stats_epoch(),) if _stats_epoch() else ())
     ).fetchall()
     if not rows:
         return None
@@ -749,9 +775,12 @@ def _article_real_bets(conn, article_ids, today=None):
     - 的中はレース単位（そのレースで出した券種のどれか1点でも当たれば的中）
     """
     try:
+        _ep = _stats_epoch()
         rows = conn.execute(
             "SELECT date, race_id, snapshot, bet_type, amount, is_hit, payout "
             "FROM displayed_bets WHERE snapshot IN ('article_steady','article_aggr')"
+            + (" AND date >= ?" if _ep else ""),
+            ((_ep,) if _ep else ())
         ).fetchall()
     except Exception:
         return None
@@ -840,9 +869,19 @@ def calc_scoreboard(conn):
         '''SELECT date, race_id, racecourse, race_num, race_class,
                   rl1_num, rl1_name, rl2_num, rl3_num,
                   winner_num, second_num, third_num
-           FROM shadow_bets ORDER BY date'''
+           FROM shadow_bets'''
+        + (' WHERE date >= ?' if _stats_epoch() else '')
+        + ' ORDER BY date',
+        ((_stats_epoch(),) if _stats_epoch() else ())
     ).fetchall()
     if not rows:
+        # 🔴 累計をクリアした直後は、起点以降の開催日がまだ無いので 0 行になる。
+        #    これは「成績が無い」のであって「集計に失敗した」のではない。
+        #    画面が黙ってカードを消さないよう、起点だけ入れた印を返す
+        #    （`today` を入れないので表そのものは出ない）。
+        _ep = _stats_epoch()
+        if _ep:
+            return {'epoch': _ep, 'pending': True}
         return None
 
     confs = _axis_conf_map(conn)
@@ -851,7 +890,8 @@ def calc_scoreboard(conn):
     usable = [r for r in rows
               if r['rl1_num'] is not None and r['race_id'] in confs]
     if not usable:
-        return None
+        _ep = _stats_epoch()
+        return {'epoch': _ep, 'pending': True} if _ep else None
 
     from src.utils.db import load_race_grades
     grades = load_race_grades(conn)
@@ -905,6 +945,9 @@ def calc_scoreboard(conn):
                                '金額どおりに決済した値です。①②の参考値とは別物'),
         'conf_strong': scope.FLAT_MIN_CONF,
         'bet_types': [lb for lb, _, _ in SHADOW_BETS],
+        # 🔴 累計の起点（2026-12-31 ユーザー指示でクリアした）。画面に出す。
+        #    これより前の開催日は数えていない（データは消していない）。
+        'epoch': _stats_epoch(),
         'period': {'from': day_dates[0] if day_dates else None, 'to': today},
         'days': len(day_dates),
         'today': {

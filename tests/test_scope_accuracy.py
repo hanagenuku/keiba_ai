@@ -25,6 +25,8 @@ import os
 import sqlite3
 import sys
 
+import pytest
+
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from scripts.generate_stats import (  # noqa: E402
@@ -34,6 +36,19 @@ from scripts.generate_stats import (  # noqa: E402
 from src.betting.app_json import race_confidence  # noqa: E402
 from src.product import scope  # noqa: E402
 from src.utils.db import init_db  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _ignore_stats_epoch(monkeypatch):
+    """この章は集計の**中身**を測るので、累計の起点は外しておく。
+
+    🔴 起点そのもの（`scope.STATS_EPOCH`・2026-12-31 にユーザー指示でクリア）は
+       `tests/test_stats_epoch.py` が測る。ここで本番の値を使うと、年が変わる
+       たびに fixture の日付を書き換えることになり、「集計のバグ」と
+       「カレンダーのズレ」が区別できなくなる（規則が日付で切り替わることを
+       見るテストは 2026年の日付でなければ意味がない）。
+    """
+    monkeypatch.setattr(scope, 'STATS_EPOCH', '2000-01-01')
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 

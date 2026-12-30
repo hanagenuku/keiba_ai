@@ -2890,6 +2890,16 @@ function renderStats(S) {
   // 🔴 回収率は素の値の隣に必ず「3本抜き」を並べる。100%超のセルは例外なく
   //    高配当1〜2本で出来ている（累計の三連複 156.1% → 3本抜き 53.6% など）。
   const bd = S.scoreboard || null;
+  // 🔴 累計をクリアした直後は起点以降の開催日がまだ無い（pending）。
+  //    カードを黙って消すと「集計が壊れた」ように見えるので、理由を一行出す。
+  if (bd && bd.pending && !bd.today) {
+    h += '<div class="stat-card"><div class="stat-title">📊 成績まとめ</div>'
+       + '<div style="font-size:11px;color:var(--sub);line-height:1.6">'
+       + `累計は <b>${bd.epoch}</b> から新しく数えています。`
+       + 'それ以降の開催日の結果がまだ入っていないため、この表はまだ出ません。<br>'
+       + '⚠ それ以前の記録を消したわけではありません（集計の下限を上げただけです）。'
+       + '</div></div>';
+  }
   if (bd && bd.today) {
     const _bp = v => (v == null ? '—' : v + '%');
     // 🔴 的中が3本以下だと「3本抜き」は必ず 0% になる（抜いたら残らない）。
@@ -3028,6 +3038,8 @@ function renderStats(S) {
     h += '<div class="stat-card"><div class="stat-title">📊 成績まとめ</div>';
     h += '<div style="font-size:11px;color:var(--sub);line-height:1.6;margin-bottom:4px">'
        + `累計の期間は ${(bd.period||{}).from || '?'}〜${(bd.period||{}).to || '?'}（${bd.days}開催日）<br>`
+       + (bd.epoch
+          ? `🔄 累計は <b>${bd.epoch}</b> からの記録です（それ以前の開催日は数えていません。記録を消したわけではありません）<br>` : '')
        + `推奨＝レース信頼度${bd.conf_strong}以上のすべて ／ 記事＝その日の規則で記事に載せたレース<br>`
        + (bd.article_basis_real && bd.article_is_real_bets
           ? `🎫 ${bd.article_basis_real}<br>` : '')
