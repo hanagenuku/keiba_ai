@@ -205,3 +205,48 @@ def test_the_research_analyses_are_not_clipped(fn):
         f'{fn} が累計の起点で期間を切っている（研究の測定が壊れる）')
     assert 'STATS_EPOCH' not in ast.dump(node), (
         f'{fn} が STATS_EPOCH を参照している')
+
+
+# ── 4. 3つの集計すべてが pending を返す（カードが黙って消えない）─────────
+
+def test_all_three_settlement_views_report_pending(conn, db_path, monkeypatch):
+    """🔴 `calc_scoreboard` だけ直して満足しない。
+
+    事故: 2026-12-31 の1回目は `calc_scoreboard` にしか pending を入れず、
+    `scope_accuracy` は**キーごと消え**（画面は「データ蓄積中・土日結果取得後に
+    表示されます」という嘘の理由を出した。結果取得は走っている）、
+    `shown_bets` は else が無いので**カードごと消えた**。
+    """
+    from scripts.generate_stats import calc_scope_accuracy, calc_shown_bets
+    monkeypatch.setattr(scope, 'STATS_EPOCH', EPOCH)
+    _add_race(conn, OLD, '20261227_06_11', '中山', 11, 70)
+    _pay(db_path, '20261227_06_11', OLD)
+    _bets(conn, OLD, '20261227_06_11', '中山', 11)
+
+    for name, fn in (('scoreboard', calc_scoreboard),
+                     ('scope_accuracy', calc_scope_accuracy),
+                     ('shown_bets', calc_shown_bets)):
+        got = fn(conn)
+        assert got is not None, f'{name} が None（画面が理由を出せない）'
+        assert got.get('pending') is True, f'{name} に pending が無い: {got}'
+        assert got.get('epoch') == EPOCH, f'{name} に起点が無い: {got}'
+
+
+def test_unevaluable_rows_are_not_called_pending(conn, db_path, monkeypatch):
+    """⚠ 「行はあるが評価不能」を累計クリアのせいにしない。
+
+    `not usable`（軸なし・conf 復元不能）は起点と無関係に通る。そこで pending を
+    返すと「累計をクリアしたので空です」という**嘘の理由**が画面に出る。
+    """
+    from scripts.generate_stats import calc_scope_accuracy
+    monkeypatch.setattr(scope, 'STATS_EPOCH', EPOCH)
+    # 起点より後だが rl1_num も race_predictions も無い＝評価不能
+    conn.execute(
+        'INSERT INTO shadow_bets (date, race_id, racecourse, race_num, rl1_num)'
+        " VALUES (?,?,?,?,NULL)", (NEW, '20270104_06_09', '中山', 9))
+    conn.commit()
+
+    for fn in (calc_scope_accuracy, calc_scoreboard):
+        got = fn(conn)
+        assert got is None or not got.get('pending'), (
+            f'{fn.__name__} が評価不能を累計クリアのせいにしている: {got}')
