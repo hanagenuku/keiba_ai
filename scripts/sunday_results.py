@@ -123,6 +123,15 @@ def main():
     except Exception as e:
         print(f'⚠ スナップショット突合に失敗（結果取得には影響なし）: {e}')
 
+    # ⑤ ゆがみレーダーの採点（無い月の一覧はここで作る。既にある一覧は書き換えない）
+    try:
+        from src.features.yugami import update_log
+        _m = jst_date[:7]
+        _e = update_log(ROOT, hist_path, _m)['months'].get(_m, {})
+        print(f'📡 ゆがみレーダー {_m} 採点: {_e.get("score")}')
+    except Exception as e:
+        print(f'⚠ ゆがみレーダーの採点に失敗（結果取得には影響なし）: {e}')
+
     since_date = (jst_now - timedelta(days=7)).strftime('%Y-%m-%d')
     print_roi_breakdown(db_path, since_date)
 
