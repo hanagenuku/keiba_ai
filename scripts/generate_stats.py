@@ -396,6 +396,13 @@ def calc_shown_bets(conn):
     except Exception:
         return None
     if not rows:
+        # 🔴 累計をクリアした直後は起点以降の開催日がまだ無いので 0 行になる。
+        #    None を返すと画面がカードごと消えるか、「データ蓄積中（土日結果取得後に
+        #    表示されます）」という**嘘の理由**が出る。起点を入れた印を返して、
+        #    画面に本当の理由を出させる。
+        _ep2 = _stats_epoch()
+        if _ep2:
+            return {'epoch': _ep2, 'pending': True}
         return None
     confs = _axis_conf_map(conn)
     by_src = defaultdict(lambda: defaultdict(list))
@@ -502,6 +509,13 @@ def calc_scope_accuracy(conn):
         ((_stats_epoch(),) if _stats_epoch() else ())
     ).fetchall()
     if not rows:
+        # 🔴 累計をクリアした直後は起点以降の開催日がまだ無いので 0 行になる。
+        #    None を返すと画面がカードごと消えるか、「データ蓄積中（土日結果取得後に
+        #    表示されます）」という**嘘の理由**が出る。起点を入れた印を返して、
+        #    画面に本当の理由を出させる。
+        _ep2 = _stats_epoch()
+        if _ep2:
+            return {'epoch': _ep2, 'pending': True}
         return None
 
     confs = _axis_conf_map(conn)
@@ -520,6 +534,9 @@ def calc_scope_accuracy(conn):
             continue
         usable.append(r)
     if not usable:
+        # ⚠ ここは「起点より前しか無い」ではなく「行はあるが軸・conf が無くて
+        #    評価不能」でも通る。pending（＝累計クリアが理由）を返すと嘘になるので
+        #    返さない。起点で0行になった場合は上の `not rows` が先に拾う。
         return None
 
     def _is_main(r):
@@ -890,8 +907,8 @@ def calc_scoreboard(conn):
     usable = [r for r in rows
               if r['rl1_num'] is not None and r['race_id'] in confs]
     if not usable:
-        _ep = _stats_epoch()
-        return {'epoch': _ep, 'pending': True} if _ep else None
+        # ⚠ 上の `not usable` と同じ理由で pending を返さない（評価不能でも通る）。
+        return None
 
     from src.utils.db import load_race_grades
     grades = load_race_grades(conn)

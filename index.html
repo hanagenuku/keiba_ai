@@ -3153,6 +3153,16 @@ function renderStats(S) {
   // 参考値で、画面の軸1頭ベース買い目とも記事の2コースとも別物だった。
   // こちらは朝に出した版を、出した点数・金額どおりに race_dividends で決済した値。
   const sb = S.shown_bets || {};
+  // 🔴 累計をクリアした直後は sources が空になり、このカードは丸ごと出ない。
+  //    消えた理由が分からないと「集計が壊れた」に見えるので一行だけ出す。
+  if (sb.pending && !(sb.sources || []).length) {
+    h += '<div class="stat-card"><div class="stat-title">💰 実際に出した買い目の実績</div>'
+       + '<div style="font-size:11px;color:var(--sub);line-height:1.6">'
+       + `累計は <b>${sb.epoch}</b> から新しく数えています。それ以降の開催日の結果が`
+       + 'まだ入っていないため、この表はまだ出ません。<br>'
+       + '⚠ それ以前の記録を消したわけではありません（集計の下限を上げただけです）。'
+       + '</div></div>';
+  }
   if ((sb.sources || []).length) {
     const _p = v => (v == null ? '—' : v + '%');
     const _yen = v => (v == null ? '—' : '¥' + Number(v).toLocaleString());
@@ -3479,6 +3489,13 @@ function renderStats(S) {
       }
       h += '</table></div><div style="font-size:10px;color:var(--sub);margin-top:4px">— は「その券種が発売されていない／払戻を取得できていない」＝評価不能。</div></details>';
     }
+  } else if (sa.pending) {
+    // 🔴 累計をクリアした直後。「土日結果取得後に表示されます」は嘘になる
+    //    （結果取得は走っている。起点以降の開催日がまだ無いだけ）。
+    h += '<div style="color:var(--sub);font-size:12px;line-height:1.6">'
+       + `累計は <b>${sa.epoch}</b> から新しく数えています。それ以降の開催日の結果が`
+       + 'まだ入っていないため、この参考値はまだ出ません。<br>'
+       + '⚠ それ以前の記録を消したわけではありません（集計の下限を上げただけです）。</div>';
   } else {
     h += '<div style="color:var(--sub);font-size:12px">データ蓄積中（土日結果取得後に表示されます）</div>';
   }
