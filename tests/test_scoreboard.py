@@ -29,6 +29,17 @@ from src.product import scope                                 # noqa: E402
 
 TODAY = '2026-12-13'
 PREV = '2026-12-06'
+@pytest.fixture(autouse=True)
+def _ignore_stats_epoch(monkeypatch):
+    """この章は集計の**中身**を測るので、累計の起点は外しておく。
+
+    🔴 起点そのもの（`scope.STATS_EPOCH`・2026-12-31 にユーザー指示でクリア）は
+       `tests/test_stats_epoch.py` が測る。ここで本番の値を使うと、年が変わる
+       たびに fixture の日付を書き換えることになり、「集計のバグ」と
+       「カレンダーのズレ」が区別できなくなる（過去の規則の切り替わりを見る
+       テストは 2026年の日付でなければ意味がない）。
+    """
+    monkeypatch.setattr(scope, 'STATS_EPOCH', '2000-01-01')
 
 
 def _add_race(conn, date, rid, venue, num, conf, axis=1, second=2, third=3,
